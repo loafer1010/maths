@@ -1,0 +1,317 @@
+{
+  "form": 3,
+  "subject": "Mathematics",
+  "chapter": 6,
+  "title": "Angles and Tangents of Circles",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Angles at the Centre and Circumference",
+      "Cyclic Quadrilaterals",
+      "Tangents to Circles",
+      "Angles and Tangents of Circles"
+    ],
+    "learning_standards": [
+      {
+        "code": "6.1.1",
+        "description": "Describe relationships between angles at the centre and circumference, including angles in a semicircle."
+      },
+      {
+        "code": "6.1.2",
+        "description": "Solve problems involving angles in circles."
+      },
+      {
+        "code": "6.2.1",
+        "description": "Recognise and describe cyclic quadrilaterals."
+      },
+      {
+        "code": "6.2.2",
+        "description": "Use relationships between angles of cyclic quadrilaterals."
+      },
+      {
+        "code": "6.2.3",
+        "description": "Solve problems involving cyclic quadrilaterals."
+      },
+      {
+        "code": "6.3.1",
+        "description": "Recognise and describe tangents to circles."
+      },
+      {
+        "code": "6.3.2",
+        "description": "Use properties of radii, tangents and chords to calculate angles and lengths."
+      },
+      {
+        "code": "6.3.3",
+        "description": "Solve problems involving tangents to circles."
+      },
+      {
+        "code": "6.4.1",
+        "description": "Solve problems combining angles and tangents of circles."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "Circle angle rules connect arcs, chords, radii and tangents. Identify the features in the question, then choose the rule that connects the known and unknown values.",
+    "sections": [
+      {
+        "title": "1. Circle parts and angles",
+        "explanation": "A chord joins two points on a circle. An arc is part of the circumference. A central angle has its vertex at the centre. An angle at the circumference has its vertex on the circle and its arms pass through two other points.",
+        "example": {
+          "question": "A central angle is 110°. An angle at the circumference subtends the same arc. Find that angle.",
+          "working": [
+            "The central angle is twice the angle at the circumference on the same arc.",
+            "110° ÷ 2 = 55°."
+          ],
+          "answer": "55°"
+        }
+      },
+      {
+        "title": "2. Angles subtended by an arc",
+        "rules": [
+          "The central angle is twice the angle at the circumference subtended by the same arc.",
+          "Angles at the circumference subtended by the same chord in the same segment are equal.",
+          "An angle subtended by a diameter at the circumference is 90°."
+        ],
+        "explanation": "Check which arc each angle sees. For the central-angle rule, use the central angle corresponding to that arc. A diameter divides the circle into semicircles.",
+        "example": {
+          "question": "A and B are endpoints of a diameter. C is another point on the circle. If ∠ABC = 38°, find ∠BAC.",
+          "working": [
+            "∠ACB = 90° because AB is a diameter.",
+            "The angles in triangle ABC add to 180°.",
+            "∠BAC = 180° − 90° − 38° = 52°."
+          ],
+          "answer": "52°"
+        }
+      },
+      {
+        "title": "3. Cyclic quadrilaterals",
+        "explanation": "A cyclic quadrilateral has all four vertices on the same circle. Its opposite angles add to 180°. An exterior angle equals the opposite interior angle.",
+        "rules": [
+          "For cyclic ABCD, ∠A + ∠C = 180° and ∠B + ∠D = 180°."
+        ],
+        "example": {
+          "question": "ABCD is cyclic and ∠A = 107°. Find ∠C.",
+          "working": [
+            "A and C are opposite angles.",
+            "∠C = 180° − 107° = 73°."
+          ],
+          "answer": "73°"
+        }
+      },
+      {
+        "title": "4. Tangents and radii",
+        "explanation": "A tangent touches a circle at one point. The radius drawn to that point is perpendicular to the tangent. Tangents drawn from the same external point have equal lengths.",
+        "rules": [
+          "If PT is tangent at T and O is the centre, OT ⟂ PT.",
+          "If PA and PB are tangents from P, PA = PB.",
+          "For two tangents PA and PB, ∠APB + ∠AOB = 180°, using the central angle inside quadrilateral OAPB."
+        ],
+        "example": {
+          "question": "PA and PB are tangents from P. If ∠APB = 64°, find ∠AOB inside quadrilateral OAPB.",
+          "working": [
+            "The angles at A and B are each 90°.",
+            "The four angles of the quadrilateral sum to 360°.",
+            "∠AOB = 360° − 90° − 90° − 64° = 116°."
+          ],
+          "answer": "116°"
+        }
+      },
+      {
+        "title": "5. Tangent and chord",
+        "explanation": "The angle between a tangent and a chord at the point of contact equals the angle subtended by that chord in the alternate segment. Choose the tangent ray and matching angle carefully.",
+        "example": {
+          "question": "A tangent at A makes an angle of 47° with chord AB. C lies on the circle in the alternate segment. Find ∠ACB.",
+          "working": [
+            "By the tangent-chord rule, the matching angles are equal.",
+            "Therefore ∠ACB = 47°."
+          ],
+          "answer": "47°"
+        }
+      },
+      {
+        "title": "6. Combine the rules",
+        "method": [
+          "Mark the centre, points on the circle and any tangent.",
+          "Mark right angles where a radius meets a tangent.",
+          "Look for the same arc, a diameter or opposite angles in a cyclic quadrilateral.",
+          "Use triangle and quadrilateral angle sums to finish.",
+          "Write the reason beside each step."
+        ],
+        "explanation": "To explore a rule, draw a circle with a compass, mark points on it and measure the angles. Move a point along the same arc and compare again. For a common tangent to two circles, each radius to a contact point is perpendicular to that tangent."
+      }
+    ],
+    "quick_summary": [
+      "Central angle = twice the angle at the circumference on the same arc.",
+      "Angles in the same segment are equal. An angle in a semicircle is 90°.",
+      "Opposite angles of a cyclic quadrilateral sum to 180°.",
+      "A radius is perpendicular to the tangent at the point of contact.",
+      "Tangents from one external point have equal lengths.",
+      "A tangent-chord angle equals the angle in the alternate segment."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Doubling an angle without checking the arc.",
+        "fix": "Match the two angles to the same arc first."
+      },
+      {
+        "mistake": "Adding adjacent angles to 180° in every cyclic quadrilateral.",
+        "fix": "The opposite interior angles are supplementary."
+      },
+      {
+        "mistake": "Using the wrong tangent-chord angle.",
+        "fix": "Identify the tangent ray and the matching angle in the alternate segment."
+      },
+      {
+        "mistake": "Assuming any line through a point on the circle is a tangent.",
+        "fix": "Check that it touches the circle at one point and is perpendicular to the radius there."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Draw a labelled sketch when helpful. Show each calculation and name the circle rule used.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in_explain",
+        "question": "A central angle is 104°. An angle at the circumference subtends the same arc. Fill in the blank ∠ = ___°.",
+        "solution_steps": [
+          "The central angle is twice the angle at the circumference on the same arc.",
+          "104° ÷ 2 = 52°."
+        ],
+        "answer": "52°",
+        "marks": 2
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "short_response",
+        "question": "AB is a diameter of a circle and C is another point on the circle. Find ∠ACB and give the reason.",
+        "solution_steps": [
+          "∠ACB is subtended by diameter AB.",
+          "An angle in a semicircle is 90°."
+        ],
+        "answer": "90°",
+        "marks": 2
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "fill_in_calculation",
+        "question": "ABCD is a cyclic quadrilateral. If ∠A = 112°, fill in ∠C = ___° and show the calculation.",
+        "solution_steps": [
+          "Opposite angles of a cyclic quadrilateral sum to 180°.",
+          "∠C = 180° − 112° = 68°."
+        ],
+        "answer": "68°",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "short_response",
+        "question": "O is the centre and PT is tangent to the circle at T. Find ∠OTP and explain.",
+        "solution_steps": [
+          "OT is the radius to the point of contact.",
+          "A radius is perpendicular to the tangent at that point."
+        ],
+        "answer": "90°",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "circle_angles",
+        "question": "A and B lie on a circle with centre O. C and D lie on the same major arc AB. If ∠ACB = 37°, find ∠ADB and the minor central angle ∠AOB.",
+        "solution_steps": [
+          "C and D are in the same segment, so ∠ADB = ∠ACB = 37°.",
+          "The minor central angle subtends the same minor arc AB.",
+          "∠AOB = 2 × 37° = 74°."
+        ],
+        "answer": "∠ADB = 37° and minor ∠AOB = 74°.",
+        "marks": 3
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "cyclic_quadrilateral",
+        "question": "ABCD is a cyclic quadrilateral. ∠A = 108° and ∠B = 73°. Calculate ∠C and ∠D.",
+        "solution_steps": [
+          "∠A + ∠C = 180°, so ∠C = 180° − 108° = 72°.",
+          "∠B + ∠D = 180°, so ∠D = 180° − 73° = 107°."
+        ],
+        "answer": "∠C = 72°, ∠D = 107°.",
+        "marks": 3
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "tangent_chord",
+        "question": "A tangent at A makes an angle of 42° with chord AB. C lies in the alternate segment. Find ∠ACB. If ∠ABC = 68°, find ∠BAC.",
+        "solution_steps": [
+          "By the tangent-chord rule, ∠ACB = 42°.",
+          "The angles of triangle ABC sum to 180°.",
+          "∠BAC = 180° − 42° − 68° = 70°."
+        ],
+        "answer": "∠ACB = 42°, ∠BAC = 70°.",
+        "marks": 4
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "two_tangents",
+        "question": "PA and PB are tangents to a circle with centre O. If ∠APB = 70°, find ∠AOB inside quadrilateral OAPB and ∠OPA.",
+        "solution_steps": [
+          "∠OAP = ∠OBP = 90°.",
+          "∠AOB = 360° − 90° − 90° − 70° = 110°.",
+          "Triangles OAP and OBP are congruent, so OP bisects ∠APB.",
+          "∠OPA = 70° ÷ 2 = 35°."
+        ],
+        "answer": "∠AOB = 110°, ∠OPA = 35°.",
+        "marks": 4
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "combined_circle_rules",
+        "question": "From an external point P, tangents PA and PB touch a circle at A and B. The centre is O and ∠APB = 48°. C is on the major arc AB. Find ∠ACB and ∠OAB.",
+        "solution_steps": [
+          "OA and OB are perpendicular to the tangents, so angles OAP and OBP are 90°.",
+          "In quadrilateral OAPB, minor ∠AOB = 360° − 90° − 90° − 48° = 132°.",
+          "C is on the major arc, so ∠ACB subtends the minor arc AB. ∠ACB = 132° ÷ 2 = 66°.",
+          "OA = OB, so triangle AOB is isosceles. Each base angle = (180° − 132°) ÷ 2 = 24°."
+        ],
+        "answer": "∠ACB = 66°, ∠OAB = 24°.",
+        "marks": 5
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "cyclic_and_tangent",
+        "question": "ABCD is a cyclic quadrilateral with vertices in that order. ∠ABC = 104° and ∠ACB = 36°. A tangent is drawn at A. Find ∠ADC, ∠BAC and the tangent-chord angle corresponding to ∠ACB for chord AB.",
+        "solution_steps": [
+          "Opposite angles of cyclic ABCD sum to 180°. ∠ADC = 180° − 104° = 76°.",
+          "In triangle ABC, ∠BAC = 180° − 104° − 36° = 40°.",
+          "The tangent-chord angle for chord AB in the matching alternate segment equals ∠ACB = 36°."
+        ],
+        "answer": "∠ADC = 76°, ∠BAC = 40°, tangent-chord angle = 36°.",
+        "marks": 5
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 3 (KSSM)",
+      "url": "https://studentportal.my/wp-content/uploads/2023/03/Mathematics-Form-3.pdf",
+      "used_for": "Chapter 6 topic sequence and circle properties."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 3",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-3-v2.pdf",
+      "used_for": "Learning standards 6.1.1–6.4.1."
+    }
+  ],
+  "copyright_note": "Explanations, examples and practice questions are original learning materials informed by the user-provided textbook and syllabus."
+}
