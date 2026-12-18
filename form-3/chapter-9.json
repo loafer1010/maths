@@ -1,0 +1,324 @@
+{
+  "form": 3,
+  "subject": "Mathematics",
+  "chapter": 9,
+  "title": "Straight Lines",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Straight Lines"
+    ],
+    "learning_standards": [
+      {
+        "code": "9.1.1",
+        "description": "Connect y = mx + c with gradient and the y-intercept, including horizontal and vertical lines."
+      },
+      {
+        "code": "9.1.2",
+        "description": "Interpret and convert between common forms of straight-line equations."
+      },
+      {
+        "code": "9.1.3",
+        "description": "Determine whether a point lies on a straight line using its equation."
+      },
+      {
+        "code": "9.1.4",
+        "description": "Explain the relationship between gradients of parallel lines."
+      },
+      {
+        "code": "9.1.5",
+        "description": "Determine the equation of a straight line."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "A straight-line equation describes every point on a line. The gradient tells you how steep the line is, and the intercept tells you where it crosses an axis.",
+    "sections": [
+      {
+        "title": "1. Gradient and y-intercept",
+        "rule": "y = mx + c",
+        "explanation": "The gradient m is the change in y divided by the change in x. The y-intercept c is the y-coordinate where the line crosses the y-axis. The point (0, c) lies on the line.",
+        "rules": [
+          "m = (y₂ − y₁) / (x₂ − x₁), provided x₂ ≠ x₁.",
+          "Positive m rises from left to right. Negative m falls.",
+          "A horizontal line y = k has gradient 0. A vertical line x = k has undefined gradient."
+        ],
+        "example": {
+          "question": "Find the gradient and y-intercept of y = −3x + 4.",
+          "working": [
+            "Compare with y = mx + c.",
+            "The coefficient of x is −3, and the constant is 4."
+          ],
+          "answer": "Gradient = −3; y-intercept = 4."
+        }
+      },
+      {
+        "title": "2. Find the gradient from two points",
+        "explanation": "Subtract the y-coordinates in the same order as the x-coordinates. The result is the rise divided by the run.",
+        "example": {
+          "question": "Find the gradient through (1, 2) and (5, 10).",
+          "working": [
+            "Change in y = 10 − 2 = 8.",
+            "Change in x = 5 − 1 = 4.",
+            "m = 8/4 = 2."
+          ],
+          "answer": "m = 2"
+        }
+      },
+      {
+        "title": "3. Other forms of the equation",
+        "rules": [
+          "General form: ax + by = k. If b ≠ 0, rearrange to y = (−a/b)x + k/b.",
+          "Intercept form: x/a + y/b = 1, where a and b are non-zero. The intercepts are (a, 0) and (0, b)."
+        ],
+        "explanation": "Rearrange an equation by moving the x-term to the other side and dividing by the coefficient of y. For a vertical line, keep the form x = k.",
+        "examples": [
+          {
+            "question": "Rewrite 2x + 4y = 12 as y = mx + c.",
+            "working": [
+              "4y = −2x + 12.",
+              "Divide by 4: y = −x/2 + 3."
+            ],
+            "answer": "y = −x/2 + 3"
+          },
+          {
+            "question": "Rewrite x/6 + y/3 = 1 as y = mx + c.",
+            "working": [
+              "Multiply by 6: x + 2y = 6.",
+              "2y = 6 − x, so y = −x/2 + 3."
+            ],
+            "answer": "y = −x/2 + 3"
+          }
+        ]
+      },
+      {
+        "title": "4. Check whether a point lies on a line",
+        "explanation": "Substitute the point's x and y values into the equation. If both sides are equal, the point lies on the line.",
+        "example": {
+          "question": "Does (2, 5) lie on y = 2x + 1? Does (2, 6)?",
+          "working": [
+            "For (2, 5), 2(2) + 1 = 5, which matches y.",
+            "For (2, 6), 2(2) + 1 = 5, which does not match y = 6."
+          ],
+          "answer": "(2, 5) lies on the line. (2, 6) does not."
+        }
+      },
+      {
+        "title": "5. Find an equation from a point and gradient",
+        "rule": "y − y₁ = m(x − x₁)",
+        "explanation": "If you know the gradient m and a point (x₁, y₁), substitute them into the point-gradient form. Expand to y = mx + c if needed.",
+        "example": {
+          "question": "Find the equation through (2, 1) with gradient 3.",
+          "working": [
+            "y − 1 = 3(x − 2).",
+            "y − 1 = 3x − 6.",
+            "y = 3x − 5."
+          ],
+          "answer": "y = 3x − 5"
+        }
+      },
+      {
+        "title": "6. Parallel lines",
+        "explanation": "Distinct non-vertical parallel lines have the same gradient. Parallel vertical lines both have undefined gradient. If two equations describe the same line, they are coincident.",
+        "example": {
+          "question": "Find the line parallel to y = 2x + 3 through (1, 1).",
+          "working": [
+            "The required gradient is 2.",
+            "y − 1 = 2(x − 1).",
+            "y = 2x − 1."
+          ],
+          "answer": "y = 2x − 1"
+        }
+      },
+      {
+        "title": "7. Intersections and applications",
+        "explanation": "At the intersection of two lines, the coordinates satisfy both equations. Solve the equations together by substitution, elimination or a graph.",
+        "example": {
+          "question": "Find the intersection of y = x + 2 and y = −x + 6.",
+          "working": [
+            "Set the expressions for y equal: x + 2 = −x + 6.",
+            "2x = 4, so x = 2.",
+            "y = 2 + 2 = 4."
+          ],
+          "answer": "(2, 4)"
+        }
+      }
+    ],
+    "quick_summary": [
+      "In y = mx + c, m is the gradient and c is the y-intercept.",
+      "Gradient = change in y ÷ change in x.",
+      "Horizontal lines have gradient 0. Vertical lines have undefined gradient.",
+      "Substitute coordinates to check whether a point lies on a line.",
+      "Parallel non-vertical lines have equal gradients."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Subtracting coordinates in different orders.",
+        "fix": "Use (y₂ − y₁)/(x₂ − x₁) consistently."
+      },
+      {
+        "mistake": "Reading the x-intercept as c.",
+        "fix": "In y = mx + c, c is the y-intercept. Set y = 0 to find the x-intercept."
+      },
+      {
+        "mistake": "Dividing by zero for a vertical line.",
+        "fix": "Write x = k. Its gradient is undefined."
+      },
+      {
+        "mistake": "Giving a parallel line with the same y-intercept as the original.",
+        "fix": "Use the given point to find the new intercept and check whether the lines are distinct."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show your working. Give equations in the requested form and check coordinates by substitution where useful.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "For y = 3x − 5, fill in the gradient m = ___ and the y-intercept c = ___.",
+        "solution_steps": [
+          "Compare y = 3x − 5 with y = mx + c.",
+          "The coefficient of x is 3 and the constant is −5."
+        ],
+        "answer": "m = 3, c = −5",
+        "marks": 2
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "point_check",
+        "question": "Does (2, 5) lie on y = 2x + 1? Show the substitution.",
+        "solution_steps": [
+          "Substitute x = 2: y = 2(2) + 1 = 5.",
+          "The result matches the given y-coordinate."
+        ],
+        "answer": "Yes, (2, 5) lies on the line.",
+        "marks": 2
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "short_response",
+        "question": "Describe the line x = −3. What is its gradient?",
+        "solution_steps": [
+          "Every point on the line has x-coordinate −3.",
+          "The line is vertical, so its gradient is undefined."
+        ],
+        "answer": "A vertical line through x = −3; gradient undefined.",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "fill_in_explain",
+        "question": "A horizontal line crosses the y-axis at 4. Fill in its equation y = ___ and gradient m = ___.",
+        "solution_steps": [
+          "A horizontal line has a constant y-coordinate.",
+          "Here y = 4 and the gradient is 0."
+        ],
+        "answer": "y = 4, m = 0",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "convert_equation",
+        "question": "Rewrite 3x + 2y = 12 in the form y = mx + c. State the gradient and both axis intercepts.",
+        "solution_steps": [
+          "2y = 12 − 3x.",
+          "y = −3x/2 + 6, so m = −3/2 and c = 6.",
+          "Set y = 0: 3x = 12, so x = 4."
+        ],
+        "answer": "y = −3x/2 + 6; gradient −3/2; intercepts (4, 0) and (0, 6).",
+        "marks": 4
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "intercept_form",
+        "question": "A line has x-intercept 6 and y-intercept −3. Write its equation in intercept form and in y = mx + c form.",
+        "solution_steps": [
+          "Use x/6 + y/(−3) = 1.",
+          "Multiply by 6: x − 2y = 6.",
+          "Rearrange: y = x/2 − 3."
+        ],
+        "answer": "x/6 + y/(−3) = 1; y = x/2 − 3.",
+        "marks": 3
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "two_points",
+        "question": "Find the equation of the line through (−2, 1) and (4, 10).",
+        "solution_steps": [
+          "m = (10 − 1)/(4 − (−2)) = 9/6 = 3/2.",
+          "Use (−2, 1): y − 1 = (3/2)(x + 2).",
+          "Expand: y = (3/2)x + 4."
+        ],
+        "answer": "y = (3/2)x + 4",
+        "marks": 4
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "parallel_line",
+        "question": "Find the equation of the line parallel to 2x − 3y = 9 and passing through (3, 1).",
+        "solution_steps": [
+          "Rearrange the given line: y = (2/3)x − 3, so m = 2/3.",
+          "The parallel line has the same gradient.",
+          "y − 1 = (2/3)(x − 3).",
+          "Expand: y = (2/3)x − 1."
+        ],
+        "answer": "y = (2/3)x − 1",
+        "marks": 4
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "intersection_and_parallel",
+        "question": "Lines y = 2x + 1 and 3x + y = 16 intersect at P. Find the equation of the line through P parallel to y = −x + 4.",
+        "solution_steps": [
+          "Substitute y = 2x + 1 into 3x + y = 16.",
+          "3x + 2x + 1 = 16, so x = 3 and y = 7. Thus P = (3, 7).",
+          "The parallel line has gradient −1.",
+          "y − 7 = −1(x − 3), so y = −x + 10."
+        ],
+        "answer": "y = −x + 10",
+        "marks": 5
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "intersection_and_intercepts",
+        "question": "A line passes through the intersection of x + y = 7 and 2x − y = 2. Its x-intercept is twice its y-intercept, and both intercepts are positive. Find its equation and the area of the triangle it forms with the axes.",
+        "solution_steps": [
+          "Add the two equations to get 3x = 9, so the intersection is (3, 4).",
+          "Let the y-intercept be b. Then the x-intercept is 2b.",
+          "Use intercept form x/(2b) + y/b = 1. Substitute (3, 4): 3/(2b) + 4/b = 1.",
+          "Multiply by 2b: 3 + 8 = 2b, so b = 5.5 and 2b = 11.",
+          "The equation is x/11 + y/5.5 = 1, or y = −x/2 + 5.5.",
+          "Triangle area = (1/2)(11)(5.5) = 30.25 square units."
+        ],
+        "answer": "y = −x/2 + 5.5; area = 30.25 square units.",
+        "marks": 5
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 3 (KSSM)",
+      "url": "https://studentportal.my/wp-content/uploads/2023/03/Mathematics-Form-3.pdf",
+      "used_for": "Chapter 9 straight-line concepts and applications."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 3",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-3-v2.pdf",
+      "used_for": "Learning standards 9.1.1–9.1.5."
+    }
+  ],
+  "copyright_note": "Explanations, examples and practice questions are original learning materials informed by the user-provided syllabus."
+}
