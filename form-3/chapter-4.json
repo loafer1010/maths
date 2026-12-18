@@ -1,0 +1,318 @@
+{
+  "form": 3,
+  "subject": "Mathematics",
+  "chapter": 4,
+  "title": "Scale Drawings",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Scale Drawings"
+    ],
+    "learning_standards": [
+      {
+        "code": "4.1.1",
+        "description": "Explain the relationship between actual measurements and measurements in drawings, and explain scale drawings."
+      },
+      {
+        "code": "4.1.2",
+        "description": "Interpret the scale of a scale drawing."
+      },
+      {
+        "code": "4.1.3",
+        "description": "Determine a scale, an actual measurement or a scale-drawing measurement."
+      },
+      {
+        "code": "4.1.4",
+        "description": "Draw scale drawings and the original objects."
+      },
+      {
+        "code": "4.1.5",
+        "description": "Solve problems involving scale drawings."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "A scale drawing is a smaller or larger drawing that keeps the same proportions as the real object. The scale tells us how a length on the drawing compares with the matching real length.",
+    "sections": [
+      {
+        "title": "1. What a scale means",
+        "rule": "Scale = drawing measurement : actual measurement",
+        "explanation": "Compare matching lengths and use the same units on both sides. A scale of 1 : 100 means 1 unit on the drawing represents 100 of the same units in real life. For example, 1 cm on the drawing represents 100 cm, or 1 m, in reality.",
+        "interpretation": [
+          "If the scale is 1 : n with n > 1, the drawing is smaller than the object.",
+          "If the scale is 1 : 1, the drawing and object are the same size.",
+          "A scale such as 1 : 1/2 is an enlargement: it is equivalent to 2 : 1, so the drawing is twice the actual length."
+        ],
+        "examples": [
+          {
+            "question": "A map uses a scale of 1 : 100,000. What actual distance does 1 cm represent?",
+            "working": [
+              "1 cm on the map represents 100,000 cm in reality.",
+              "100,000 cm = 1,000 m = 1 km."
+            ],
+            "answer": "1 cm represents 1 km."
+          }
+        ]
+      },
+      {
+        "title": "2. Find an actual length from a drawing",
+        "rule": "Actual length = drawing length × scale multiplier",
+        "method": [
+          "Write the scale as drawing : actual.",
+          "Convert the scale to a statement such as 1 cm : 200 cm.",
+          "Multiply the drawing length by the actual length represented by one drawing unit.",
+          "Convert the final answer to the requested unit."
+        ],
+        "examples": [
+          {
+            "question": "A map has scale 1 : 300,000. A road is 4 cm long on the map. Find its actual length in kilometres.",
+            "working": [
+              "1 cm represents 300,000 cm.",
+              "For 4 cm: 4 × 300,000 = 1,200,000 cm.",
+              "1,200,000 cm = 12 km."
+            ],
+            "answer": "12 km"
+          }
+        ]
+      },
+      {
+        "title": "3. Find a drawing length or the scale",
+        "explanation": "To find a drawing length, divide the actual length by the scale multiplier. To find the scale, divide a drawing length by its matching actual length, after converting both to the same unit, then simplify the ratio.",
+        "examples": [
+          {
+            "question": "A 6 m wall is shown on a plan at scale 1 : 50. Find its plan length.",
+            "working": [
+              "Convert 6 m to 600 cm.",
+              "At scale 1 : 50, drawing length = 600 ÷ 50."
+            ],
+            "answer": "12 cm"
+          },
+          {
+            "question": "A 3 cm drawing represents an actual length of 6 m. Find the scale.",
+            "working": [
+              "Convert 6 m to 600 cm so both lengths use centimetres.",
+              "Scale = 3 : 600.",
+              "Divide both parts by 3."
+            ],
+            "answer": "1 : 200"
+          }
+        ]
+      },
+      {
+        "title": "4. Drawing or reconstructing a scaled shape",
+        "method": [
+          "Identify the scale and the corresponding real or drawing lengths.",
+          "Multiply or divide every side length by the same scale factor.",
+          "Keep all angles and the shape’s proportions unchanged.",
+          "Use a ruler and grid accurately; label lengths and the scale."
+        ],
+        "explanation": "If the object is enlarged or reduced, every length changes by the same factor. The angles do not change. When using grids of different square sizes, compare the length of one drawing grid square with one object grid square."
+      },
+      {
+        "title": "5. Perimeter and area in scale drawings",
+        "explanation": "Perimeter is made from lengths, so it changes by the same scale factor as the sides. Area changes by the square of the length scale factor. Convert units carefully before calculating areas.",
+        "example": {
+          "question": "A plan is drawn at scale 1 : 100. A rectangular room measures 5 cm by 4 cm on the plan.",
+          "working": [
+            "Actual side lengths: 5 cm × 100 = 500 cm = 5 m; 4 cm × 100 = 400 cm = 4 m.",
+            "Actual area = 5 × 4."
+          ],
+          "answer": "Actual dimensions are 5 m by 4 m; area is 20 m²."
+        }
+      },
+      {
+        "title": "6. Unit checks and common contexts",
+        "explanation": "Map scales may be written as a ratio such as 1 : 50,000 or as a statement such as 1 cm represents 500 m. Read the units. Convert before comparing or calculating if necessary. Scale-drawing problems can also include real-world steps such as finding travel time from actual distance and speed.",
+        "example": {
+          "question": "A map distance is 3 cm. The scale says 1 cm represents 2 km. A car travels the actual route at 60 km/h.",
+          "working": [
+            "Actual distance = 3 × 2 = 6 km.",
+            "Time = distance ÷ speed = 6 ÷ 60 hours = 0.1 hours.",
+            "0.1 hours × 60 = 6 minutes."
+          ],
+          "answer": "6 minutes."
+        }
+      }
+    ],
+    "quick_summary": [
+      "Scale compares drawing length with actual length.",
+      "Use the same units on both sides of the scale ratio.",
+      "Actual length = drawing length × actual-to-drawing multiplier.",
+      "Drawing length = actual length ÷ actual-to-drawing multiplier.",
+      "When finding a scale from lengths, convert to the same units and simplify.",
+      "All side lengths use one linear scale factor; angles stay the same.",
+      "Area uses the square of the linear scale factor."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Comparing centimetres on a drawing with metres in real life without converting.",
+        "fix": "Convert both lengths to the same unit before writing or simplifying the scale."
+      },
+      {
+        "mistake": "Multiplying when the scale requires dividing, or the other way around.",
+        "fix": "Ask whether the unknown should be larger or smaller than the known length, then check whether your calculation makes sense."
+      },
+      {
+        "mistake": "Changing only one side of a shape when scaling it.",
+        "fix": "Apply the same length factor to every side; preserve all angles."
+      },
+      {
+        "mistake": "Using the length scale factor directly for area.",
+        "fix": "Square the length factor for area, or calculate the actual side lengths first."
+      },
+      {
+        "mistake": "Forgetting to convert a final answer to the unit requested.",
+        "fix": "Write the unit beside each step and convert at the end."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show unit conversions and calculations. State the final unit clearly. For drawing tasks, include the lengths that should be drawn.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "interpret_scale_short_response",
+        "question": "A map has scale 1 : 100,000. What actual distance does 1 cm on the map represent? Give your answer in kilometres.",
+        "solution_steps": [
+          "1 cm on the map represents 100,000 cm in reality.",
+          "100,000 cm = 1,000 m = 1 km."
+        ],
+        "answer": "1 km",
+        "marks": 2
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "find_actual_length",
+        "question": "A model is drawn at scale 1 : 20. A line is 3 cm long on the drawing. Find the actual length in centimetres.",
+        "solution_steps": [
+          "At scale 1 : 20, each drawing centimetre represents 20 actual centimetres.",
+          "Actual length = 3 × 20 = 60 cm."
+        ],
+        "answer": "60 cm",
+        "marks": 2
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "find_drawing_length",
+        "question": "A table is 2 m long. It is drawn at scale 1 : 50. How long should it be on the drawing? Give your answer in centimetres.",
+        "solution_steps": [
+          "Convert 2 m to 200 cm.",
+          "Drawing length = actual length ÷ 50 = 200 ÷ 50."
+        ],
+        "answer": "4 cm",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "find_scale",
+        "question": "A 4 cm line on a drawing represents an actual length of 8 m. Find the scale in the form 1 : n.",
+        "solution_steps": [
+          "Convert 8 m to 800 cm.",
+          "Scale = drawing : actual = 4 : 800.",
+          "Divide both parts by 4."
+        ],
+        "answer": "1 : 200",
+        "marks": 3
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "map_distance",
+        "question": "A map uses a scale of 1 : 25,000. Two places are 7.2 cm apart on the map. Find their actual distance in kilometres.",
+        "solution_steps": [
+          "Actual distance = 7.2 × 25,000 = 180,000 cm.",
+          "Convert centimetres to kilometres: 180,000 cm = 1,800 m = 1.8 km."
+        ],
+        "answer": "1.8 km",
+        "marks": 3
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "find_drawing_length_with_units",
+        "question": "A road is 12 m long. It is shown on a plan at scale 1 : 300. Find the drawing length in centimetres.",
+        "solution_steps": [
+          "Convert 12 m to 1,200 cm.",
+          "Drawing length = 1,200 ÷ 300."
+        ],
+        "answer": "4 cm",
+        "marks": 3
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "plan_dimensions_and_area",
+        "question": "A rectangular room measures 6 m by 4 m. A plan is drawn at scale 1 : 50. Find the plan dimensions and the area of the room in the plan.",
+        "solution_steps": [
+          "Convert 6 m to 600 cm; plan length = 600 ÷ 50 = 12 cm.",
+          "Convert 4 m to 400 cm; plan width = 400 ÷ 50 = 8 cm.",
+          "Plan area = 12 × 8 = 96 cm²."
+        ],
+        "answer": "Plan dimensions: 12 cm by 8 cm; plan area: 96 cm².",
+        "marks": 4
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "grid_scale",
+        "question": "On a grid, one square in a scale drawing is 1.5 cm wide, while the corresponding object grid square is 0.5 cm wide. Find the scale in the form 1 : n.",
+        "solution_steps": [
+          "Scale = drawing length : object length = 1.5 : 0.5.",
+          "Divide both parts by 1.5 to write the first part as 1: 1 : (0.5 ÷ 1.5).",
+          "0.5 ÷ 1.5 = 1/3."
+        ],
+        "answer": "1 : 1/3, equivalently 3 : 1; the drawing is enlarged to 3 times the object.",
+        "marks": 4
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "map_distance_and_travel_time",
+        "question": "A map route consists of two segments measuring 4.8 cm and 2.6 cm. The scale is 1 cm : 0.5 km. If a car travels the actual route at an average speed of 60 km/h, find the actual route length and travel time in minutes.",
+        "solution_steps": [
+          "Total map length = 4.8 + 2.6 = 7.4 cm.",
+          "Actual route length = 7.4 × 0.5 = 3.7 km.",
+          "Time = distance ÷ speed = 3.7 ÷ 60 hours.",
+          "Convert to minutes: (3.7 ÷ 60) × 60 = 3.7 minutes = 3 minutes 42 seconds."
+        ],
+        "answer": "Actual length = 3.7 km; travel time = 3 minutes 42 seconds.",
+        "marks": 5
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "scale_area_and_material_estimate",
+        "question": "A room plan is drawn at scale 1 : 75 and measures 8 cm by 6 cm. Floor tiles cover 0.25 m² each. The builder orders 8% extra tiles for cutting and waste. How many tiles should be ordered?",
+        "solution_steps": [
+          "Actual length = 8 × 75 = 600 cm = 6 m.",
+          "Actual width = 6 × 75 = 450 cm = 4.5 m.",
+          "Room area = 6 × 4.5 = 27 m².",
+          "Add 8% for waste: 27 × 1.08 = 29.16 m² of coverage.",
+          "Tiles needed = 29.16 ÷ 0.25 = 116.64.",
+          "Tiles must be whole units, so round up."
+        ],
+        "answer": "117 tiles",
+        "marks": 5
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 3 (KSSM)",
+      "url": "https://studentportal.my/wp-content/uploads/2023/03/Mathematics-Form-3.pdf",
+      "used_for": "Scale definition, ratio interpretation, conversions, drawing methods and applied problems."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 3",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-3-v2.pdf",
+      "used_for": "Learning standards 4.1.1–4.1.5."
+    }
+  ],
+  "copyright_note": "The explanations, examples and practice questions in this file are original learning materials informed by the user-provided textbook and syllabus."
+}
