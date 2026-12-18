@@ -1,0 +1,408 @@
+{
+  "form": 3,
+  "subject": "Mathematics",
+  "chapter": 3,
+  "title": "Consumer Mathematics: Savings and Investments, Credit and Debt",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Savings and Investments",
+      "Credit and Debt Management"
+    ],
+    "learning_standards": [
+      {
+        "code": "3.1.1",
+        "description": "Recognise different types of savings and investments."
+      },
+      {
+        "code": "3.1.2",
+        "description": "Calculate simple and compound interest for savings and explain how time, rate and compounding frequency affect future value."
+      },
+      {
+        "code": "3.1.3",
+        "description": "Calculate investment returns and explain factors that affect them."
+      },
+      {
+        "code": "3.1.4",
+        "description": "Compare the risks, returns and liquidity of savings and investment choices."
+      },
+      {
+        "code": "3.1.5",
+        "description": "Calculate average share cost using ringgit cost averaging and explain its benefit."
+      },
+      {
+        "code": "3.1.6",
+        "description": "Solve problems involving savings and investments."
+      },
+      {
+        "code": "3.2.1",
+        "description": "Explain credit and debt and describe wise credit and debt management."
+      },
+      {
+        "code": "3.2.2",
+        "description": "Describe credit card advantages, disadvantages and wise use."
+      },
+      {
+        "code": "3.2.3",
+        "description": "Explain the effects of minimum and late credit card payments."
+      },
+      {
+        "code": "3.2.4",
+        "description": "Solve credit card problems, including online purchases and currency exchange."
+      },
+      {
+        "code": "3.2.5",
+        "description": "Calculate total loan repayment and instalments using flat interest."
+      },
+      {
+        "code": "3.2.6",
+        "description": "Solve problems involving loans."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "Saving means keeping money for future needs. Investing means using money in the hope of earning a return, while accepting some risk. Credit lets you use money now and repay later; the amount you owe is debt. Compare costs and risks before making financial choices.",
+    "sections": [
+      {
+        "title": "1. Savings and investments",
+        "explanation": "Common savings products include savings accounts, fixed deposits and current accounts. Common investments include shares, unit trusts and property.",
+        "comparison": [
+          {
+            "type": "Savings account",
+            "liquidity": "Usually easy to withdraw",
+            "risk": "Generally lower risk",
+            "return": "Usually modest interest"
+          },
+          {
+            "type": "Fixed deposit",
+            "liquidity": "Money is kept for a set term; early withdrawal may reduce returns",
+            "risk": "Generally lower risk",
+            "return": "Interest is agreed for the term"
+          },
+          {
+            "type": "Current account",
+            "liquidity": "Easy access for payments",
+            "risk": "Low risk for the deposited amount",
+            "return": "Usually little or no interest"
+          },
+          {
+            "type": "Shares or unit trusts",
+            "liquidity": "Can often be sold, but price and timing matter",
+            "risk": "Value can rise or fall",
+            "return": "May come from dividends and/or price changes"
+          },
+          {
+            "type": "Property",
+            "liquidity": "Usually takes time to sell",
+            "risk": "Prices and rental income can change",
+            "return": "May come from rent and/or an increase in value"
+          }
+        ],
+        "key_idea": "Liquidity means how quickly and easily an asset can be turned into cash without losing much value. Higher possible returns often come with higher risk; returns are not guaranteed."
+      },
+      {
+        "title": "2. Simple interest",
+        "rule": "I = P × r × t; total amount = P + I",
+        "variables": {
+          "I": "interest earned",
+          "P": "principal (starting amount)",
+          "r": "annual interest rate written as a decimal",
+          "t": "time in years"
+        },
+        "explanation": "Simple interest is calculated on the original principal only. Convert a percentage to a decimal by dividing by 100. Convert months to years by dividing by 12.",
+        "examples": [
+          {
+            "question": "RM2,000 earns simple interest at 3% per year for 2 years. Find the interest and final amount.",
+            "working": [
+              "r = 3/100 = 0.03 and t = 2.",
+              "I = 2,000 × 0.03 × 2 = RM120.",
+              "Final amount = principal + interest = 2,000 + 120."
+            ],
+            "answer": "Interest = RM120; final amount = RM2,120."
+          }
+        ]
+      },
+      {
+        "title": "3. Compound interest",
+        "rule": "MV = P(1 + r/n)^(nt)",
+        "variables": {
+          "MV": "matured value (principal plus interest)",
+          "P": "principal",
+          "r": "annual interest rate as a decimal",
+          "n": "number of compounding periods per year",
+          "t": "time in years"
+        },
+        "explanation": "With compound interest, each period’s interest is added to the balance. Later interest is earned on the new balance as well as the original principal. For annual compounding, n = 1; for quarterly compounding, n = 4.",
+        "examples": [
+          {
+            "question": "RM1,000 is saved at 5% compound interest per year for 2 years, compounded annually.",
+            "working": [
+              "P = 1,000, r = 0.05, n = 1 and t = 2.",
+              "MV = 1,000(1 + 0.05/1)^(1×2).",
+              "MV = 1,000(1.05)^2 = RM1,102.50.",
+              "Interest earned = 1,102.50 - 1,000."
+            ],
+            "answer": "Matured value = RM1,102.50; interest = RM102.50."
+          }
+        ],
+        "comparison": "For the same positive rate and principal, a longer period or more frequent compounding generally increases the matured value. Compare the exact terms given."
+      },
+      {
+        "title": "4. Investment return and risk",
+        "explanation": "An investment return can include income such as dividends or rent and a gain or loss when the investment is sold. A simple return-on-investment calculation is:",
+        "rule": "ROI (%) = (total return ÷ amount invested) × 100%",
+        "note": "For these exercises, total return means income received plus any gain in value, after subtracting costs when they are stated. Real-life fees, taxes and inflation may affect the final return.",
+        "factors": [
+          "The buying and selling prices",
+          "Dividends, rent or other income",
+          "Fees and other costs",
+          "How long the investment is held",
+          "Market changes and risk"
+        ]
+      },
+      {
+        "title": "5. Ringgit cost averaging for shares",
+        "rule": "Average cost per share = total amount invested ÷ total shares bought",
+        "explanation": "Investing a fixed amount regularly buys more shares when the price is lower and fewer when the price is higher. It spreads purchases over time, but it does not guarantee a profit or prevent losses.",
+        "examples": [
+          {
+            "question": "Invest RM200 when shares cost RM4 each, then RM200 when they cost RM5 each.",
+            "working": [
+              "First purchase: 200 ÷ 4 = 50 shares.",
+              "Second purchase: 200 ÷ 5 = 40 shares.",
+              "Total invested = RM400; total shares = 90.",
+              "Average cost per share = 400 ÷ 90 ≈ RM4.44."
+            ],
+            "answer": "About RM4.44 per share."
+          }
+        ]
+      },
+      {
+        "title": "6. Credit, debt and credit cards",
+        "explanation": "Credit is permission to pay later or borrow. Debt is the amount still owed. A credit card is convenient for purchases and may offer rewards, but overspending, finance charges and late fees can make purchases more expensive.",
+        "wise_use": [
+          "Borrow only what you can repay.",
+          "Check the statement and transaction details.",
+          "Pay the full statement balance by the due date when possible to avoid finance charges under the stated card terms.",
+          "Protect the card number, PIN and one-time codes; do not share them with strangers.",
+          "Check fees, interest rates, exchange rates and repayment conditions before using credit."
+        ],
+        "minimum_and_late_payments": "Paying only the minimum leaves a balance. The remaining balance may attract finance charges, so the debt can take longer and cost more to repay. A late payment may also trigger a fee. The minimum-payment percentage, interest calculation and fees depend on the card terms; use the values stated in each question.",
+        "foreign_online_purchase": "For a foreign-currency purchase, first convert the price and any shipping fee using the given exchange rate. Then add any stated foreign-transaction fee. Always use the rate and fee given in the question."
+      },
+      {
+        "title": "7. Flat-interest loans and instalments",
+        "rule": "I = P × r × t; total repayment A = P + I; monthly instalment = A ÷ number of months",
+        "variables": {
+          "P": "amount borrowed",
+          "r": "annual flat interest rate as a decimal",
+          "t": "loan term in years",
+          "A": "total amount repaid"
+        },
+        "explanation": "With flat interest, interest is calculated on the original loan amount for the whole term. If repayments are monthly, the number of instalments is 12 × the number of years. A longer term may lower each instalment but increase the total interest.",
+        "example": {
+          "question": "Borrow RM10,000 at 4% flat interest for 3 years.",
+          "working": [
+            "I = 10,000 × 0.04 × 3 = RM1,200.",
+            "A = 10,000 + 1,200 = RM11,200.",
+            "There are 3 × 12 = 36 monthly instalments.",
+            "Monthly instalment = 11,200 ÷ 36 ≈ RM311.11."
+          ],
+          "answer": "Total repayment = RM11,200; monthly instalment ≈ RM311.11."
+        }
+      }
+    ],
+    "quick_summary": [
+      "Simple interest: I = Prt.",
+      "Compound savings: MV = P(1 + r/n)^(nt).",
+      "Investment returns may include dividends, rent and a change in value; returns can be uncertain.",
+      "Liquidity is how easily an asset can be converted into cash.",
+      "Average share cost = total money invested ÷ total shares bought.",
+      "Paying only a credit card minimum can leave interest-bearing debt; late payment can add fees.",
+      "Flat-interest loan: A = P + Prt; monthly instalment = A ÷ number of months.",
+      "Use the rates, fees and repayment terms stated in the question."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Using a percentage such as 4% as 4 in a formula.",
+        "fix": "Convert it to a decimal: 4% = 0.04."
+      },
+      {
+        "mistake": "Using months as years in I = Prt.",
+        "fix": "Convert months to years: months ÷ 12."
+      },
+      {
+        "mistake": "Using simple interest when the question says compound interest.",
+        "fix": "Use MV = P(1 + r/n)^(nt) for compound interest."
+      },
+      {
+        "mistake": "Adding or subtracting share prices instead of finding the total shares bought.",
+        "fix": "For each purchase, calculate shares = amount invested ÷ price per share, then add the shares."
+      },
+      {
+        "mistake": "Thinking the minimum card payment clears the debt.",
+        "fix": "It pays only part of the balance; the remainder may incur interest and fees."
+      },
+      {
+        "mistake": "Calculating flat loan interest on a reducing balance.",
+        "fix": "For flat interest, use the original principal P for the whole stated term."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show your calculations and state any decision clearly. Currency, interest rates and fees in the questions are practice assumptions; follow the values stated, since actual product terms vary.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "short_response",
+        "question": "A person wants to keep emergency money that can be withdrawn easily. Which is generally more suitable: a savings account or a property investment? Give one reason.",
+        "solution_steps": [
+          "An emergency fund should be accessible when needed.",
+          "A savings account is generally easier and quicker to access than selling a property."
+        ],
+        "answer": "A savings account, because it is generally more liquid and easier to withdraw from.",
+        "marks": 2
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "simple_interest_calculation",
+        "question": "RM2,500 is deposited at 3% simple interest per year for 2 years. Find the interest and the final amount.",
+        "solution_steps": [
+          "Convert the rate: r = 3/100 = 0.03.",
+          "I = Prt = 2,500 × 0.03 × 2 = RM150.",
+          "Final amount = P + I = 2,500 + 150."
+        ],
+        "answer": "Interest = RM150; final amount = RM2,650.",
+        "marks": 3
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "simple_interest_with_months",
+        "question": "RM1,200 earns simple interest at 6% per year for 9 months. Calculate the interest.",
+        "solution_steps": [
+          "Convert time to years: t = 9/12 = 0.75 years.",
+          "Convert the rate: r = 0.06.",
+          "I = Prt = 1,200 × 0.06 × 0.75."
+        ],
+        "answer": "RM54",
+        "marks": 3
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "short_response",
+        "question": "State two sensible ways to use a credit card safely and manage the debt.",
+        "solution_steps": [
+          "Paying the full statement balance by the due date can help avoid finance charges under the card terms.",
+          "Protect the card details and PIN, and check the statement for unfamiliar transactions."
+        ],
+        "answer": "Any two suitable points, such as paying on time, checking statements, protecting card details, and spending within the amount you can repay.",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "compound_interest_calculation",
+        "question": "RM5,000 is saved at 4% per year, compounded quarterly, for 2 years. Find the matured value and interest earned.",
+        "solution_steps": [
+          "P = 5,000, r = 0.04, n = 4, t = 2.",
+          "MV = 5,000(1 + 0.04/4)^(4×2).",
+          "MV = 5,000(1.01)^8 ≈ RM5,414.28.",
+          "Interest = 5,414.28 - 5,000."
+        ],
+        "answer": "Matured value ≈ RM5,414.28; interest ≈ RM414.28.",
+        "marks": 4
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "investment_roi",
+        "question": "An investor spends RM5,000 on units, receives RM240 in dividends, then sells the units for RM5,300. Find the total return and ROI, ignoring other costs.",
+        "solution_steps": [
+          "Gain in value = 5,300 - 5,000 = RM300.",
+          "Total return = gain + dividends = 300 + 240 = RM540.",
+          "ROI = (540 ÷ 5,000) × 100%."
+        ],
+        "answer": "Total return = RM540; ROI = 10.8%.",
+        "marks": 3
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "ringgit_cost_averaging",
+        "question": "A student invests RM400 each month for three months. The share prices are RM4, RM5 and RM8 per share. How many shares are bought altogether, and what is the average cost per share?",
+        "solution_steps": [
+          "Month 1: 400 ÷ 4 = 100 shares.",
+          "Month 2: 400 ÷ 5 = 80 shares.",
+          "Month 3: 400 ÷ 8 = 50 shares.",
+          "Total shares = 100 + 80 + 50 = 230. Total invested = 3 × 400 = RM1,200.",
+          "Average cost per share = 1,200 ÷ 230 ≈ RM5.22."
+        ],
+        "answer": "230 shares; average cost ≈ RM5.22 per share.",
+        "marks": 4
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "foreign_currency_card_purchase",
+        "question": "An online item costs SGD120. Shipping is SGD10. The exchange rate is RM3.50 for SGD1, and the card charges a 1.5% foreign-transaction fee on the converted amount. Find the total card charge in ringgit.",
+        "solution_steps": [
+          "Total foreign-currency amount = SGD120 + SGD10 = SGD130.",
+          "Convert to ringgit: 130 × RM3.50 = RM455.",
+          "Fee = 1.5% × 455 = 0.015 × 455 = RM6.825.",
+          "Total = 455 + 6.825 = RM461.825; round to the nearest sen."
+        ],
+        "answer": "RM461.83",
+        "marks": 4
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "credit_card_balance_and_finance_charge",
+        "question": "A card statement balance is RM3,600. For this question, the minimum payment is the greater of 5% of the statement balance or RM50. The cardholder pays only the minimum. The remaining balance is charged 18% simple annual finance interest for 20 days using a 365-day year; ignore late fees and new purchases. Find the minimum payment, the finance charge and the new balance.",
+        "solution_steps": [
+          "5% of RM3,600 = 0.05 × 3,600 = RM180. The greater of RM180 and RM50 is RM180.",
+          "Remaining balance = 3,600 - 180 = RM3,420.",
+          "Finance charge = 3,420 × 0.18 × (20/365) ≈ RM33.73.",
+          "New balance = 3,420 + 33.73 = RM3,453.73."
+        ],
+        "answer": "Minimum payment = RM180; finance charge ≈ RM33.73; new balance ≈ RM3,453.73.",
+        "marks": 5
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "flat_interest_loan_decision",
+        "question": "A car costs RM80,000. The buyer pays a 10% down payment and borrows the rest at 4% flat interest per year for 5 years. Calculate the total repayment and monthly instalment. If the buyer can afford at most RM1,300 per month, is this loan affordable under the given terms?",
+        "solution_steps": [
+          "Down payment = 10% × 80,000 = RM8,000.",
+          "Principal borrowed = 80,000 - 8,000 = RM72,000.",
+          "Flat interest = Prt = 72,000 × 0.04 × 5 = RM14,400.",
+          "Total loan repayment = 72,000 + 14,400 = RM86,400.",
+          "Number of monthly instalments = 5 × 12 = 60. Monthly instalment = 86,400 ÷ 60 = RM1,440.",
+          "RM1,440 is greater than the RM1,300 monthly limit."
+        ],
+        "answer": "Total repayment = RM86,400; monthly instalment = RM1,440. It is not affordable under the stated monthly limit.",
+        "marks": 5
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 3 (KSSM)",
+      "url": "https://studentportal.my/wp-content/uploads/2023/03/Mathematics-Form-3.pdf",
+      "used_for": "Chapter 3 definitions, formulas, examples and scope for savings, investments, credit cards and loans."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 3",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-3-v2.pdf",
+      "used_for": "Learning standards 3.1.1–3.1.6 and 3.2.1–3.2.6."
+    }
+  ],
+  "copyright_note": "The explanations, examples and practice questions in this file are original learning materials informed by the user-provided textbook and syllabus. Credit-card fees and rates in exercises are stated assumptions, not general product advice."
+}
