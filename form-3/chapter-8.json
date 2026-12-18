@@ -1,0 +1,286 @@
+{
+  "form": 3,
+  "subject": "Mathematics",
+  "chapter": 8,
+  "title": "Loci in Two Dimensions",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Loci",
+      "Loci in Two Dimensions"
+    ],
+    "learning_standards": [
+      {
+        "code": "8.1.1",
+        "description": "Recognise loci in real situations and explain the meaning of a locus."
+      },
+      {
+        "code": "8.2.1",
+        "description": "Describe and construct loci defined by distances from fixed points or straight lines."
+      },
+      {
+        "code": "8.2.2",
+        "description": "Determine loci satisfying two or more conditions."
+      },
+      {
+        "code": "8.2.3",
+        "description": "Solve problems involving loci, including distance inequalities."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "A locus is the set of all points that satisfy a given condition. Loci is the plural. In a plane, a locus may be a circle, a straight line, several lines, or a region.",
+    "sections": [
+      {
+        "title": "1. Understand a locus",
+        "explanation": "Imagine moving a point while keeping a rule true. Every position that follows the rule belongs to the locus. For example, the tip of a rotating hand traces a circle when the hand has a fixed length.",
+        "method": [
+          "Identify what stays fixed.",
+          "Identify the distance or other condition.",
+          "Describe or construct every point that satisfies it."
+        ]
+      },
+      {
+        "title": "2. Fixed distance from a point",
+        "explanation": "All points at a fixed positive distance r from a point O form a circle with centre O and radius r.",
+        "method": [
+          "Mark O.",
+          "Set the compass to radius r.",
+          "Draw the circle and label its centre and radius."
+        ],
+        "example": {
+          "question": "Describe the locus of points 4 cm from O.",
+          "working": [
+            "The distance from O is fixed at 4 cm.",
+            "Draw a circle with centre O and radius 4 cm."
+          ],
+          "answer": "A circle centred at O with radius 4 cm."
+        }
+      },
+      {
+        "title": "3. Equal distances from two points",
+        "explanation": "All points equally far from two distinct points A and B lie on the perpendicular bisector of AB.",
+        "method": [
+          "Join A to B.",
+          "With the compass set wider than half of AB, draw arcs from A and B that intersect on both sides of AB.",
+          "Join the two intersections. This line crosses AB at its midpoint at 90°."
+        ]
+      },
+      {
+        "title": "4. Distance from a straight line",
+        "explanation": "Distance from a point to a straight line means the shortest, perpendicular distance. Points at a fixed positive distance d from a line form two parallel lines, one on each side.",
+        "method": [
+          "Draw a perpendicular to the given line.",
+          "Mark points d units away on each side.",
+          "Through each mark, draw a line parallel to the given line."
+        ]
+      },
+      {
+        "title": "5. Equal distances from two lines",
+        "explanation": "For two distinct parallel lines, the locus is the parallel line halfway between them. For two intersecting lines, the locus consists of both angle bisectors.",
+        "method": [
+          "For parallel lines, measure the perpendicular gap and mark its midpoint. Draw the parallel line through it.",
+          "For intersecting lines, construct the bisector of each of the two pairs of opposite angles."
+        ],
+        "example": {
+          "question": "Two parallel lines are 10 cm apart. Where are points equidistant from them?",
+          "working": [
+            "Half of the perpendicular gap is 10 ÷ 2 = 5 cm.",
+            "Draw the line parallel to both, 5 cm from each."
+          ],
+          "answer": "The middle parallel line."
+        }
+      },
+      {
+        "title": "6. Two or more conditions",
+        "explanation": "Draw the locus for each condition. Points that satisfy both conditions are where the loci meet. A condition such as distance at most 3 cm describes a region including its boundary.",
+        "example": {
+          "question": "A point is 5 cm from O and equally far from A and B. How do you find it?",
+          "working": [
+            "Draw the circle centred at O with radius 5 cm.",
+            "Construct the perpendicular bisector of AB.",
+            "Mark every intersection of the circle and bisector."
+          ],
+          "answer": "The intersection point or points satisfy both conditions."
+        }
+      },
+      {
+        "title": "7. Distance inequalities",
+        "explanation": "Distance less than r from a point gives the inside of a circle, excluding the circle. Distance at most r includes the boundary. Distance greater than r gives the outside. For a straight line, use perpendicular distance and the corresponding parallel boundaries.",
+        "note": "A locus in three dimensions can be a surface, such as a sphere. This chapter focuses on points and regions in a plane."
+      }
+    ],
+    "quick_summary": [
+      "Fixed distance from a point gives a circle.",
+      "Equal distance from two points gives a perpendicular bisector.",
+      "Fixed distance from a line gives two parallel lines.",
+      "Equal distance from parallel lines gives the middle parallel line.",
+      "Equal distance from intersecting lines gives both angle bisectors.",
+      "For multiple conditions, keep only points satisfying every condition."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Drawing one parallel line for a fixed distance from a line.",
+        "fix": "Draw a parallel on each side unless the question restricts the region."
+      },
+      {
+        "mistake": "Measuring distance to a line along a slant.",
+        "fix": "Measure the perpendicular distance."
+      },
+      {
+        "mistake": "Using only one angle bisector for intersecting lines.",
+        "fix": "Include both angle bisectors when the full locus is requested."
+      },
+      {
+        "mistake": "Including a boundary for a strict inequality.",
+        "fix": "Check whether the condition says less than or at most."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Draw and label each locus where useful. Show construction lines or calculations and check all conditions.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "A locus is the set of all points that satisfy a given ____.",
+        "solution_steps": [
+          "The rule that each point must follow is called a condition."
+        ],
+        "answer": "condition",
+        "marks": 1
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "describe_locus",
+        "question": "Describe the locus of points exactly 4 cm from a fixed point P.",
+        "solution_steps": [
+          "Every point must be 4 cm from P.",
+          "These points form a circle with centre P and radius 4 cm."
+        ],
+        "answer": "A circle centred at P with radius 4 cm.",
+        "marks": 2
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "fill_in_explain",
+        "question": "The locus of points equally far from two distinct points A and B is the ____ of AB. Explain briefly.",
+        "solution_steps": [
+          "A point on the perpendicular bisector is equally far from A and B."
+        ],
+        "answer": "Perpendicular bisector",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "describe_locus",
+        "question": "Describe the locus of points 3 cm from an infinite straight line l.",
+        "solution_steps": [
+          "Measure 3 cm perpendicular to l on each side.",
+          "Draw a parallel line through each mark."
+        ],
+        "answer": "Two lines parallel to l, one 3 cm away on each side.",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "construct_locus",
+        "question": "Two parallel lines are 8 cm apart. Construct the locus of points equally distant from them and state its distance from each line.",
+        "solution_steps": [
+          "Draw a perpendicular across the gap.",
+          "Mark its midpoint, 8 ÷ 2 = 4 cm from each line.",
+          "Draw the parallel line through the midpoint."
+        ],
+        "answer": "The middle parallel line, 4 cm from each.",
+        "marks": 3
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "angle_bisectors",
+        "question": "Two straight lines intersect at 60°. Describe the full locus of points equally distant from the lines. What angles do the locus lines make with the first line?",
+        "solution_steps": [
+          "The intersecting lines form angles of 60° and 120°.",
+          "Bisect each angle: 60° ÷ 2 = 30° and 120° ÷ 2 = 60°.",
+          "The two angle bisectors are perpendicular."
+        ],
+        "answer": "Both angle bisectors, making acute angles of 30° and 60° with the first line.",
+        "marks": 4
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "intersect_loci",
+        "question": "A is at (−3, 0) and B is at (3, 0). Coordinates are in cm. Find all points 4 cm from O = (0, 0) and equally far from A and B.",
+        "solution_steps": [
+          "The perpendicular bisector of AB is the y-axis, x = 0.",
+          "The circle centred at O with radius 4 has equation x² + y² = 16.",
+          "With x = 0, y² = 16, so y = 4 or −4."
+        ],
+        "answer": "(0, 4) and (0, −4)",
+        "marks": 4
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "distance_region",
+        "question": "A point is at least 2 cm and at most 5 cm from O. Describe the region and find its area.",
+        "solution_steps": [
+          "Draw concentric circles of radii 2 cm and 5 cm.",
+          "The region lies between the circles and includes both boundaries.",
+          "Area = π(5² − 2²) = 21π cm²."
+        ],
+        "answer": "The closed ring between the circles; area 21π cm².",
+        "marks": 4
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "combined_loci",
+        "question": "Two points A and B are 6 cm apart. A point P must be 5 cm from A and 5 cm from B. Find the possible positions of P relative to the midpoint M of AB.",
+        "solution_steps": [
+          "P lies on the perpendicular bisector of AB, so AM = 3 cm and PM is perpendicular to AB.",
+          "In right triangle AMP, PM² = 5² − 3² = 16.",
+          "PM = 4 cm.",
+          "There is one position on each side of AB."
+        ],
+        "answer": "Two points on the perpendicular bisector, each 4 cm from M.",
+        "marks": 5
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "combined_loci_coordinates",
+        "question": "Coordinates are in cm. Find all points exactly 3 cm from the line y = 0 and 5 cm from O = (0, 0). Which points remain if y > 0?",
+        "solution_steps": [
+          "Distance from y = 0 is |y|, so y = 3 or y = −3.",
+          "Distance from O gives x² + y² = 25.",
+          "For either value of y, x² = 25 − 9 = 16, so x = 4 or −4.",
+          "The condition y > 0 keeps only the points with y = 3."
+        ],
+        "answer": "All points are (4, 3), (−4, 3), (4, −3), (−4, −3). With y > 0, keep (4, 3) and (−4, 3).",
+        "marks": 5
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 3 (KSSM)",
+      "url": "https://studentportal.my/wp-content/uploads/2023/03/Mathematics-Form-3.pdf",
+      "used_for": "Chapter 8 topic reference."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 3",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-3-v2.pdf",
+      "used_for": "Learning standards 8.1.1–8.2.3."
+    }
+  ],
+  "copyright_note": "Explanations and practice questions are original learning materials informed by the syllabus."
+}
