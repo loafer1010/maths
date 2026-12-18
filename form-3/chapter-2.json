@@ -1,0 +1,365 @@
+{
+  "form": 3,
+  "subject": "Mathematics",
+  "chapter": 2,
+  "title": "Standard Form",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Significant Figures",
+      "Standard Form"
+    ],
+    "learning_standards": [
+      {
+        "code": "2.1.1",
+        "description": "Explain significant figures and determine how many significant figures a number has."
+      },
+      {
+        "code": "2.1.2",
+        "description": "Round a number to a stated number of significant figures."
+      },
+      {
+        "code": "2.2.1",
+        "description": "Recognise and write numbers in standard form."
+      },
+      {
+        "code": "2.2.2",
+        "description": "Perform basic arithmetic operations with numbers in standard form."
+      },
+      {
+        "code": "2.2.3",
+        "description": "Solve problems involving numbers in standard form."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "Significant figures tell us how precise a measured or rounded number is. Standard form is a compact way to write very large or very small numbers using powers of 10.",
+    "sections": [
+      {
+        "title": "1. Significant figures (s.f.)",
+        "key_rules": [
+          "Every non-zero digit is significant.",
+          "A zero between non-zero digits is significant.",
+          "Zeros before the first non-zero digit are not significant; they only show place value.",
+          "A zero at the end of a decimal is significant because it shows precision.",
+          "A zero at the end of a whole number can be ambiguous unless the required accuracy is stated."
+        ],
+        "explanation": "Start counting at the first non-zero digit. Continue counting through all following digits, including zeros between digits and meaningful zeros at the end of a decimal.",
+        "examples": [
+          {
+            "question": "How many significant figures are in 0.005080?",
+            "working": [
+              "Ignore the zeros before 5; they are leading zeros.",
+              "The digits 5, 0, 8 and the final decimal zero are significant."
+            ],
+            "answer": "4 significant figures"
+          },
+          {
+            "question": "Round 48,763 to 3 significant figures.",
+            "working": [
+              "The first 3 significant digits are 4, 8 and 7.",
+              "The next digit is 6, so round 7 up to 8.",
+              "Replace the remaining places with zeros: 48,800."
+            ],
+            "answer": "48,800 (3 s.f.), or 4.88 × 10^4"
+          }
+        ]
+      },
+      {
+        "title": "2. Rounding to significant figures",
+        "method": [
+          "Find the first non-zero digit; this is the first significant figure.",
+          "Count to the required number of significant figures.",
+          "Look at the next digit: 5 or more means round up; 4 or less means keep the digit.",
+          "Remove later decimal digits, or replace later whole-number places with zeros. Keep a decimal zero if it is needed to show the stated precision."
+        ],
+        "examples": [
+          {
+            "question": "Round 0.008025 to 2 significant figures.",
+            "working": [
+              "The first two significant digits are 8 and 0.",
+              "The next digit is 2, which is less than 5, so keep the 0.",
+              "The result is 0.0080; the final zero shows 2 significant figures."
+            ],
+            "answer": "0.0080 (2 s.f.)"
+          }
+        ]
+      },
+      {
+        "title": "3. Standard form",
+        "rule": "A × 10^n, where 1 ≤ A < 10 and n is an integer.",
+        "explanation": "The first part, A, must be at least 1 but less than 10. The exponent n tells how many places the decimal point has moved.",
+        "method": [
+          "Move the decimal point until exactly one non-zero digit is to its left. This gives A.",
+          "Count how many places the decimal point moved. This gives the size of n.",
+          "If the original number is 10 or greater, n is positive. If it is between 0 and 1, n is negative.",
+          "Check that 1 ≤ A < 10."
+        ],
+        "examples": [
+          {
+            "question": "Write 5,280,000 in standard form.",
+            "working": [
+              "Move the decimal point 6 places left: 5.28.",
+              "The original number is greater than 1, so the exponent is positive."
+            ],
+            "answer": "5.28 × 10^6"
+          },
+          {
+            "question": "Write 0.000073 in standard form.",
+            "working": [
+              "Move the decimal point 5 places right to get 7.3.",
+              "The original number is between 0 and 1, so use a negative exponent."
+            ],
+            "answer": "7.3 × 10^-5"
+          },
+          {
+            "question": "Write 4.06 × 10^-3 as an ordinary number.",
+            "working": [
+              "A negative exponent means move the decimal point 3 places left.",
+              "4.06 becomes 0.00406."
+            ],
+            "answer": "0.00406"
+          }
+        ]
+      },
+      {
+        "title": "4. Multiplication and division in standard form",
+        "rules": [
+          "(a × 10^m)(b × 10^n) = (a × b) × 10^(m+n)",
+          "(a × 10^m) ÷ (b × 10^n) = (a ÷ b) × 10^(m-n)"
+        ],
+        "explanation": "For multiplication, multiply the numbers in front and add the powers of 10. For division, divide the numbers in front and subtract the powers of 10. Then adjust the answer so its first number is between 1 and 10.",
+        "examples": [
+          {
+            "question": "Calculate (3 × 10^4)(2 × 10^3).",
+            "working": [
+              "Multiply the coefficients: 3 × 2 = 6.",
+              "Add the exponents: 10^(4+3) = 10^7."
+            ],
+            "answer": "6 × 10^7"
+          },
+          {
+            "question": "Calculate (8.4 × 10^-3) ÷ (2.1 × 10^-5).",
+            "working": [
+              "Divide the coefficients: 8.4 ÷ 2.1 = 4.",
+              "Subtract the exponents: (-3) - (-5) = 2."
+            ],
+            "answer": "4 × 10^2"
+          }
+        ]
+      },
+      {
+        "title": "5. Addition and subtraction in standard form",
+        "explanation": "Before adding or subtracting, make the powers of 10 the same. Then add or subtract the coefficients and write the result in standard form.",
+        "examples": [
+          {
+            "question": "Calculate 3.2 × 10^5 + 4.5 × 10^4.",
+            "working": [
+              "Rewrite 4.5 × 10^4 as 0.45 × 10^5.",
+              "Add the coefficients: (3.2 + 0.45) × 10^5.",
+              "3.65 is between 1 and 10, so the result is already in standard form."
+            ],
+            "answer": "3.65 × 10^5"
+          }
+        ]
+      },
+      {
+        "title": "6. Significant figures in calculations",
+        "explanation": "When a question asks for a result to a certain number of significant figures, do the calculation first, then round the final result to the requested precision. Follow the order of operations.",
+        "examples": [
+          {
+            "question": "Calculate (2.57 × 4.5) + 0.45, giving the answer to 2 significant figures.",
+            "working": [
+              "Multiply first: 2.57 × 4.5 = 11.565.",
+              "Then add: 11.565 + 0.45 = 12.015.",
+              "To 2 significant figures, 12.015 rounds to 12."
+            ],
+            "answer": "12 (2 s.f.)"
+          }
+        ]
+      }
+    ],
+    "quick_summary": [
+      "Significant figures start at the first non-zero digit.",
+      "Leading zeros do not count; zeros between significant digits do count.",
+      "Standard form is A × 10^n with 1 ≤ A < 10.",
+      "Large numbers use positive powers of 10; numbers between 0 and 1 use negative powers.",
+      "For multiplication, multiply coefficients and add exponents.",
+      "For division, divide coefficients and subtract exponents.",
+      "For addition or subtraction, first make the powers of 10 the same.",
+      "Round only after completing the calculation unless told otherwise."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Counting leading zeros as significant figures.",
+        "fix": "Leading zeros only locate the decimal point; begin counting at the first non-zero digit."
+      },
+      {
+        "mistake": "Writing 0.72 × 10^5 as standard form.",
+        "fix": "The coefficient must be at least 1 and less than 10, so rewrite it as 7.2 × 10^4."
+      },
+      {
+        "mistake": "Adding exponents when dividing powers of 10.",
+        "fix": "For division, subtract the denominator exponent from the numerator exponent."
+      },
+      {
+        "mistake": "Adding standard-form numbers before matching their powers of 10.",
+        "fix": "Rewrite them with the same power of 10 first, then add or subtract the coefficients."
+      },
+      {
+        "mistake": "Rounding intermediate values too early.",
+        "fix": "Keep enough digits during the working and round the final answer at the end."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show your working. For each question, include the significant-figure rule or standard-form rule you use, then state the final answer clearly.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in_explain",
+        "question": "How many significant figures are in 0.00470? Fill in the blank and explain which zeros count: ____ significant figures.",
+        "solution_steps": [
+          "The zeros before 4 are leading zeros, so they do not count.",
+          "The digits 4 and 7 count, and the final zero after the decimal point counts."
+        ],
+        "answer": "3 significant figures",
+        "marks": 2
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "rounding_show_work",
+        "question": "Round 0.0008462 to 2 significant figures.",
+        "solution_steps": [
+          "The first two significant digits are 8 and 4.",
+          "The next digit is 6, so round 4 up to 5.",
+          "Keep the place value: 0.00085."
+        ],
+        "answer": "0.00085 (2 s.f.)",
+        "marks": 2
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "convert_to_standard_form",
+        "question": "Write 7,250,000 in standard form.",
+        "solution_steps": [
+          "Move the decimal point 6 places left to make 7.25.",
+          "The original number is greater than 1, so use a positive exponent."
+        ],
+        "answer": "7.25 × 10^6",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "convert_from_standard_form",
+        "question": "Write 4.06 × 10^-3 as an ordinary number.",
+        "solution_steps": [
+          "The exponent is -3, so move the decimal point 3 places left.",
+          "4.06 becomes 0.00406."
+        ],
+        "answer": "0.00406",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "rounding_show_work",
+        "question": "Round 56,784 to 3 significant figures. Give the answer in ordinary form and in standard form.",
+        "solution_steps": [
+          "The first three significant digits are 5, 6 and 7.",
+          "The next digit is 8, so round 7 up to 8.",
+          "Replace the remaining places with zeros: 56,800.",
+          "In standard form, 56,800 = 5.68 × 10^4."
+        ],
+        "answer": "56,800 = 5.68 × 10^4 (3 s.f.)",
+        "marks": 3
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "standard_form_multiplication",
+        "question": "Calculate (2.4 × 10^5)(3 × 10^-2). Give the answer in standard form.",
+        "solution_steps": [
+          "Multiply the coefficients: 2.4 × 3 = 7.2.",
+          "Add the exponents: 5 + (-2) = 3.",
+          "Combine the result: 7.2 × 10^3, which is standard form."
+        ],
+        "answer": "7.2 × 10^3",
+        "marks": 3
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "standard_form_division",
+        "question": "Calculate (8.4 × 10^-6) ÷ (2.1 × 10^-3). Give the answer in standard form.",
+        "solution_steps": [
+          "Divide the coefficients: 8.4 ÷ 2.1 = 4.",
+          "Subtract the exponents: -6 - (-3) = -3.",
+          "Combine the result: 4 × 10^-3."
+        ],
+        "answer": "4 × 10^-3",
+        "marks": 3
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "standard_form_addition",
+        "question": "Calculate 3.6 × 10^5 + 4.8 × 10^4. Give the answer in standard form.",
+        "solution_steps": [
+          "Rewrite 4.8 × 10^4 as 0.48 × 10^5.",
+          "Add the coefficients: (3.6 + 0.48) × 10^5 = 4.08 × 10^5.",
+          "The coefficient 4.08 is between 1 and 10."
+        ],
+        "answer": "4.08 × 10^5",
+        "marks": 3
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "multi_step_standard_form",
+        "question": "Calculate (4.8 × 10^7 + 3.6 × 10^6) ÷ (1.2 × 10^2). Give the answer in standard form.",
+        "solution_steps": [
+          "Make the powers of 10 match in the numerator: 3.6 × 10^6 = 0.36 × 10^7.",
+          "Add: (4.8 + 0.36) × 10^7 = 5.16 × 10^7.",
+          "Divide the coefficients: 5.16 ÷ 1.2 = 4.3.",
+          "Subtract the exponents: 7 - 2 = 5."
+        ],
+        "answer": "4.3 × 10^5",
+        "marks": 4
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "multi_step_standard_form",
+        "question": "Evaluate (6.4 × 10^-6 × 2.5 × 10^8) ÷ (4 × 10^-2). Give your answer in standard form.",
+        "solution_steps": [
+          "Multiply the numerator coefficients: 6.4 × 2.5 = 16.",
+          "Add the numerator exponents: -6 + 8 = 2, so the numerator is 16 × 10^2 = 1.6 × 10^3.",
+          "Divide coefficients: 1.6 ÷ 4 = 0.4. Subtract exponents: 3 - (-2) = 5.",
+          "This gives 0.4 × 10^5, which is not standard form. Rewrite it as 4 × 10^4."
+        ],
+        "answer": "4 × 10^4",
+        "marks": 4
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 3 (KSSM)",
+      "url": "https://studentportal.my/wp-content/uploads/2023/03/Mathematics-Form-3.pdf",
+      "used_for": "Chapter 2 concepts and scope: significant figures, rounding and standard-form calculations."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 3",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-3-v2.pdf",
+      "used_for": "Learning standards 2.1.1–2.1.2 and 2.2.1–2.2.3."
+    }
+  ],
+  "copyright_note": "The explanations, examples and practice questions in this file are original learning materials informed by the user-provided textbook and syllabus."
+}
