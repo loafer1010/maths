@@ -1,0 +1,329 @@
+{
+  "form": 3,
+  "subject": "Mathematics",
+  "chapter": 5,
+  "title": "Trigonometric Ratios",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Sine, Cosine and Tangent of Acute Angles in Right-angled Triangles"
+    ],
+    "learning_standards": [
+      {
+        "code": "5.1.1",
+        "description": "Identify opposite and adjacent sides relative to an acute angle."
+      },
+      {
+        "code": "5.1.2",
+        "description": "Use proportional sides of similar right triangles to define sine, cosine and tangent."
+      },
+      {
+        "code": "5.1.3",
+        "description": "Explain how the ratios change as the angle changes, including the endpoint values."
+      },
+      {
+        "code": "5.1.4",
+        "description": "Determine trigonometric ratios and explore tan θ = sin θ / cos θ."
+      },
+      {
+        "code": "5.1.5",
+        "description": "Find exact ratios for 30°, 45° and 60° without a calculator."
+      },
+      {
+        "code": "5.1.6",
+        "description": "Calculate values and angles using sine, cosine and tangent."
+      },
+      {
+        "code": "5.1.7",
+        "description": "Solve problems involving trigonometric ratios, including elevation, depression and 3D objects."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "Trigonometric ratios connect an acute angle in a right-angled triangle to ratios of its side lengths. Once you identify the sides, you can find missing lengths or angles.",
+    "sections": [
+      {
+        "title": "1. Identify the three sides",
+        "explanation": "The hypotenuse is opposite the right angle and is the longest side. Choose an acute angle θ. The opposite side is across from θ. The adjacent side touches θ and is not the hypotenuse. Opposite and adjacent switch when you choose the other acute angle.",
+        "example": {
+          "question": "A right triangle has sides 3 cm, 4 cm and 5 cm. Relative to θ, the 3 cm side is opposite. Identify the other sides.",
+          "working": [
+            "The longest side, 5 cm, is the hypotenuse.",
+            "The remaining side, 4 cm, is adjacent to θ."
+          ],
+          "answer": "Opposite = 3 cm, adjacent = 4 cm, hypotenuse = 5 cm."
+        }
+      },
+      {
+        "title": "2. The three ratios",
+        "rules": [
+          "sin θ = opposite / hypotenuse",
+          "cos θ = adjacent / hypotenuse",
+          "tan θ = opposite / adjacent",
+          "tan θ = sin θ / cos θ, when cos θ ≠ 0"
+        ],
+        "explanation": "Triangles with the same acute angle are similar, so corresponding side ratios stay the same even when the triangles are different sizes.",
+        "example": {
+          "question": "Relative to θ, the opposite, adjacent and hypotenuse are 5, 12 and 13 cm. Find the three ratios.",
+          "working": [
+            "sin θ = 5/13.",
+            "cos θ = 12/13.",
+            "tan θ = 5/12."
+          ],
+          "answer": "sin θ = 5/13, cos θ = 12/13, tan θ = 5/12."
+        }
+      },
+      {
+        "title": "3. How the angle changes the ratios",
+        "explanation": "As θ increases from 0° towards 90°, sine increases, cosine decreases and tangent increases. At 0°, sin = 0, cos = 1 and tan = 0. At 90°, sin = 1 and cos = 0, so tan is undefined. These endpoint values extend the ratios beyond the acute angles of a right triangle."
+      },
+      {
+        "title": "4. Exact values for special angles",
+        "explanation": "Use half of an equilateral triangle for 30° and 60°. Its side ratio is 1 : √3 : 2. Use an isosceles right triangle for 45°. Its side ratio is 1 : 1 : √2.",
+        "table": [
+          {
+            "angle": "30°",
+            "sin": "1/2",
+            "cos": "√3/2",
+            "tan": "1/√3"
+          },
+          {
+            "angle": "45°",
+            "sin": "√2/2",
+            "cos": "√2/2",
+            "tan": "1"
+          },
+          {
+            "angle": "60°",
+            "sin": "√3/2",
+            "cos": "1/2",
+            "tan": "√3"
+          }
+        ],
+        "example": {
+          "question": "Find 2 cos 30° − sin 60° without a calculator.",
+          "working": [
+            "cos 30° = √3/2 and sin 60° = √3/2.",
+            "2(√3/2) − √3/2 = √3 − √3/2."
+          ],
+          "answer": "√3/2"
+        }
+      },
+      {
+        "title": "5. Find a missing side or angle",
+        "method": [
+          "Mark θ and label the opposite, adjacent and hypotenuse.",
+          "Choose the ratio containing the known side and the unknown side.",
+          "Substitute the values and rearrange.",
+          "For an unknown angle, use sin⁻¹, cos⁻¹ or tan⁻¹. Set the calculator to degree mode.",
+          "Round only the final answer to the requested precision."
+        ],
+        "examples": [
+          {
+            "question": "The hypotenuse is 10 cm and θ = 35°. Find the opposite side to 2 decimal places.",
+            "working": [
+              "sin 35° = opposite / 10.",
+              "Opposite = 10 sin 35° ≈ 5.7358 cm."
+            ],
+            "answer": "5.74 cm"
+          },
+          {
+            "question": "The opposite side is 7 cm and the adjacent side is 10 cm. Find θ to 2 decimal places.",
+            "working": [
+              "tan θ = 7/10 = 0.7.",
+              "θ = tan⁻¹(0.7) ≈ 34.992°."
+            ],
+            "answer": "34.99°"
+          }
+        ],
+        "angle_units": "One degree contains 60 minutes. For example, 36° 24′ = 36 + 24/60 = 36.4°."
+      },
+      {
+        "title": "6. Elevation, depression and 3D problems",
+        "explanation": "An angle of elevation is measured upwards from a horizontal line. An angle of depression is measured downwards from a horizontal line. Draw a right triangle and mark the horizontal distance and vertical height. In 3D, you may first need the diagonal of the base using Pythagoras.",
+        "example": {
+          "question": "A person stands 20 m from a building. From eye level, the angle of elevation to the roof is 30°. Find the height above eye level.",
+          "working": [
+            "tan 30° = height / 20.",
+            "Height = 20 tan 30° = 20/√3 m."
+          ],
+          "answer": "Approximately 11.55 m above eye level."
+        }
+      }
+    ],
+    "quick_summary": [
+      "Label the sides relative to the chosen angle.",
+      "Sine uses opposite and hypotenuse. Cosine uses adjacent and hypotenuse. Tangent uses opposite and adjacent.",
+      "Use inverse trigonometric functions to find angles.",
+      "For elevation and depression, start from the horizontal."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Treating the side opposite the right angle as the adjacent side.",
+        "fix": "That side is the hypotenuse. The adjacent side touches θ and is not the hypotenuse."
+      },
+      {
+        "mistake": "Using radians on the calculator for a question in degrees.",
+        "fix": "Check that the calculator is in degree mode."
+      },
+      {
+        "mistake": "Reading sin⁻¹ as 1/sin.",
+        "fix": "Here sin⁻¹ means the inverse sine function used to find an angle."
+      },
+      {
+        "mistake": "Using the sloping distance as the horizontal distance.",
+        "fix": "Draw and label the right triangle before choosing a ratio."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show your working. Give exact values for special angles and round other answers as requested.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in_explain",
+        "question": "Relative to θ, a right triangle has opposite side 3 cm, adjacent side 4 cm and hypotenuse 5 cm. Fill in sin θ = ___, cos θ = ___ and tan θ = ___.",
+        "solution_steps": [
+          "sin θ = opposite/hypotenuse = 3/5.",
+          "cos θ = adjacent/hypotenuse = 4/5.",
+          "tan θ = opposite/adjacent = 3/4."
+        ],
+        "answer": "3/5, 4/5, 3/4",
+        "marks": 3
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "ratio_calculation",
+        "question": "Relative to θ, the opposite side is 5 cm and the adjacent side is 12 cm. The hypotenuse is 13 cm. Find sin θ.",
+        "solution_steps": [
+          "Use sin θ = opposite/hypotenuse.",
+          "Substitute the lengths: sin θ = 5/13."
+        ],
+        "answer": "5/13",
+        "marks": 2
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "Without a calculator, fill in sin 60° = ___, cos 60° = ___ and tan 60° = ___.",
+        "solution_steps": [
+          "Use the 30°–60°–90° triangle with side ratio 1 : √3 : 2.",
+          "For 60°, opposite = √3, adjacent = 1 and hypotenuse = 2.",
+          "Apply each ratio."
+        ],
+        "answer": "√3/2, 1/2, √3",
+        "marks": 3
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "short_response",
+        "question": "As an acute angle increases, what happens to sine and cosine?",
+        "solution_steps": [
+          "Sine increases as the opposite-to-hypotenuse ratio increases.",
+          "Cosine decreases as the adjacent-to-hypotenuse ratio decreases."
+        ],
+        "answer": "Sine increases and cosine decreases.",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "find_side",
+        "question": "A right triangle has hypotenuse 10 cm and θ = 35°. Find the opposite side to 2 decimal places.",
+        "solution_steps": [
+          "sin 35° = opposite/10.",
+          "Opposite = 10 sin 35° ≈ 5.7358 cm.",
+          "Round to 2 decimal places."
+        ],
+        "answer": "5.74 cm",
+        "marks": 3
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "find_side",
+        "question": "A right triangle has adjacent side 8 cm and θ = 42°. Find the opposite side to 2 decimal places.",
+        "solution_steps": [
+          "tan 42° = opposite/8.",
+          "Opposite = 8 tan 42° ≈ 7.2032 cm.",
+          "Round to 2 decimal places."
+        ],
+        "answer": "7.20 cm",
+        "marks": 3
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "find_angle",
+        "question": "A right triangle has opposite side 7 cm and adjacent side 10 cm. Find θ to 2 decimal places.",
+        "solution_steps": [
+          "tan θ = 7/10 = 0.7.",
+          "In degree mode, θ = tan⁻¹(0.7) ≈ 34.992°.",
+          "Round to 2 decimal places."
+        ],
+        "answer": "34.99°",
+        "marks": 3
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "exact_value",
+        "question": "Without a calculator, evaluate 2 cos 30° − sin 60°.",
+        "solution_steps": [
+          "cos 30° = √3/2 and sin 60° = √3/2.",
+          "2(√3/2) − √3/2 = √3 − √3/2.",
+          "Simplify to √3/2."
+        ],
+        "answer": "√3/2",
+        "marks": 3
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "angle_of_depression",
+        "question": "An observation platform is 18 m above level ground. The angle of depression from the platform to a point on the ground is 32°. Find the horizontal distance to the point to 2 decimal places.",
+        "solution_steps": [
+          "The angle of elevation from the ground is also 32° because the horizontal lines are parallel.",
+          "Let d be the horizontal distance. Then tan 32° = 18/d.",
+          "Rearrange: d = 18/tan 32° ≈ 28.8060 m.",
+          "Round to 2 decimal places."
+        ],
+        "answer": "28.81 m",
+        "marks": 5
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "three_dimensional_problem",
+        "question": "A rectangular room is 6 m wide, 8 m long and 12 m high. A line joins one floor corner to the opposite top corner. Find the angle the line makes with the floor and its length, both to 2 decimal places.",
+        "solution_steps": [
+          "The floor diagonal is √(6² + 8²) = 10 m.",
+          "The line, floor diagonal and vertical height form a right triangle.",
+          "tan θ = 12/10, so θ = tan⁻¹(1.2) ≈ 50.19°.",
+          "Line length = √(10² + 12²) = √244 ≈ 15.62 m."
+        ],
+        "answer": "Angle ≈ 50.19°; length ≈ 15.62 m.",
+        "marks": 5
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 3 (KSSM)",
+      "url": "https://studentportal.my/wp-content/uploads/2023/03/Mathematics-Form-3.pdf",
+      "used_for": "Chapter 5 concepts and topic sequence."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 3",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-3-v2.pdf",
+      "used_for": "Learning standards 5.1.1–5.1.7."
+    }
+  ],
+  "copyright_note": "Explanations, examples and practice questions are original learning materials informed by the user-provided textbook and syllabus."
+}
