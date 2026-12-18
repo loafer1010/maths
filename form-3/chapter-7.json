@@ -1,0 +1,292 @@
+{
+  "form": 3,
+  "subject": "Mathematics",
+  "chapter": 7,
+  "title": "Plans and Elevations",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Orthogonal Projections",
+      "Plans and Elevations"
+    ],
+    "learning_standards": [
+      {
+        "code": "7.1.1",
+        "description": "Draw orthogonal projections from different directions."
+      },
+      {
+        "code": "7.1.2",
+        "description": "Compare objects and their orthogonal projections in length, angle and shape."
+      },
+      {
+        "code": "7.2.1",
+        "description": "Draw plans and elevations to scale, using construction lines."
+      },
+      {
+        "code": "7.2.2",
+        "description": "Combine information from plans and elevations to sketch an object."
+      },
+      {
+        "code": "7.2.3",
+        "description": "Solve problems involving plans and elevations."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "A plan and elevations show a 3D object in 2D. Imagine looking straight at the object from above, the front or a side. Each view gives different measurements.",
+    "sections": [
+      {
+        "title": "1. Orthogonal projections",
+        "explanation": "An orthogonal projection is made by projecting points onto a plane along lines perpendicular to that plane. The result is a flat view. A face parallel to the plane shows its true shape and size at the chosen scale. A tilted face may appear shorter or differently shaped.",
+        "method": [
+          "Choose the direction of view and the projection plane.",
+          "Project each relevant corner straight towards the plane.",
+          "Join the projected points to show the visible outline and edges."
+        ],
+        "example": {
+          "question": "A cuboid is 8 cm wide, 5 cm deep and 3 cm high. What rectangle is seen from directly above?",
+          "working": [
+            "The top view shows width and depth.",
+            "The height is not shown in this view."
+          ],
+          "answer": "A rectangle 8 cm by 5 cm."
+        }
+      },
+      {
+        "title": "2. Plan and elevations",
+        "explanation": "The plan is the view from above. The front elevation is the view from the front. A side elevation is the view from the specified left or right side. Mark the viewing directions before drawing.",
+        "rules": [
+          "Plan shows width and depth.",
+          "Front elevation shows width and height.",
+          "Side elevation shows depth and height."
+        ],
+        "example": {
+          "question": "A box is 12 cm wide, 7 cm deep and 4 cm high. State the dimensions of its plan and front and right elevations.",
+          "working": [
+            "Plan: width 12 cm and depth 7 cm.",
+            "Front: width 12 cm and height 4 cm.",
+            "Right: depth 7 cm and height 4 cm."
+          ],
+          "answer": "Plan 12 × 7 cm; front 12 × 4 cm; right 7 × 4 cm."
+        }
+      },
+      {
+        "title": "3. Drawing views to scale",
+        "explanation": "Use the same scale for every view. At scale 1 : 50, 1 cm on the page represents 50 cm on the object. Convert all lengths to the same unit first.",
+        "method": [
+          "Mark the front and viewing directions.",
+          "Calculate each drawing length using the scale.",
+          "Draw the plan and elevations with thin construction lines to align matching lengths.",
+          "Draw visible edges with thick solid lines. Use dashed lines for hidden edges when required.",
+          "Label each view and the scale."
+        ],
+        "example": {
+          "question": "A cabinet is 2 m wide, 1 m deep and 1.5 m high. Draw its front elevation at scale 1 : 50.",
+          "working": [
+            "Convert width to 200 cm and height to 150 cm.",
+            "Drawing width = 200 ÷ 50 = 4 cm.",
+            "Drawing height = 150 ÷ 50 = 3 cm."
+          ],
+          "answer": "Draw a 4 cm by 3 cm rectangle."
+        }
+      },
+      {
+        "title": "4. Combined objects and removed parts",
+        "explanation": "A step or cut-out may appear in one view and be hidden in another. Work from the direction of view. For stacks of equal cubes with no gaps, a height map gives the number of cubes in each position.",
+        "example": {
+          "question": "A stack has two rows of cubes. From front to back, the rows of heights are [2, 1, 0] and [1, 3, 2], each read left to right. Find the front and right elevation heights.",
+          "working": [
+            "For the front view, take the greatest height in each column: [2, 3, 2].",
+            "For the right view, take the greatest height in each row: [2, 3], read front to back."
+          ],
+          "answer": "Front heights [2, 3, 2]; right heights [2, 3]."
+        }
+      },
+      {
+        "title": "5. Reconstructing a 3D object",
+        "explanation": "Use the plan to locate the footprint and the elevations to determine possible heights. A set of views can sometimes describe more than one object. Sketch a possible solid and check it against each view.",
+        "method": [
+          "Draw the footprint from the plan.",
+          "Use the front and side elevations to limit the heights.",
+          "Add the visible edges and sketch the solid.",
+          "Check the sketch from all given directions."
+        ]
+      }
+    ],
+    "quick_summary": [
+      "Plan is the view from above.",
+      "Front and side elevations show height.",
+      "Keep matching dimensions aligned and use one scale.",
+      "A face parallel to the projection plane keeps its shape and proportions.",
+      "Different solids can sometimes share the same views."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Drawing a perspective view for the plan.",
+        "fix": "Look straight down and keep the projection lines perpendicular to the plane."
+      },
+      {
+        "mistake": "Using depth as the height in a front elevation.",
+        "fix": "Label width, depth and height before drawing."
+      },
+      {
+        "mistake": "Changing the scale between views.",
+        "fix": "Use the same scale throughout and check matching dimensions."
+      },
+      {
+        "mistake": "Assuming a plan alone gives the height.",
+        "fix": "Read the elevations too."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Sketch and label the requested views. Use the stated orientation and scale. For cube stacks, each entry is the number of cubes stacked without gaps; 0 means empty. Rows are listed from front to back and entries from left to right.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "Fill in the blanks. The view from above is the ____. The view from the front is the ____.",
+        "solution_steps": [
+          "The view from above is the plan.",
+          "The view from the front is the front elevation."
+        ],
+        "answer": "Plan; front elevation.",
+        "marks": 2
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "dimensions",
+        "question": "A cuboid is 8 cm wide, 5 cm deep and 3 cm high. State the dimensions of its plan, front elevation and right elevation.",
+        "solution_steps": [
+          "Plan uses width and depth: 8 × 5 cm.",
+          "Front elevation uses width and height: 8 × 3 cm.",
+          "Right elevation uses depth and height: 5 × 3 cm."
+        ],
+        "answer": "Plan 8 × 5 cm, front 8 × 3 cm, right 5 × 3 cm.",
+        "marks": 3
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "identify_view",
+        "question": "A cylinder stands upright on its circular base. Describe the plan and front elevation.",
+        "solution_steps": [
+          "From above, the circular base appears as a circle.",
+          "From the front, the outline is a rectangle with width equal to the diameter and height equal to the cylinder height."
+        ],
+        "answer": "A circle; a rectangle of width equal to the diameter and height equal to the cylinder height.",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "short_response",
+        "question": "Which line type is normally used for a visible edge, a hidden edge and a construction line?",
+        "solution_steps": [
+          "Use thick solid lines for visible edges.",
+          "Use dashed lines for hidden edges when shown.",
+          "Use thin solid lines for construction lines."
+        ],
+        "answer": "Thick solid, dashed, thin solid respectively.",
+        "marks": 3
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "scale_drawing",
+        "question": "A cabinet is 4 m wide, 3 m deep and 2 m high. At scale 1 : 50, give the dimensions of its plan, front elevation and right elevation in cm. Sketch the rectangles.",
+        "solution_steps": [
+          "Convert dimensions to 400 cm, 300 cm and 200 cm.",
+          "Divide each by 50 to get 8 cm, 6 cm and 4 cm.",
+          "Draw the plan 8 × 6 cm, front 8 × 4 cm and right 6 × 4 cm."
+        ],
+        "answer": "Plan 8 × 6 cm, front 8 × 4 cm, right 6 × 4 cm.",
+        "marks": 4
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "cube_stack_views",
+        "question": "A cube stack has rows [2, 1, 0] and [1, 3, 2]. Find the heights seen from the front and right, and sketch the plan footprint.",
+        "solution_steps": [
+          "Take the maximum in each column for the front: [2, 3, 2].",
+          "Take the maximum in each row for the right: [2, 3] from front to back.",
+          "The plan has two occupied cells in the front row and three in the back row."
+        ],
+        "answer": "Front heights [2, 3, 2]; right heights [2, 3]; plan rows [1, 1, 0] and [1, 1, 1], where 1 means occupied.",
+        "marks": 4
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "removed_part",
+        "question": "A block is 8 cm wide, 6 cm deep and 5 cm high. A rectangular piece 3 cm wide, 2 cm deep and 2 cm high is removed from the top front right corner. Describe the outer outlines and visible recess edges in the front and right elevations.",
+        "solution_steps": [
+          "From the front, material behind the recess still reaches 5 cm, so the outer outline is an 8 cm by 5 cm rectangle.",
+          "The recess creates visible internal edges 3 cm from the right edge and 2 cm down from the top.",
+          "From the right, material to the left of the recess still reaches 5 cm, so the outer outline is a 6 cm by 5 cm rectangle.",
+          "The recess creates visible internal edges over the front 2 cm of the right view, 2 cm down from the top."
+        ],
+        "answer": "Front: 8 × 5 cm outer rectangle with recess edges in the upper-right 3 × 2 cm region. Right: 6 × 5 cm outer rectangle with recess edges in the upper-front 2 × 2 cm region.",
+        "marks": 4
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "pyramid_views",
+        "question": "A square pyramid has a 6 cm by 6 cm base and a vertical height of 4 cm. Its apex is directly above the centre of the base. Describe the plan and front elevation.",
+        "solution_steps": [
+          "The plan shows a square of side 6 cm with the apex projected at its centre.",
+          "Join the centre to the four corners to show the sloping edges.",
+          "The front elevation is a triangle with base 6 cm and height 4 cm, with the apex above the midpoint."
+        ],
+        "answer": "Plan: 6 cm square with diagonals to the centre. Front: isosceles triangle, base 6 cm and height 4 cm.",
+        "marks": 4
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "stack_change",
+        "question": "A stack has rows [1, 2, 0], [3, 1, 2] and [2, 0, 1]. Find the number of cubes and the front and right elevation heights. Then remove the top cube from the stack of 3 and give the new results.",
+        "solution_steps": [
+          "Total cubes = (1 + 2) + (3 + 1 + 2) + (2 + 1) = 12.",
+          "Front column maxima = [3, 2, 2]. Right row maxima = [2, 3, 2].",
+          "Change the middle row to [2, 1, 2]. The new total is 11.",
+          "The new front maxima are [2, 2, 2] and right maxima are [2, 2, 2]."
+        ],
+        "answer": "Before 12 cubes, front [3, 2, 2], right [2, 3, 2]. After 11 cubes, front [2, 2, 2], right [2, 2, 2].",
+        "marks": 5
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "reconstruct_object",
+        "question": "A stack fills a 2 by 2 footprint. Its front and right elevations both have heights [2, 2]. Give two possible height maps and find the number of cubes in each. Explain why both match the views.",
+        "solution_steps": [
+          "One possible map is [2, 1] and [1, 2]. It contains 6 cubes.",
+          "Another map is [2, 2] and [1, 2]. It contains 7 cubes.",
+          "Both occupy all four cells. Each column and each row has a maximum of 2, so both have the stated elevations."
+        ],
+        "answer": "Examples: [[2, 1], [1, 2]] has 6 cubes and [[2, 2], [1, 2]] has 7. Both match the plan and elevation heights.",
+        "marks": 5
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 3 (KSSM)",
+      "url": "https://studentportal.my/wp-content/uploads/2023/03/Mathematics-Form-3.pdf",
+      "used_for": "Chapter 7 orthogonal projections, plans and elevations."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 3",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-3-v2.pdf",
+      "used_for": "Learning standards 7.1.1–7.2.3."
+    }
+  ],
+  "copyright_note": "Explanations, examples and practice questions are original learning materials informed by the user-provided textbook and syllabus."
+}
