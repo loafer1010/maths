@@ -1,0 +1,368 @@
+{
+  "form": 4,
+  "subject": "Mathematics",
+  "chapter": 6,
+  "title": "Linear Inequalities in Two Variables",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Linear Inequalities in Two Variables",
+      "Regions and Solutions",
+      "Systems of Linear Inequalities in Two Variables"
+    ],
+    "learning_standards": [
+      {
+        "code": "6.1.1",
+        "description": "Represent situations in the form of linear inequalities."
+      },
+      {
+        "code": "6.1.2",
+        "description": "Make and verify conjectures about points in a region and solutions of linear inequalities."
+      },
+      {
+        "code": "6.1.3",
+        "description": "Determine and shade the region satisfying a linear inequality."
+      },
+      {
+        "code": "6.2.1",
+        "description": "Represent situations as systems of linear inequalities."
+      },
+      {
+        "code": "6.2.2",
+        "description": "Make and verify conjectures about points and solutions of a system of linear inequalities."
+      },
+      {
+        "code": "6.2.3",
+        "description": "Determine and shade the region satisfying a system of linear inequalities."
+      },
+      {
+        "code": "6.2.4",
+        "description": "Solve problems involving systems of linear inequalities in two variables."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "A linear inequality describes a boundary and the points on one side of it. A system contains several inequalities. A solution must make every inequality in the system true.",
+    "terms": [
+      {
+        "term": "Variable",
+        "meaning": "A letter representing a value, such as x or y."
+      },
+      {
+        "term": "Linear inequality",
+        "meaning": "A comparison involving variables to the first power, such as 2x + y ≤ 8."
+      },
+      {
+        "term": "Boundary line",
+        "meaning": "The line formed by replacing the inequality sign with =."
+      },
+      {
+        "term": "Half-plane",
+        "meaning": "One side of a straight line on a coordinate plane."
+      },
+      {
+        "term": "Solution region",
+        "meaning": "All points that satisfy the inequality or system."
+      },
+      {
+        "term": "System",
+        "meaning": "Two or more inequalities considered together."
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Read the inequality signs",
+        "explanation": "The signs < and > mean less than and greater than. The signs ≤ and ≥ include equality. For example, x + y ≤ 6 means the total can be 6 or less.",
+        "examples": [
+          {
+            "question": "Write an inequality for x notebooks and y pens when the total number of items is at most 12.",
+            "working": [
+              "The total is x + y.",
+              "At most means ≤, so x + y ≤ 12. If these are counts, x and y are non-negative integers."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Test a point",
+        "explanation": "A point (x, y) gives the values of both variables. Substitute them into the inequality. If the comparison is true, the point is a solution.",
+        "examples": [
+          {
+            "question": "Does (2, 3) satisfy 2x + y < 8?",
+            "working": [
+              "Substitute x = 2 and y = 3.",
+              "2(2) + 3 = 7, and 7 < 8 is true.",
+              "So (2, 3) is a solution."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Draw the boundary line",
+        "explanation": "Replace the inequality sign with =. Find two points on the line, for example by setting x = 0 and y = 0 separately. Draw a solid line for ≤ or ≥. Draw a dashed line for < or > because the boundary is excluded.",
+        "examples": [
+          {
+            "question": "Draw the boundary for x + y ≤ 5.",
+            "working": [
+              "Set x = 0: y = 5, giving (0, 5).",
+              "Set y = 0: x = 5, giving (5, 0).",
+              "Join these points with a solid straight line."
+            ]
+          },
+          {
+            "question": "How does the boundary change for x + y < 5?",
+            "working": [
+              "Use the same line through (0, 5) and (5, 0).",
+              "Draw it dashed because points on it do not satisfy <."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Choose the correct side",
+        "explanation": "Choose a test point not on the boundary. The origin (0, 0) is often easy. Substitute it into the original inequality. If it works, shade the side containing it. If it fails, shade the other side. If the origin lies on the line, choose another point.",
+        "examples": [
+          {
+            "question": "Which side of x + y ≤ 5 should be shaded?",
+            "working": [
+              "At (0, 0), 0 + 0 ≤ 5 is true.",
+              "Shade the side containing the origin, including the solid boundary."
+            ]
+          },
+          {
+            "question": "Which side of y > x should be shaded?",
+            "working": [
+              "The origin is on y = x, so choose (0, 1).",
+              "1 > 0 is true. Shade above the dashed line y = x."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Rearrange carefully",
+        "explanation": "You can rearrange an inequality like an equation. If you multiply or divide both sides by a negative number, reverse the sign. This helps when writing y in terms of x.",
+        "examples": [
+          {
+            "question": "Rewrite 2x − 3y ≥ 6 with y on its own.",
+            "working": [
+              "Subtract 2x: −3y ≥ 6 − 2x.",
+              "Divide by −3 and reverse ≥ to ≤.",
+              "y ≤ (2/3)x − 2."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. Combine several regions",
+        "explanation": "Draw the boundary of each inequality and choose its satisfying side. The solution is the overlap of all those regions. For counts, include x ≥ 0 and y ≥ 0 and use integer points when appropriate.",
+        "examples": [
+          {
+            "question": "Describe the region for x ≥ 0, y ≥ 0 and x + y ≤ 4.",
+            "working": [
+              "x ≥ 0 is on or right of the y-axis. y ≥ 0 is on or above the x-axis.",
+              "x + y ≤ 4 is on or below the line through (4, 0) and (0, 4).",
+              "The overlap is the closed triangle with vertices (0, 0), (4, 0) and (0, 4)."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "7. Make a model from words",
+        "explanation": "Define the variables and their units. Translate each limit into an inequality. Draw the region and check any proposed solution against every condition. If the variables count objects, fractional values are not allowed.",
+        "examples": [
+          {
+            "question": "A shop makes x small packs and y large packs. Each uses 2 and 3 sheets respectively. At most 18 sheets are available. Write the constraint.",
+            "working": [
+              "Sheets used = 2x + 3y.",
+              "The constraint is 2x + 3y ≤ 18, with x and y non-negative integers.",
+              "For (3, 4), 2(3) + 3(4) = 18, so it is allowed."
+            ]
+          }
+        ]
+      }
+    ],
+    "quick_summary": [
+      "Use a solid boundary for ≤ and ≥, and a dashed boundary for < and >.",
+      "Substitute a test point to select the correct side.",
+      "Reverse the sign when dividing or multiplying by a negative number.",
+      "For a system, take the overlap of all satisfying regions.",
+      "Check units and whether the variables must be whole numbers."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Drawing a solid line for <.",
+        "fix": "Use a dashed line because equality is excluded."
+      },
+      {
+        "mistake": "Using the origin when it lies on the boundary.",
+        "fix": "Choose a point off the line."
+      },
+      {
+        "mistake": "Shading the union of regions for a system.",
+        "fix": "Keep only the overlap satisfying every inequality."
+      },
+      {
+        "mistake": "Dividing by a negative number without reversing the sign.",
+        "fix": "Reverse < to > or ≤ to ≥, and vice versa."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show substitutions and calculations. For graphs, label axes and boundary lines, use solid or dashed lines correctly, and shade the solution region.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "Fill in true or false: (1, 2) satisfies x + y ≤ 4. Show the substitution.",
+        "solution_steps": [
+          "1 + 2 = 3, and 3 ≤ 4 is true."
+        ],
+        "answer": "True",
+        "marks": 2
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "For x + y < 7, fill in the boundary equation and state whether its line is solid or dashed.",
+        "solution_steps": [
+          "Replace < with = to get x + y = 7.",
+          "The line is dashed because equality is excluded."
+        ],
+        "answer": "x + y = 7; dashed",
+        "marks": 2
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "translate",
+        "question": "Write an inequality for x apples and y oranges if there are at most 20 fruits in total.",
+        "solution_steps": [
+          "The total is x + y.",
+          "At most 20 means x + y ≤ 20. Counts are non-negative integers."
+        ],
+        "answer": "x + y ≤ 20; x, y ≥ 0 integers",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "short_answer",
+        "question": "Does (0, 0) satisfy 3x + y ≥ 6? Show your check.",
+        "solution_steps": [
+          "3(0) + 0 = 0.",
+          "0 ≥ 6 is false."
+        ],
+        "answer": "No",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "graph_show_work",
+        "question": "Draw and shade 2x + y ≤ 6. Give two intercepts and explain your shading.",
+        "solution_steps": [
+          "The boundary is 2x + y = 6.",
+          "At x = 0, y = 6. At y = 0, x = 3.",
+          "Draw a solid line through (0, 6) and (3, 0).",
+          "At (0, 0), 0 ≤ 6 is true, so shade the side containing the origin."
+        ],
+        "answer": "Solid line through (0,6) and (3,0); shade the origin side.",
+        "marks": 4
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "rearrange_show_work",
+        "question": "Rearrange 4x − 2y > 8 to make y the subject. Test whether (3, 1) is a solution.",
+        "solution_steps": [
+          "−2y > 8 − 4x.",
+          "Divide by −2 and reverse the sign: y < 2x − 4.",
+          "At (3, 1), 1 < 2(3) − 4 = 2 is true."
+        ],
+        "answer": "y < 2x − 4; (3,1) is a solution.",
+        "marks": 4
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "system_graph",
+        "question": "Draw the region satisfying x ≥ 0, y ≥ 0 and x + y ≤ 5. List the vertices.",
+        "solution_steps": [
+          "The axes are solid boundaries.",
+          "Draw the solid line x + y = 5 through (5, 0) and (0, 5).",
+          "Shade the part in the first quadrant on or below the line."
+        ],
+        "answer": "Closed triangle with vertices (0,0), (5,0), (0,5).",
+        "marks": 5
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "form_system",
+        "question": "A stall sells x sandwiches at RM4 each and y drinks at RM2 each. A customer buys at least 6 items and spends at most RM18. Write the system and test (3, 3).",
+        "solution_steps": [
+          "At least 6 items gives x + y ≥ 6.",
+          "At most RM18 gives 4x + 2y ≤ 18.",
+          "Include x ≥ 0 and y ≥ 0 with integer values.",
+          "At (3, 3), 3 + 3 = 6 and 4(3) + 2(3) = 18. Both conditions hold."
+        ],
+        "answer": "x + y ≥ 6, 4x + 2y ≤ 18, x,y non-negative integers; (3,3) is allowed.",
+        "marks": 5
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "system_analysis",
+        "question": "For x ≥ 0, y ≥ 0, x + y ≤ 10 and 2x + y ≤ 14, sketch the common region. Find its vertices and test (5, 5).",
+        "solution_steps": [
+          "The boundary lines meet the x-axis at 10 and 7 respectively, so the feasible x-intercept is (7, 0).",
+          "On the y-axis the feasible intercept is (0, 10).",
+          "Solve x + y = 10 and 2x + y = 14: subtract to get x = 4, then y = 6.",
+          "The origin is feasible. Shade the common region with solid boundaries.",
+          "At (5, 5), x + y = 10 but 2x + y = 15 > 14, so it fails."
+        ],
+        "answer": "Vertices (0,0), (7,0), (4,6), (0,10); (5,5) is not a solution.",
+        "marks": 7
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "multi_step_application",
+        "question": "A workshop makes x small kits and y large kits. It must make at least 7 kits. A small kit uses 2 sheets and a large kit uses 3 sheets, with at most 18 sheets available. Write the system, find the corner points of the region and determine which whole-number combination gives the largest score 2x + 4y.",
+        "solution_steps": [
+          "The system is x + y ≥ 7, 2x + 3y ≤ 18, x ≥ 0, y ≥ 0, with integer x and y.",
+          "On y = 0, the feasible endpoints are (7, 0) and (9, 0). There is no feasible point on x = 0 because 7 large kits need 21 sheets.",
+          "Solve x + y = 7 and 2x + 3y = 18. Subtract 2(x + y) = 14 to get y = 4, then x = 3.",
+          "The region is the triangle with vertices (7, 0), (9, 0) and (3, 4).",
+          "A linear score reaches a maximum at a vertex. Scores are 14, 18 and 22 respectively.",
+          "The maximum 22 occurs at (3, 4), which is a feasible whole-number point."
+        ],
+        "answer": "System as above; vertices (7,0), (9,0), (3,4); x = 3, y = 4, maximum score 22.",
+        "marks": 8
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 4 (KSSM), English",
+      "url": "https://online.fliphtml5.com/jdfer/ixrm/#p=1",
+      "used_for": "User-supplied textbook reference."
+    },
+    {
+      "type": "publisher textbook",
+      "title": "Sasbadi Mathematics Form 4",
+      "url": "https://sasbadisb.com/download/mathematics-form-4-textbook.pdf",
+      "used_for": "Chapter reference."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 4 and 5",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-4-and-5_Versi-English.pdf",
+      "used_for": "Form 4 learning standards 6.1.1–6.2.4."
+    }
+  ],
+  "copyright_note": "The explanations, examples and practice questions are original learning materials informed by the textbook and syllabus."
+}

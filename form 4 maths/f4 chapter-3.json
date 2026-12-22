@@ -1,0 +1,490 @@
+{
+  "form": 4,
+  "subject": "Mathematics",
+  "chapter": 3,
+  "title": "Logical Reasoning",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Statements and Negation",
+      "Compound Statements and Implications",
+      "Converse, Inverse and Contrapositive",
+      "Counter-examples",
+      "Deductive and Inductive Arguments"
+    ],
+    "learning_standards": [
+      {
+        "code": "3.1.1",
+        "description": "Explain the meaning of a statement and determine its truth value."
+      },
+      {
+        "code": "3.1.2",
+        "description": "Negate a statement."
+      },
+      {
+        "code": "3.1.3",
+        "description": "Determine the truth value of a compound statement."
+      },
+      {
+        "code": "3.1.4",
+        "description": "Construct implications of the forms if p then q and p if and only if q."
+      },
+      {
+        "code": "3.1.5",
+        "description": "Construct and compare the truth values of the converse, inverse and contrapositive of an implication."
+      },
+      {
+        "code": "3.1.6",
+        "description": "Determine a counter-example to negate the truth of a particular statement."
+      },
+      {
+        "code": "3.2.1",
+        "description": "Explain arguments and distinguish deductive from inductive arguments."
+      },
+      {
+        "code": "3.2.2",
+        "description": "Determine and justify the validity of a deductive argument and whether it is sound."
+      },
+      {
+        "code": "3.2.3",
+        "description": "Form a valid deductive argument for a situation."
+      },
+      {
+        "code": "3.2.4",
+        "description": "Determine and justify the strength of an inductive argument and whether it is cogent."
+      },
+      {
+        "code": "3.2.5",
+        "description": "Form a strong inductive argument for a situation."
+      },
+      {
+        "code": "3.2.6",
+        "description": "Solve problems involving logical reasoning."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "Logical reasoning helps you decide whether a statement is true and whether a conclusion follows from the information given. Start by identifying the statements, then check the logical links between them.",
+    "terms": [
+      {
+        "term": "Statement",
+        "meaning": "A sentence that is either true or false."
+      },
+      {
+        "term": "Negation",
+        "meaning": "The statement that says the original statement is not true."
+      },
+      {
+        "term": "Compound statement",
+        "meaning": "Two statements joined by words such as and or or."
+      },
+      {
+        "term": "Implication",
+        "meaning": "An if-then statement, written p → q."
+      },
+      {
+        "term": "Premise",
+        "meaning": "A statement used as a starting point in an argument."
+      },
+      {
+        "term": "Conclusion",
+        "meaning": "The statement the argument aims to establish."
+      },
+      {
+        "term": "Counter-example",
+        "meaning": "One example that shows a general claim is false."
+      },
+      {
+        "term": "Deductive argument",
+        "meaning": "An argument that aims to make the conclusion follow necessarily from the premises."
+      },
+      {
+        "term": "Inductive argument",
+        "meaning": "An argument that uses observations to support a likely conclusion."
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Recognise statements",
+        "explanation": "A statement has a truth value: true or false. Questions and commands do not have truth values. An open sentence such as x + 1 = 4 needs a value for x or a specified condition before its truth can be decided. Words such as all and some tell us how many cases are claimed.",
+        "examples": [
+          {
+            "question": "Is the statement '9 is a prime number' true or false?",
+            "working": [
+              "9 = 3 × 3, so it has a factor other than 1 and itself.",
+              "The statement is false."
+            ]
+          },
+          {
+            "question": "Is 'Find the value of x' a statement?",
+            "working": [
+              "It is a command, so it has no truth value."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Negate a statement",
+        "explanation": "Use not or no to deny a claim. The negation of 'all' means 'at least one is not'. The negation of 'some' means 'none'. Keep the original group the same.",
+        "examples": [
+          {
+            "question": "Negate: All students in the class have a ruler.",
+            "working": [
+              "The negation is: At least one student in the class does not have a ruler.",
+              "It only takes one student without a ruler to make the original claim false."
+            ]
+          },
+          {
+            "question": "Negate: Some integers are negative.",
+            "working": [
+              "The negation is: No integers are negative."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Combine statements",
+        "rule": "p and q is true only when both are true. p or q is true when at least one is true.",
+        "explanation": "In mathematics, 'or' includes the case where both statements are true. List the truth values of p and q before deciding the compound statement.",
+        "truth_table": [
+          {
+            "p": "T",
+            "q": "T",
+            "p_and_q": "T",
+            "p_or_q": "T"
+          },
+          {
+            "p": "T",
+            "q": "F",
+            "p_and_q": "F",
+            "p_or_q": "T"
+          },
+          {
+            "p": "F",
+            "q": "T",
+            "p_and_q": "F",
+            "p_or_q": "T"
+          },
+          {
+            "p": "F",
+            "q": "F",
+            "p_and_q": "F",
+            "p_or_q": "F"
+          }
+        ],
+        "examples": [
+          {
+            "question": "Let p be '12 is divisible by 3' and q be '12 is odd'. Find p and q, and p or q.",
+            "working": [
+              "p is true and q is false.",
+              "p and q is false because both are not true.",
+              "p or q is true because p is true."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Understand implications",
+        "rule": "p → q means if p, then q. p ↔ q means p if and only if q.",
+        "explanation": "An implication is false only when p is true and q is false. A biconditional is true when p and q have the same truth value. For a general mathematical claim, check every allowed case or find a counter-example.",
+        "truth_table": [
+          {
+            "p": "T",
+            "q": "T",
+            "p_implies_q": "T",
+            "p_iff_q": "T"
+          },
+          {
+            "p": "T",
+            "q": "F",
+            "p_implies_q": "F",
+            "p_iff_q": "F"
+          },
+          {
+            "p": "F",
+            "q": "T",
+            "p_implies_q": "T",
+            "p_iff_q": "F"
+          },
+          {
+            "p": "F",
+            "q": "F",
+            "p_implies_q": "T",
+            "p_iff_q": "T"
+          }
+        ],
+        "examples": [
+          {
+            "question": "For an integer n, consider: If n is divisible by 4, then n is even.",
+            "working": [
+              "Every multiple of 4 is a multiple of 2.",
+              "The implication is true for all integers."
+            ]
+          },
+          {
+            "question": "Is 'If an integer is even, then it is divisible by 4' true for all integers?",
+            "working": [
+              "Take n = 6. It is even but not divisible by 4.",
+              "The implication is false for this case."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Converse, inverse and contrapositive",
+        "rule": "Original: p → q. Converse: q → p. Inverse: not p → not q. Contrapositive: not q → not p.",
+        "explanation": "The original and contrapositive always have the same truth value. The converse and inverse also match each other. The converse can have a different truth value from the original.",
+        "examples": [
+          {
+            "question": "Write the three related implications for: If an integer is a multiple of 8, then it is even.",
+            "working": [
+              "Converse: If it is even, then it is a multiple of 8. This is false, for example n = 2.",
+              "Inverse: If it is not a multiple of 8, then it is not even. This is false, for example n = 2.",
+              "Contrapositive: If it is not even, then it is not a multiple of 8. This is true."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. Use a counter-example",
+        "explanation": "A single example that fails is enough to disprove a claim about all cases. Several examples that work do not prove a claim about all cases.",
+        "examples": [
+          {
+            "question": "Disprove: Every prime number is odd.",
+            "working": [
+              "2 is prime and even.",
+              "Therefore 2 is a counter-example."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "7. Check a deductive argument",
+        "explanation": "An argument is valid if its conclusion must follow whenever all its premises are true. It is sound if it is valid and all its premises are actually true. A valid argument can have a false premise and therefore be unsound. Common valid forms are: all A are B, C is A, so C is B; if p then q, p, so q; if p then q, not q, so not p.",
+        "examples": [
+          {
+            "question": "All squares are rectangles. Shape S is a square. Therefore S is a rectangle. Is the argument valid and sound?",
+            "working": [
+              "The conclusion follows from the premises, so the argument is valid.",
+              "Both premises are true, so it is sound."
+            ]
+          },
+          {
+            "question": "All odd integers are prime. 9 is odd. Therefore 9 is prime. Check the argument.",
+            "working": [
+              "The form is valid: all A are B, and 9 is A.",
+              "The first premise is false because 9 is not prime. The argument is unsound."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "8. Check an inductive argument",
+        "explanation": "Inductive arguments use patterns or samples to suggest a likely conclusion. Strength depends on how likely the conclusion is if the premises are true. A strong argument with true premises is cogent. Consider sample size and whether the sample represents the whole group.",
+        "examples": [
+          {
+            "question": "A random sample of 200 students from a school finds that 180 travel by bus. What can we reasonably conclude?",
+            "working": [
+              "The sample is large and random.",
+              "It strongly supports the claim that most students in the school travel by bus, assuming the sample is representative.",
+              "The conclusion is likely, but it is not guaranteed."
+            ]
+          },
+          {
+            "question": "Two apples from the top of a box are sweet. Are all apples in the box definitely sweet?",
+            "working": [
+              "Two apples from one location may not represent the whole box.",
+              "The argument is weak and cannot guarantee the conclusion."
+            ]
+          }
+        ]
+      }
+    ],
+    "quick_summary": [
+      "A statement is true or false.",
+      "Negate all with at least one ... not, and some with none.",
+      "And needs both true; or needs at least one true.",
+      "An implication fails only when its first part is true and its second part is false.",
+      "An implication and its contrapositive have the same truth value.",
+      "Valid plus true premises gives a sound deductive argument.",
+      "Strong induction with true premises is cogent, and its conclusion remains a prediction."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Negating 'All A are B' as 'No A are B'.",
+        "fix": "The correct negation is 'At least one A is not B'."
+      },
+      {
+        "mistake": "Treating mathematical or as excluding the case where both are true.",
+        "fix": "Or is true when either or both statements are true."
+      },
+      {
+        "mistake": "Assuming the converse of a true implication must be true.",
+        "fix": "Test the converse separately or look for a counter-example."
+      },
+      {
+        "mistake": "Calling a valid argument sound without checking the premises.",
+        "fix": "Soundness requires validity and true premises."
+      },
+      {
+        "mistake": "Treating a small sample as proof of a universal claim.",
+        "fix": "Check the sample and use cautious language for an inductive conclusion."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show your reasoning. For truth-value questions, give a reason. For arguments, identify the form and check the premises where relevant.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in_explain",
+        "question": "Fill in true or false: '15 is divisible by 5' is □. Explain.",
+        "solution_steps": [
+          "15 = 5 × 3, so the statement is true."
+        ],
+        "answer": "True",
+        "marks": 2
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "negate_statement",
+        "question": "Write the negation of '7 is an even integer'.",
+        "solution_steps": [
+          "Add not to deny the claim.",
+          "The negation is '7 is not an even integer'."
+        ],
+        "answer": "7 is not an even integer.",
+        "marks": 1
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "fill_in_explain",
+        "question": "If p is true and q is false, fill in p and q = □ and p or q = □.",
+        "solution_steps": [
+          "And needs both to be true, so it is false.",
+          "Or needs at least one true, so it is true."
+        ],
+        "answer": "False; true",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "short_answer",
+        "question": "Is 'Please draw a triangle' a statement? Explain.",
+        "solution_steps": [
+          "It is a command.",
+          "It cannot be assigned a truth value, so it is not a statement."
+        ],
+        "answer": "No, it is a command.",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "negate_statement",
+        "question": "Negate 'All multiples of 3 are odd'. Give a counter-example to the original claim.",
+        "solution_steps": [
+          "The negation is 'At least one multiple of 3 is not odd'.",
+          "6 is a multiple of 3 and is even.",
+          "Thus 6 disproves the original claim."
+        ],
+        "answer": "At least one multiple of 3 is not odd; counter-example 6.",
+        "marks": 3
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "construct_implications",
+        "question": "For integers, write the converse, inverse and contrapositive of 'If n is divisible by 10, then n is divisible by 5'. State which are true.",
+        "solution_steps": [
+          "Converse: If n is divisible by 5, then n is divisible by 10. False, e.g. 5.",
+          "Inverse: If n is not divisible by 10, then n is not divisible by 5. False, e.g. 5.",
+          "Contrapositive: If n is not divisible by 5, then n is not divisible by 10. True, since every multiple of 10 is a multiple of 5."
+        ],
+        "answer": "Converse false; inverse false; contrapositive true.",
+        "marks": 5
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "argument_analysis",
+        "question": "All equilateral triangles have three equal sides. Triangle T has three equal sides. Can you conclude T is equilateral from these premises alone? Explain the logical form and whether the conclusion is true here.",
+        "solution_steps": [
+          "The given first premise has the form if equilateral, then three equal sides.",
+          "The second premise affirms the consequent, so this form alone is invalid.",
+          "In geometry, a triangle with three equal sides is equilateral by definition. Adding that definition makes the conclusion justified."
+        ],
+        "answer": "The conclusion is true by definition, but the stated argument form is invalid.",
+        "marks": 4
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "form_deductive_argument",
+        "question": "Form a valid deductive argument using: 'If an integer is divisible by 6, then it is divisible by 3' and '18 is divisible by 6'. State whether it is sound.",
+        "solution_steps": [
+          "Premise 1: If an integer is divisible by 6, it is divisible by 3.",
+          "Premise 2: 18 is divisible by 6.",
+          "Conclusion: 18 is divisible by 3. The form is p → q, p, therefore q.",
+          "Both premises are true, so the argument is sound."
+        ],
+        "answer": "Valid and sound; 18 is divisible by 3.",
+        "marks": 4
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "multi_step_reasoning",
+        "question": "A student argues: 'If an integer is a multiple of 4, it is even. 14 is even. Therefore 14 is a multiple of 4.' Is the argument valid? Give a counter-example to the inference and write a valid contrapositive form of the first premise.",
+        "solution_steps": [
+          "The form is p → q, q, therefore p. It is invalid.",
+          "14 itself is even but not a multiple of 4, so the premises can be true while the conclusion is false.",
+          "The contrapositive is: If an integer is not even, then it is not a multiple of 4.",
+          "This contrapositive is true because every multiple of 4 is even."
+        ],
+        "answer": "Invalid; 14 is a counter-example. If an integer is not even, it is not a multiple of 4.",
+        "marks": 6
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "inductive_reasoning",
+        "question": "A school wants to estimate whether most students prefer reading digital books. Group A asks 5 friends in one class and all say yes. Group B randomly selects 200 students across all year groups and 150 say yes. Compare the strength of the arguments for 'most students prefer digital books'. Explain what each conclusion can claim and how to improve Group A's method.",
+        "solution_steps": [
+          "Group A has a small, non-random sample. Friends from one class may be similar, so the argument is weak.",
+          "Group B has a larger random sample across year groups. If the sample represents the school and responses are accurate, its argument is stronger.",
+          "150/200 = 75%, which supports the claim that most students prefer digital books.",
+          "Neither sample proves the preference of every student. Group B supports a likely majority, and cogency also depends on the truth of its premises.",
+          "Group A can randomly select a larger sample from across the school."
+        ],
+        "answer": "Group A weak; Group B stronger. Randomly sample more students across the school.",
+        "marks": 6
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 4 (KSSM), English",
+      "url": "https://online.fliphtml5.com/jdfer/ixrm/#p=1",
+      "used_for": "User-supplied textbook reference."
+    },
+    {
+      "type": "publisher textbook",
+      "title": "Sasbadi Mathematics Form 4",
+      "url": "https://sasbadisb.com/download/mathematics-form-4-textbook.pdf",
+      "used_for": "Chapter sequence and topic reference."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 4 and 5",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-4-and-5_Versi-English.pdf",
+      "used_for": "Form 4 learning standards 3.1.1–3.2.6."
+    }
+  ],
+  "copyright_note": "The explanations, examples and practice questions are original learning materials informed by the textbook and syllabus."
+}

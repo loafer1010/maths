@@ -1,0 +1,365 @@
+{
+  "form": 4,
+  "subject": "Mathematics",
+  "chapter": 9,
+  "title": "Probability of Combined Events",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Combined Events",
+      "Dependent and Independent Events",
+      "Mutually Exclusive and Non-Mutually Exclusive Events",
+      "Applications"
+    ],
+    "learning_standards": [
+      {
+        "code": "9.1.1",
+        "description": "Describe combined events and list possible combined events."
+      },
+      {
+        "code": "9.2.1",
+        "description": "Differentiate dependent and independent events."
+      },
+      {
+        "code": "9.2.2",
+        "description": "Make and verify conjectures about the probability formula for combined events."
+      },
+      {
+        "code": "9.2.3",
+        "description": "Determine probabilities of combined events involving dependence or independence."
+      },
+      {
+        "code": "9.3.1",
+        "description": "Differentiate mutually exclusive and non-mutually exclusive events."
+      },
+      {
+        "code": "9.3.2",
+        "description": "Verify the probability formula for mutually exclusive and non-mutually exclusive events."
+      },
+      {
+        "code": "9.3.3",
+        "description": "Determine probabilities of these combined events."
+      },
+      {
+        "code": "9.4.1",
+        "description": "Solve problems involving probability of combined events."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "A combined event joins two or more events. Use 'and' when all conditions must happen and 'or' when at least one must happen. Check whether the events affect each other or overlap.",
+    "terms": [
+      {
+        "term": "Experiment",
+        "meaning": "A process with an uncertain result, such as rolling a die."
+      },
+      {
+        "term": "Outcome",
+        "meaning": "One possible result."
+      },
+      {
+        "term": "Sample space",
+        "meaning": "The set of all possible outcomes."
+      },
+      {
+        "term": "Event",
+        "meaning": "A set of outcomes satisfying a condition."
+      },
+      {
+        "term": "Independent events",
+        "meaning": "One event does not change the probability of the other."
+      },
+      {
+        "term": "Dependent events",
+        "meaning": "The probability of one event changes when another occurs."
+      },
+      {
+        "term": "Mutually exclusive events",
+        "meaning": "Events that cannot happen together."
+      },
+      {
+        "term": "Intersection",
+        "meaning": "The outcomes in both events, written A ∩ B."
+      },
+      {
+        "term": "Union",
+        "meaning": "The outcomes in A or B or both, written A ∪ B."
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. List combined outcomes",
+        "explanation": "For two experiments, record the first result and then the second as an ordered pair. A table or tree diagram helps list all possibilities. Count favourable outcomes and divide by total outcomes when all outcomes are equally likely.",
+        "rule": "P(A) = number of favourable outcomes / number of equally likely outcomes",
+        "examples": [
+          {
+            "question": "Toss a fair coin twice. Find the probability of exactly one head.",
+            "working": [
+              "The equally likely outcomes are HH, HT, TH and TT.",
+              "HT and TH have exactly one head.",
+              "P = 2/4 = 1/2."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Independent events",
+        "rule": "P(A ∩ B) = P(A) × P(B) for independent A and B",
+        "explanation": "If the first result does not change the second probability, multiply the probabilities. Separate fair coin tosses are independent. Drawing with replacement can also make successive draws independent.",
+        "examples": [
+          {
+            "question": "Toss a fair coin and roll a fair six-sided die. Find P(head and 6).",
+            "working": [
+              "P(head) = 1/2 and P(6) = 1/6.",
+              "The experiments are independent, so P = 1/2 × 1/6 = 1/12."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Dependent events",
+        "rule": "P(A ∩ B) = P(A) × P(B given A)",
+        "explanation": "Without replacement, the contents of a bag change after the first draw. Use the new total and the new count for the second probability. Along a tree branch, multiply the probabilities; add separate branches that meet the condition.",
+        "examples": [
+          {
+            "question": "A bag has 3 red and 2 blue balls. Draw two without replacement. Find P(both red).",
+            "working": [
+              "First red: 3/5.",
+              "After a red, 2 red remain out of 4 balls.",
+              "P(both red) = 3/5 × 2/4 = 3/10."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Mutually exclusive events",
+        "rule": "If A and B cannot happen together, P(A ∪ B) = P(A) + P(B).",
+        "explanation": "A single die roll cannot be both 1 and 5. Such events have no shared outcomes, so P(A ∩ B) = 0. Mutually exclusive and independent describe different ideas.",
+        "examples": [
+          {
+            "question": "Roll a fair die. Find P(1 or 5).",
+            "working": [
+              "The two outcomes cannot occur on the same roll.",
+              "P = 1/6 + 1/6 = 1/3."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Overlapping events",
+        "rule": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+        "explanation": "If both events can happen, adding their probabilities counts the overlap twice. Subtract the overlap once. If B is contained in A, then A ∩ B = B.",
+        "examples": [
+          {
+            "question": "Roll a fair die. Find P(even or greater than 4).",
+            "working": [
+              "Even outcomes: {2,4,6}. Greater than 4: {5,6}.",
+              "The overlap is {6}.",
+              "P = 3/6 + 2/6 − 1/6 = 4/6 = 2/3."
+            ]
+          },
+          {
+            "question": "Find P(roll an even number or a 4).",
+            "working": [
+              "A roll of 4 is already even.",
+              "The union is {2,4,6}, so P = 3/6 = 1/2."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. Use a complement",
+        "rule": "P(not A) = 1 − P(A)",
+        "explanation": "For 'at least one', it is often easier to find the probability of none and subtract from 1. For more than two stages, multiply along each branch and add the branches that match the event.",
+        "examples": [
+          {
+            "question": "Toss a fair coin three times. Find P(at least one head).",
+            "working": [
+              "The only outcome with no heads is TTT.",
+              "P(TTT) = 1/2 × 1/2 × 1/2 = 1/8.",
+              "P(at least one head) = 1 − 1/8 = 7/8."
+            ]
+          }
+        ]
+      }
+    ],
+    "quick_summary": [
+      "List outcomes or use a tree when the events have several stages.",
+      "Multiply along a branch using the correct probabilities.",
+      "For independent events, multiply the original probabilities.",
+      "For an 'or' event, subtract any overlap once.",
+      "For at least one, try 1 minus the probability of none."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Using the same probability on the second draw without replacement.",
+        "fix": "Update the counts and total after the first draw."
+      },
+      {
+        "mistake": "Adding overlapping events without subtracting the overlap.",
+        "fix": "Use the union formula."
+      },
+      {
+        "mistake": "Treating mutually exclusive events as independent.",
+        "fix": "Check whether one event changes the probability of the other."
+      },
+      {
+        "mistake": "Counting HT and TH as one outcome in two coin tosses.",
+        "fix": "Keep the order of the tosses."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show your working. List outcomes or draw a tree when useful. State whether draws are with or without replacement.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "A coin is tossed twice. Fill in the missing outcome: HH, HT, TH, □.",
+        "solution_steps": [
+          "The remaining outcome is TT."
+        ],
+        "answer": "TT",
+        "marks": 1
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "fill_in_explain",
+        "question": "A fair die is rolled once. Fill in P(roll a 1 or 6) = □.",
+        "solution_steps": [
+          "The outcomes are 1 and 6.",
+          "P = 2/6 = 1/3."
+        ],
+        "answer": "1/3",
+        "marks": 2
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "calculation_show_work",
+        "question": "A fair coin and a fair die are used independently. Find P(head and 6).",
+        "solution_steps": [
+          "P = 1/2 × 1/6 = 1/12."
+        ],
+        "answer": "1/12",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "short_answer",
+        "question": "On one die roll, are 'odd' and 'even' mutually exclusive? Explain.",
+        "solution_steps": [
+          "No number is both odd and even.",
+          "Their intersection is empty, so they are mutually exclusive."
+        ],
+        "answer": "Yes",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "dependent_draws",
+        "question": "A bag has 4 red and 3 blue balls. Draw two without replacement. Find P(both blue).",
+        "solution_steps": [
+          "First blue: 3/7.",
+          "Second blue given first blue: 2/6.",
+          "P = 3/7 × 2/6 = 1/7."
+        ],
+        "answer": "1/7",
+        "marks": 3
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "union_calculation",
+        "question": "Roll a fair die. Find P(a multiple of 2 or a multiple of 3). Show the overlap.",
+        "solution_steps": [
+          "Multiples of 2: {2,4,6}. Multiples of 3: {3,6}.",
+          "The overlap is {6}.",
+          "P = 3/6 + 2/6 − 1/6 = 2/3."
+        ],
+        "answer": "2/3",
+        "marks": 4
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "independent_draws",
+        "question": "A bag contains 2 red and 3 blue balls. Draw one, replace it, then draw again. Find P(both blue).",
+        "solution_steps": [
+          "Replacement restores the original counts.",
+          "Each draw has P(blue) = 3/5.",
+          "P = 3/5 × 3/5 = 9/25."
+        ],
+        "answer": "9/25",
+        "marks": 3
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "tree_or_list",
+        "question": "A fair coin is tossed three times. List the outcomes with exactly two heads and find their probability.",
+        "solution_steps": [
+          "The outcomes are HHT, HTH and THH.",
+          "There are 2 × 2 × 2 = 8 equally likely outcomes.",
+          "P = 3/8."
+        ],
+        "answer": "3/8",
+        "marks": 4
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "multi_step_probability",
+        "question": "A bag has 3 red, 2 blue and 1 green ball. Draw two without replacement. Find P(at least one red) and P(exactly one red). Show your reasoning.",
+        "solution_steps": [
+          "P(no red) = 3/6 × 2/5 = 1/5.",
+          "P(at least one red) = 1 − 1/5 = 4/5.",
+          "Exactly one red can be red then non-red or non-red then red.",
+          "P = 3/6 × 3/5 + 3/6 × 3/5 = 3/5."
+        ],
+        "answer": "At least one red: 4/5; exactly one red: 3/5",
+        "marks": 6
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "overlapping_events",
+        "question": "Two fair six-sided dice are rolled. Find P(the sum is 8 or the dice show the same number). Also find P(neither). Use ordered pairs to explain the overlap.",
+        "solution_steps": [
+          "There are 36 equally likely ordered pairs.",
+          "Sum 8: (2,6), (3,5), (4,4), (5,3), (6,2), giving 5 outcomes.",
+          "Doubles: (1,1), (2,2), (3,3), (4,4), (5,5), (6,6), giving 6 outcomes.",
+          "The overlap is (4,4), so the union has 5 + 6 − 1 = 10 outcomes.",
+          "P(union) = 10/36 = 5/18. P(neither) = 1 − 5/18 = 13/18."
+        ],
+        "answer": "P(sum 8 or doubles) = 5/18; P(neither) = 13/18",
+        "marks": 7
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 4 (KSSM), English",
+      "url": "https://online.fliphtml5.com/jdfer/ixrm/#p=1",
+      "used_for": "User-supplied textbook reference."
+    },
+    {
+      "type": "publisher textbook",
+      "title": "Sasbadi Mathematics Form 4",
+      "url": "https://sasbadisb.com/download/mathematics-form-4-textbook.pdf",
+      "used_for": "Chapter reference."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 4 and 5",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-4-and-5_Versi-English.pdf",
+      "used_for": "Form 4 learning standards 9.1.1–9.4.1."
+    }
+  ],
+  "copyright_note": "The explanations, examples and practice questions are original learning materials informed by the textbook and syllabus."
+}

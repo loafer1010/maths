@@ -1,0 +1,379 @@
+{
+  "form": 4,
+  "subject": "Mathematics",
+  "chapter": 1,
+  "title": "Quadratic Functions and Equations in One Variable",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Quadratic Expressions in One Variable",
+      "Quadratic Functions",
+      "Quadratic Equations and Roots",
+      "Graphs and Applications"
+    ],
+    "learning_standards": [
+      {
+        "code": "1.1.1",
+        "description": "Identify and describe the characteristics of quadratic expressions in one variable."
+      },
+      {
+        "code": "1.1.2",
+        "description": "Recognise quadratic functions as many-to-one relations and describe their characteristics."
+      },
+      {
+        "code": "1.1.3",
+        "description": "Investigate how changing a, b and c affects the graph of f(x) = ax^2 + bx + c."
+      },
+      {
+        "code": "1.1.4",
+        "description": "Form quadratic functions from situations and relate them to quadratic equations."
+      },
+      {
+        "code": "1.1.5",
+        "description": "Explain the meaning of roots of a quadratic equation."
+      },
+      {
+        "code": "1.1.6",
+        "description": "Determine the roots of a quadratic equation by factorisation."
+      },
+      {
+        "code": "1.1.7",
+        "description": "Sketch graphs of quadratic functions."
+      },
+      {
+        "code": "1.1.8",
+        "description": "Solve problems involving quadratic equations."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "A quadratic expression has a highest power of 2 in one variable. A quadratic function produces a curved graph called a parabola. Setting the function equal to zero gives a quadratic equation whose solutions are the roots.",
+    "terms": [
+      {
+        "term": "Quadratic expression",
+        "meaning": "An expression of the form ax^2 + bx + c, where a ≠ 0."
+      },
+      {
+        "term": "Quadratic function",
+        "meaning": "A rule written as f(x) = ax^2 + bx + c, where a ≠ 0."
+      },
+      {
+        "term": "Quadratic equation",
+        "meaning": "An equation that can be written as ax^2 + bx + c = 0, where a ≠ 0."
+      },
+      {
+        "term": "Root",
+        "meaning": "An x-value that makes the quadratic equation true."
+      },
+      {
+        "term": "Vertex",
+        "meaning": "The turning point of the parabola, where it reaches a maximum or minimum."
+      },
+      {
+        "term": "Axis of symmetry",
+        "meaning": "The vertical line through the vertex that divides the parabola into matching halves."
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Recognise a quadratic expression",
+        "rule": "ax^2 + bx + c, where a ≠ 0",
+        "explanation": "Expand and simplify first. The highest power of the single variable must be 2. The coefficients b and c may be zero.",
+        "examples": [
+          {
+            "question": "Identify a, b and c in 3x^2 - 5x + 2.",
+            "working": [
+              "Compare with ax^2 + bx + c.",
+              "a = 3, b = -5, c = 2."
+            ]
+          },
+          {
+            "question": "Is 7x^2 - 4 quadratic?",
+            "working": [
+              "The highest power of x is 2.",
+              "Yes. Here a = 7, b = 0 and c = -4."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Expression, function or equation?",
+        "explanation": "An expression has no equals sign. A function gives an output for each input x. A quadratic equation asks which x-values make the expression zero.",
+        "examples": [
+          {
+            "question": "Compare x^2 - 4, f(x) = x^2 - 4 and x^2 - 4 = 0.",
+            "working": [
+              "The first is an expression, the second defines a function and the third is an equation.",
+              "For the function, f(3) = 3^2 - 4 = 5."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Understand the shape of the graph",
+        "rule": "f(x) = ax^2 + bx + c",
+        "explanation": "If a > 0, the graph opens upwards and has a minimum. If a < 0, it opens downwards and has a maximum. With b and c fixed at zero, a larger |a| gives a narrower parabola. In general, |a| controls the width, b helps determine the horizontal position of the vertex, and c is the y-intercept. The axis is x = -b/(2a); find the vertex y-value by substituting this x into f(x).",
+        "examples": [
+          {
+            "question": "Describe f(x) = -2x^2 + 8.",
+            "working": [
+              "a = -2, so the graph opens downwards.",
+              "b = 0, so the axis is x = 0.",
+              "f(0) = 8, so the vertex and y-intercept are (0, 8)."
+            ]
+          },
+          {
+            "question": "Find the vertex of f(x) = x^2 - 4x + 3.",
+            "working": [
+              "The axis is x = -(-4)/(2 × 1) = 2.",
+              "f(2) = 4 - 8 + 3 = -1, so the vertex is (2, -1)."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Find roots by factorisation",
+        "explanation": "Set the expression equal to zero and factorise it. If a product is zero, at least one factor is zero. Solve each factor separately.",
+        "examples": [
+          {
+            "question": "Solve x^2 - 7x + 12 = 0.",
+            "working": [
+              "Find two numbers with product 12 and sum -7: -3 and -4.",
+              "(x - 3)(x - 4) = 0.",
+              "x - 3 = 0 or x - 4 = 0, so x = 3 or 4."
+            ]
+          },
+          {
+            "question": "Solve 2x^2 - 6x = 0.",
+            "working": [
+              "Take out the common factor: 2x(x - 3) = 0.",
+              "x = 0 or x = 3."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Sketch using key points",
+        "explanation": "Find the opening direction, y-intercept, real x-intercepts and vertex. The roots are the x-coordinates where the graph meets the x-axis. A parabola may cross twice, touch once or have no real x-intercept. Draw a smooth curve symmetric about its axis.",
+        "examples": [
+          {
+            "question": "Sketch the key features of f(x) = x^2 - 4.",
+            "working": [
+              "It opens upwards. The y-intercept is (0, -4).",
+              "x^2 - 4 = (x - 2)(x + 2), so the x-intercepts are (-2, 0) and (2, 0).",
+              "The vertex is (0, -4) and the axis is x = 0."
+            ]
+          },
+          {
+            "question": "How many real roots does x^2 + 3 = 0 have?",
+            "working": [
+              "For real x, x^2 ≥ 0, so x^2 + 3 ≥ 3.",
+              "The graph stays above the x-axis. There are no real roots."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. Turn a situation into a quadratic",
+        "explanation": "Choose a variable, write the quantities in terms of it, then form an equation. Solve and check which answers fit the situation, especially when lengths must be positive.",
+        "examples": [
+          {
+            "question": "A rectangle has width x cm, length (x + 3) cm and area 40 cm^2. Find its dimensions.",
+            "working": [
+              "x(x + 3) = 40.",
+              "x^2 + 3x - 40 = 0.",
+              "(x + 8)(x - 5) = 0, so x = -8 or 5.",
+              "Reject -8 because width must be positive. Width = 5 cm and length = 8 cm."
+            ]
+          }
+        ]
+      }
+    ],
+    "quick_summary": [
+      "A quadratic has a nonzero coefficient of x^2 and no higher powers after simplification.",
+      "The sign of a tells whether the parabola opens up or down.",
+      "The y-intercept is (0, c). The axis is x = -b/(2a).",
+      "Roots solve f(x) = 0 and correspond to x-intercepts.",
+      "Factorise, set each factor to zero, then check answers in context."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Treating x^2 + 5x as non-quadratic because c is missing.",
+        "fix": "A missing constant means c = 0. The x^2 term still makes it quadratic."
+      },
+      {
+        "mistake": "Giving only one root after factoring into two different factors.",
+        "fix": "Set each factor equal to zero and solve both."
+      },
+      {
+        "mistake": "Using c as the x-intercept.",
+        "fix": "c is the y-intercept value. Find x-intercepts by solving f(x) = 0."
+      },
+      {
+        "mistake": "Keeping a negative length in a word problem.",
+        "fix": "Check the meaning of x and reject values that cannot represent the quantity."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show your working. For fill-in questions, write the missing value and a short reason. Sketch graphs using labelled axes and key points where requested.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "For 4x^2 - 3x + 7, fill in a = □, b = □ and c = □.",
+        "solution_steps": [
+          "Compare with ax^2 + bx + c.",
+          "a = 4, b = -3, c = 7."
+        ],
+        "answer": "a = 4, b = -3, c = 7",
+        "marks": 2
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "fill_in_explain",
+        "question": "Fill in the missing value: if f(x) = x^2 + 2x, then f(3) = □. Show the substitution.",
+        "solution_steps": [
+          "Substitute x = 3.",
+          "f(3) = 3^2 + 2(3) = 9 + 6 = 15."
+        ],
+        "answer": "15",
+        "marks": 2
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "short_answer",
+        "question": "Does y = -3x^2 + 1 open upwards or downwards? Is its turning point a maximum or minimum?",
+        "solution_steps": [
+          "The coefficient of x^2 is -3, which is negative.",
+          "The graph opens downwards, so its turning point is a maximum."
+        ],
+        "answer": "Downwards; maximum",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "solve_equation_show_work",
+        "question": "Solve x^2 - 9 = 0 by factorisation.",
+        "solution_steps": [
+          "Use the difference of two squares: (x - 3)(x + 3) = 0.",
+          "Set each factor to zero: x = 3 or x = -3."
+        ],
+        "answer": "x = -3 or 3",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "solve_equation_show_work",
+        "question": "Solve x^2 - 2x - 15 = 0 by factorisation.",
+        "solution_steps": [
+          "Find two numbers with product -15 and sum -2: -5 and 3.",
+          "(x - 5)(x + 3) = 0.",
+          "x = 5 or x = -3."
+        ],
+        "answer": "x = -3 or 5",
+        "marks": 3
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "solve_equation_show_work",
+        "question": "Solve 2x^2 + 7x + 3 = 0 by factorisation.",
+        "solution_steps": [
+          "Split the middle term: 2x^2 + 6x + x + 3 = 0.",
+          "Group: 2x(x + 3) + 1(x + 3) = 0.",
+          "(2x + 1)(x + 3) = 0.",
+          "x = -1/2 or x = -3."
+        ],
+        "answer": "x = -3 or -1/2",
+        "marks": 4
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "sketch_show_work",
+        "question": "For f(x) = x^2 - 6x + 8, find the intercepts, axis and vertex. Use them to sketch the graph.",
+        "solution_steps": [
+          "a = 1, so it opens upwards. The y-intercept is (0, 8).",
+          "f(x) = (x - 2)(x - 4), so x-intercepts are (2, 0) and (4, 0).",
+          "Axis: x = 6/2 = 3. f(3) = 9 - 18 + 8 = -1, so vertex is (3, -1).",
+          "Draw an upward curve through the intercepts, with its minimum at (3, -1), symmetric about x = 3."
+        ],
+        "answer": "Upward parabola; x-intercepts (2,0), (4,0); y-intercept (0,8); axis x = 3; vertex (3,-1).",
+        "marks": 5
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "form_and_solve",
+        "question": "A rectangle has width x cm and length (x + 4) cm. Its area is 45 cm^2. Form a quadratic equation and find its dimensions.",
+        "solution_steps": [
+          "x(x + 4) = 45, so x^2 + 4x - 45 = 0.",
+          "(x + 9)(x - 5) = 0.",
+          "x = -9 or 5. Reject -9 because a length cannot be negative.",
+          "Width = 5 cm, length = 9 cm."
+        ],
+        "answer": "Width 5 cm; length 9 cm",
+        "marks": 4
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "multi_step_graph",
+        "question": "A quadratic function has roots -2 and 6 and y-intercept -12. Find its equation, axis of symmetry and vertex. State whether the vertex is a maximum or minimum.",
+        "solution_steps": [
+          "With roots -2 and 6, write f(x) = a(x + 2)(x - 6), a ≠ 0.",
+          "Use f(0) = -12: a(2)(-6) = -12, so a = 1.",
+          "Expand: f(x) = x^2 - 4x - 12.",
+          "Axis: x = -(-4)/(2 × 1) = 2.",
+          "f(2) = 4 - 8 - 12 = -16. The vertex is (2, -16).",
+          "Since a = 1 > 0, the vertex is a minimum."
+        ],
+        "answer": "f(x) = x^2 - 4x - 12; axis x = 2; minimum at (2,-16)",
+        "marks": 6
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "multi_step_application",
+        "question": "A rectangular garden has a perimeter of 34 m and an area of 60 m^2. Let its shorter side be x m. Form and solve a quadratic equation, then find both sides. Explain which root represents the shorter side.",
+        "solution_steps": [
+          "Half the perimeter is 17 m, so the other side is (17 - x) m.",
+          "x(17 - x) = 60.",
+          "Rearrange: x^2 - 17x + 60 = 0.",
+          "Factorise: (x - 5)(x - 12) = 0, so x = 5 or 12.",
+          "Both values are positive, but x is defined as the shorter side, so x = 5.",
+          "The other side is 17 - 5 = 12 m. Check: 2(5 + 12) = 34 and 5 × 12 = 60."
+        ],
+        "answer": "Shorter side 5 m; longer side 12 m",
+        "marks": 6
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 4 (KSSM), English",
+      "url": "https://online.fliphtml5.com/jdfer/ixrm/#p=1",
+      "used_for": "Textbook reference supplied by the user."
+    },
+    {
+      "type": "publisher textbook",
+      "title": "Sasbadi Mathematics Form 4",
+      "url": "https://sasbadisb.com/download/mathematics-form-4-textbook.pdf",
+      "used_for": "Chapter sequence and topic reference."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 4 and 5",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-4-and-5_Versi-English.pdf",
+      "used_for": "Form 4 learning standards 1.1.1–1.1.8."
+    }
+  ],
+  "copyright_note": "The explanations, examples and practice questions are original learning materials informed by the textbook and syllabus."
+}

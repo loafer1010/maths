@@ -1,0 +1,370 @@
+{
+  "form": 4,
+  "subject": "Mathematics",
+  "chapter": 7,
+  "title": "Graphs of Motion",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Distance-Time Graphs",
+      "Speed-Time Graphs",
+      "Distance from Area under a Speed-Time Graph",
+      "Acceleration and Motion Problems"
+    ],
+    "learning_standards": [
+      {
+        "code": "7.1.1",
+        "description": "Draw distance-time graphs."
+      },
+      {
+        "code": "7.1.2",
+        "description": "Interpret distance-time graphs and describe the motion."
+      },
+      {
+        "code": "7.1.3",
+        "description": "Solve problems involving distance-time graphs."
+      },
+      {
+        "code": "7.2.1",
+        "description": "Draw speed-time graphs."
+      },
+      {
+        "code": "7.2.2",
+        "description": "Relate the area under a speed-time graph to distance travelled and determine distance."
+      },
+      {
+        "code": "7.2.3",
+        "description": "Interpret speed-time graphs and describe the motion."
+      },
+      {
+        "code": "7.2.4",
+        "description": "Solve problems involving speed-time graphs."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "A motion graph shows how distance or speed changes over time. On a distance-time graph, the slope tells you the speed. On a speed-time graph, the area under the line tells you the distance travelled.",
+    "terms": [
+      {
+        "term": "Distance",
+        "meaning": "The total length travelled, such as 120 m."
+      },
+      {
+        "term": "Time",
+        "meaning": "How long the motion takes, such as 6 s."
+      },
+      {
+        "term": "Speed",
+        "meaning": "Distance travelled per unit time."
+      },
+      {
+        "term": "Slope (gradient)",
+        "meaning": "Change in the vertical value divided by change in the horizontal value."
+      },
+      {
+        "term": "Acceleration",
+        "meaning": "Change in speed per unit time for motion in a fixed direction."
+      },
+      {
+        "term": "Deceleration",
+        "meaning": "A decrease in speed. The magnitude is the speed decrease per unit time."
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Read the axes and units",
+        "explanation": "Time is usually on the horizontal axis. Read the vertical axis to see whether it shows distance or speed. Write down the units before calculating. Convert units first if needed.",
+        "examples": [
+          {
+            "question": "A cyclist travels 120 m in 10 s. Find the average speed.",
+            "working": [
+              "Average speed = total distance ÷ total time.",
+              "120 ÷ 10 = 12 m/s."
+            ]
+          },
+          {
+            "question": "Convert 36 km/h to m/s.",
+            "working": [
+              "36 km = 36,000 m and 1 h = 3,600 s.",
+              "36,000 ÷ 3,600 = 10 m/s."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Distance-time graphs",
+        "rule": "Speed = change in distance ÷ change in time",
+        "explanation": "For a graph of total distance travelled, an upward straight segment means constant speed. A steeper segment means greater speed. A horizontal segment means the object is at rest. Total distance cannot decrease. If a graph instead shows distance from a fixed point, a downward segment can mean returning towards that point.",
+        "examples": [
+          {
+            "question": "A straight distance-time segment goes from (2 s, 30 m) to (6 s, 110 m). Find the speed.",
+            "working": [
+              "Change in distance = 110 − 30 = 80 m.",
+              "Change in time = 6 − 2 = 4 s.",
+              "Speed = 80 ÷ 4 = 20 m/s."
+            ]
+          },
+          {
+            "question": "A distance-time graph is horizontal from 5 to 8 minutes. What does it show?",
+            "working": [
+              "Distance does not change for 8 − 5 = 3 minutes.",
+              "The object is at rest for those 3 minutes."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Draw a distance-time graph",
+        "explanation": "Label the axes and units, choose a suitable scale, and plot the time-distance pairs. Join consecutive points with straight lines when the speed is constant in each interval. Use a curve if the speed changes continuously.",
+        "examples": [
+          {
+            "question": "Draw a graph through (0,0), (4,20), (6,20), (10,40), with time in seconds and distance in metres. Describe the motion.",
+            "working": [
+              "Plot the four points with time on the horizontal axis.",
+              "From 0 to 4 s the speed is 20 ÷ 4 = 5 m/s.",
+              "From 4 to 6 s the object rests. From 6 to 10 s it travels 20 m at 5 m/s."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Speed-time graphs",
+        "rule": "Acceleration = (final speed − initial speed) ÷ time taken",
+        "explanation": "A rising straight segment shows constant acceleration in a fixed direction. A horizontal segment shows constant speed. A falling straight segment shows deceleration. A line on the time axis means the object is at rest. Use m/s and seconds to obtain m/s^2.",
+        "examples": [
+          {
+            "question": "Speed rises from 4 m/s to 16 m/s in 3 s. Find acceleration.",
+            "working": [
+              "Change in speed = 16 − 4 = 12 m/s.",
+              "Acceleration = 12 ÷ 3 = 4 m/s^2."
+            ]
+          },
+          {
+            "question": "Speed falls from 15 m/s to 6 m/s in 3 s. Find the acceleration and deceleration magnitude.",
+            "working": [
+              "Acceleration = (6 − 15) ÷ 3 = −3 m/s^2.",
+              "The deceleration magnitude is 3 m/s^2."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Find distance from area",
+        "rule": "Distance travelled = area under the speed-time graph",
+        "explanation": "A rectangle has area base × height. A triangle has area 1/2 × base × height. A trapezium has area 1/2 × sum of parallel sides × perpendicular distance between them. Split a graph into simple shapes and add their areas. With speed in m/s and time in s, area is in metres.",
+        "examples": [
+          {
+            "question": "A speed-time graph rises from 0 to 10 m/s in 4 s, then stays at 10 m/s for 3 s. Find the distance.",
+            "working": [
+              "The first part is a triangle: 1/2 × 4 × 10 = 20 m.",
+              "The second part is a rectangle: 3 × 10 = 30 m.",
+              "Total distance = 20 + 30 = 50 m."
+            ]
+          },
+          {
+            "question": "Speed rises uniformly from 2 to 8 m/s in 5 s. Find distance.",
+            "working": [
+              "The area is a trapezium.",
+              "Distance = 1/2 × (2 + 8) × 5 = 25 m."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. Solve multi-stage journeys",
+        "explanation": "Break the journey at each change of motion. For distance-time graphs, use slopes for speed. For speed-time graphs, use slopes for acceleration and areas for distance. Add distances and times separately to find average speed.",
+        "examples": [
+          {
+            "question": "A car travels 60 km in 1 h and 90 km in 1.5 h. Find its average speed.",
+            "working": [
+              "Total distance = 60 + 90 = 150 km.",
+              "Total time = 1 + 1.5 = 2.5 h.",
+              "Average speed = 150 ÷ 2.5 = 60 km/h."
+            ]
+          }
+        ]
+      }
+    ],
+    "quick_summary": [
+      "Distance-time slope gives speed.",
+      "A horizontal distance-time segment means rest.",
+      "Speed-time slope gives acceleration for motion in a fixed direction.",
+      "Area under a speed-time graph gives distance.",
+      "Average speed = total distance ÷ total time, including stops."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Using the height of a distance-time graph as speed.",
+        "fix": "Find the slope between two points."
+      },
+      {
+        "mistake": "Using speed-time slope as distance.",
+        "fix": "Find the area under the graph."
+      },
+      {
+        "mistake": "Ignoring a stop when calculating average speed.",
+        "fix": "Include the stopped time in the total time."
+      },
+      {
+        "mistake": "Mixing minutes and seconds in one calculation.",
+        "fix": "Convert to consistent units before calculating."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show your working and units. For graph questions, label axes and plot the stated points. Join consecutive points with straight segments unless told otherwise.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "A runner covers 30 m in 6 s at constant speed. Fill in the speed: □ m/s.",
+        "solution_steps": [
+          "Speed = 30 ÷ 6 = 5 m/s."
+        ],
+        "answer": "5 m/s",
+        "marks": 1
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "A distance-time graph is horizontal from 2 s to 7 s. Fill in the time spent at rest: □ s.",
+        "solution_steps": [
+          "The distance stays unchanged.",
+          "Rest time = 7 − 2 = 5 s."
+        ],
+        "answer": "5 s",
+        "marks": 2
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "short_answer",
+        "question": "Which has greater speed on a distance-time graph, a steeper upward line or a flatter upward line? Explain.",
+        "solution_steps": [
+          "Speed is the slope.",
+          "The steeper line has the greater distance change per unit time."
+        ],
+        "answer": "The steeper line",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "A speed-time graph is horizontal at 8 m/s for 4 s. Fill in the distance: □ m.",
+        "solution_steps": [
+          "The area is a rectangle.",
+          "Distance = 4 × 8 = 32 m."
+        ],
+        "answer": "32 m",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "slope_calculation",
+        "question": "A distance-time graph has a straight segment from (3 s, 24 m) to (9 s, 90 m). Find the speed.",
+        "solution_steps": [
+          "Change in distance = 90 − 24 = 66 m.",
+          "Change in time = 9 − 3 = 6 s.",
+          "Speed = 66 ÷ 6 = 11 m/s."
+        ],
+        "answer": "11 m/s",
+        "marks": 3
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "graph_drawing",
+        "question": "Draw a distance-time graph through (0,0), (3,150), (5,150), (9,350), using seconds and metres. Describe each interval.",
+        "solution_steps": [
+          "Plot time horizontally and distance vertically, then join the points.",
+          "0–3 s: speed = 150 ÷ 3 = 50 m/s.",
+          "3–5 s: rest for 2 s.",
+          "5–9 s: speed = (350 − 150) ÷ 4 = 50 m/s."
+        ],
+        "answer": "50 m/s, rest, 50 m/s; graph through the stated points.",
+        "marks": 5
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "acceleration_calculation",
+        "question": "A vehicle moving in a fixed direction increases its speed from 5 m/s to 17 m/s in 4 s. Find its acceleration.",
+        "solution_steps": [
+          "Change in speed = 17 − 5 = 12 m/s.",
+          "Acceleration = 12 ÷ 4 = 3 m/s^2."
+        ],
+        "answer": "3 m/s^2",
+        "marks": 3
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "area_calculation",
+        "question": "A speed-time graph joins (0,0), (6,12), (10,12), with time in seconds and speed in m/s. Find the total distance.",
+        "solution_steps": [
+          "From 0 to 6 s: triangle area = 1/2 × 6 × 12 = 36 m.",
+          "From 6 to 10 s: rectangle area = 4 × 12 = 48 m.",
+          "Total = 36 + 48 = 84 m."
+        ],
+        "answer": "84 m",
+        "marks": 4
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "multi_step_graph",
+        "question": "A distance-time graph joins (0,0), (4,240), (7,240), (12,640), with time in minutes and distance in metres. Find the speed in each interval, the average speed for the whole journey, and when the distance first reaches 440 m.",
+        "solution_steps": [
+          "0–4 min: 240 ÷ 4 = 60 m/min.",
+          "4–7 min: distance is constant, so speed = 0.",
+          "7–12 min: (640 − 240) ÷ 5 = 80 m/min.",
+          "Average speed = 640 ÷ 12 = 53 1/3 m/min, including the stop.",
+          "At 7 min the distance is 240 m. Another 200 m takes 200 ÷ 80 = 2.5 min.",
+          "The distance reaches 440 m at 9.5 min."
+        ],
+        "answer": "60, 0, 80 m/min; average 53 1/3 m/min; 9.5 min",
+        "marks": 7
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "multi_step_application",
+        "question": "Two vehicles start together from the same point in the same direction. A travels at 9 m/s throughout 0–16 s. B's speed-time graph joins (0,0), (4,12), (12,12), (16,0), in seconds and m/s. Find B's total distance and the times after the start, up to 16 s, when the vehicles meet. Assume straight graph segments.",
+        "solution_steps": [
+          "B travels 1/2 × 4 × 12 = 24 m in the first 4 s, then 8 × 12 = 96 m, then 1/2 × 4 × 12 = 24 m. Total = 144 m.",
+          "At 4 s, A is at 36 m and B at 24 m. B gains 12 m at 12 − 9 = 3 m/s, taking 4 s. They meet at 8 s.",
+          "At 12 s, A is at 108 m and B at 120 m. During the last stage let u be seconds after 12 s. B travels 12u − 1.5u^2 during this stage, using trapezium area because its speed is 12 − 3u.",
+          "Set positions equal: 120 + 12u − 1.5u^2 = 108 + 9u. Rearrange to u^2 − 2u − 8 = 0, so (u − 4)(u + 2) = 0.",
+          "Only u = 4 is in 0–4 s. They meet again at 16 s, at 144 m. During 0–4 s B remains behind after the start because its distance 1.5t^2 is less than 9t for 0 < t ≤ 4."
+        ],
+        "answer": "B travels 144 m; they meet at 8 s and 16 s after starting.",
+        "marks": 8
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 4 (KSSM), English",
+      "url": "https://online.fliphtml5.com/jdfer/ixrm/#p=1",
+      "used_for": "User-supplied textbook reference."
+    },
+    {
+      "type": "publisher textbook",
+      "title": "Sasbadi Mathematics Form 4",
+      "url": "https://sasbadisb.com/download/mathematics-form-4-textbook.pdf",
+      "used_for": "Chapter reference."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 4 and 5",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-4-and-5_Versi-English.pdf",
+      "used_for": "Form 4 learning standards 7.1.1–7.2.4."
+    }
+  ],
+  "copyright_note": "The explanations, examples and practice questions are original learning materials informed by the textbook and syllabus."
+}

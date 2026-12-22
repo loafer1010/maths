@@ -1,0 +1,381 @@
+{
+  "form": 4,
+  "subject": "Mathematics",
+  "chapter": 4,
+  "title": "Operations on Sets",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Intersection of Sets",
+      "Union of Sets",
+      "Combined Operations on Sets"
+    ],
+    "learning_standards": [
+      {
+        "code": "4.1.1",
+        "description": "Determine and describe the intersection of sets using different representations."
+      },
+      {
+        "code": "4.1.2",
+        "description": "Determine the complement of the intersection of sets."
+      },
+      {
+        "code": "4.1.3",
+        "description": "Solve problems involving the intersection of sets."
+      },
+      {
+        "code": "4.2.1",
+        "description": "Determine and describe the union of sets using different representations."
+      },
+      {
+        "code": "4.2.2",
+        "description": "Determine the complement of the union of sets."
+      },
+      {
+        "code": "4.2.3",
+        "description": "Solve problems involving the union of sets."
+      },
+      {
+        "code": "4.3.1",
+        "description": "Determine and describe combined operations on sets using different representations."
+      },
+      {
+        "code": "4.3.2",
+        "description": "Determine the complement of combined operations on sets."
+      },
+      {
+        "code": "4.3.3",
+        "description": "Solve problems involving combined operations on sets."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "A set is a collection of items. Intersection means the items shared by sets. Union means all items in either set or both. A complement means everything in the universal set outside the chosen set.",
+    "terms": [
+      {
+        "term": "Set",
+        "meaning": "A collection of distinct elements."
+      },
+      {
+        "term": "Universal set (ξ)",
+        "meaning": "The set of all elements being considered."
+      },
+      {
+        "term": "Element (∈)",
+        "meaning": "An item belonging to a set."
+      },
+      {
+        "term": "Empty set (∅)",
+        "meaning": "A set with no elements."
+      },
+      {
+        "term": "Intersection (∩)",
+        "meaning": "Elements that belong to both sets."
+      },
+      {
+        "term": "Union (∪)",
+        "meaning": "Elements in at least one of the sets."
+      },
+      {
+        "term": "Complement (A')",
+        "meaning": "Elements in ξ that are not in A."
+      },
+      {
+        "term": "Venn diagram",
+        "meaning": "A picture showing sets as regions inside the universal set."
+      },
+      {
+        "term": "n(A)",
+        "meaning": "The number of elements in set A."
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Read and write sets",
+        "explanation": "List elements inside braces, or describe the rule that selects them using set-builder notation. A Venn diagram usually places the universal set in a rectangle and sets in circles. Use the same universal set when finding complements.",
+        "examples": [
+          {
+            "question": "Let ξ = {1,2,3,4,5,6} and A = {2,4,6}. Describe A using a rule and find A'.",
+            "working": [
+              "A contains the even numbers in ξ.",
+              "A = {x ∈ ξ : x is even}.",
+              "The elements in ξ outside A are A' = {1,3,5}."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Intersection means both",
+        "rule": "A ∩ B = {x : x ∈ A and x ∈ B}",
+        "explanation": "Look for elements appearing in both sets. In a Venn diagram, shade only the overlapping region. If the sets share no elements, their intersection is empty.",
+        "examples": [
+          {
+            "question": "A = {1,2,3,4} and B = {3,4,5}. Find A ∩ B.",
+            "working": [
+              "Check which elements appear in both lists.",
+              "A ∩ B = {3,4}."
+            ]
+          },
+          {
+            "question": "A = {1,3} and B = {2,4}. Find A ∩ B.",
+            "working": [
+              "No element is in both sets.",
+              "A ∩ B = ∅."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Complement of an intersection",
+        "rule": "(A ∩ B)' = A' ∪ B'",
+        "explanation": "First find the overlap, then take everything outside it within ξ. This includes A only, B only and the region outside both sets.",
+        "examples": [
+          {
+            "question": "ξ = {1,2,3,4,5,6}, A = {1,2,3}, B = {3,4,5}. Find (A ∩ B)'.",
+            "working": [
+              "A ∩ B = {3}.",
+              "Remove 3 from ξ: (A ∩ B)' = {1,2,4,5,6}."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Union means either or both",
+        "rule": "A ∪ B = {x : x ∈ A or x ∈ B}",
+        "explanation": "Combine the elements of both sets and list each element once. Shade both circles, including their overlap. The word 'or' includes the shared elements.",
+        "examples": [
+          {
+            "question": "A = {a,b,c}, B = {b,d}. Find A ∪ B.",
+            "working": [
+              "Combine the lists: a, b, c, b, d.",
+              "Write b once: A ∪ B = {a,b,c,d}."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Complement of a union",
+        "rule": "(A ∪ B)' = A' ∩ B'",
+        "explanation": "Find everything outside both circles. These elements belong to neither A nor B.",
+        "examples": [
+          {
+            "question": "ξ = {1,2,3,4,5,6,7}, A = {1,2,3}, B = {3,4,5}. Find (A ∪ B)'.",
+            "working": [
+              "A ∪ B = {1,2,3,4,5}.",
+              "The elements left in ξ are {6,7}."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. Combine operations step by step",
+        "explanation": "Work inside brackets first. Find a complement relative to ξ. For a Venn diagram, identify the regions that match each operation. The two complement rules above are called De Morgan's laws.",
+        "examples": [
+          {
+            "question": "ξ = {1,2,3,4,5,6}, A = {1,2,3}, B = {3,4}. Find A ∩ B' and (A ∪ B)'.",
+            "working": [
+              "B' = {1,2,5,6}.",
+              "A ∩ B' = {1,2}, the elements in A only.",
+              "A ∪ B = {1,2,3,4}, so (A ∪ B)' = {5,6}."
+            ]
+          },
+          {
+            "question": "Describe the region (A ∩ B')' on a Venn diagram.",
+            "working": [
+              "A ∩ B' is the part in A only.",
+              "Shade everything in ξ except that part. This includes the overlap, B only and outside both."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "7. Count elements in two sets",
+        "rule": "n(A ∪ B) = n(A) + n(B) - n(A ∩ B)",
+        "explanation": "Adding both set sizes counts the overlap twice. Subtract it once. In a word problem, fill the overlap first, then the A-only and B-only regions. Subtract the union from the total to find neither.",
+        "examples": [
+          {
+            "question": "In a class of 30, 18 play badminton, 14 play chess and 6 do both. How many do neither?",
+            "working": [
+              "Badminton only = 18 - 6 = 12. Chess only = 14 - 6 = 8.",
+              "At least one = 18 + 14 - 6 = 26.",
+              "Neither = 30 - 26 = 4."
+            ]
+          }
+        ]
+      }
+    ],
+    "quick_summary": [
+      "A ∩ B means both A and B.",
+      "A ∪ B means A or B or both.",
+      "A' means outside A within ξ.",
+      "(A ∩ B)' = A' ∪ B'.",
+      "(A ∪ B)' = A' ∩ B'.",
+      "When counting a union, subtract the overlap once."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Listing a shared element twice in a union.",
+        "fix": "Each distinct element appears once."
+      },
+      {
+        "mistake": "Taking the complement without checking ξ.",
+        "fix": "Only elements in the universal set can be in the complement."
+      },
+      {
+        "mistake": "Adding the sizes of A and B without subtracting the overlap.",
+        "fix": "Subtract n(A ∩ B) once to avoid double counting."
+      },
+      {
+        "mistake": "Reading (A ∪ B)' as the overlap.",
+        "fix": "It is the region outside both sets."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show your working. Use set notation where requested. For Venn diagram questions, draw and label the universal set and each region.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "A = {1,2,3} and B = {2,3,4}. Fill in A ∩ B = □.",
+        "solution_steps": [
+          "The shared elements are 2 and 3."
+        ],
+        "answer": "{2,3}",
+        "marks": 1
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "A = {a,c} and B = {b,c}. Fill in A ∪ B = □.",
+        "solution_steps": [
+          "Combine both sets and write c only once."
+        ],
+        "answer": "{a,b,c}",
+        "marks": 1
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "calculation_show_work",
+        "question": "ξ = {1,2,3,4,5}, A = {2,4}. Find A'.",
+        "solution_steps": [
+          "Remove 2 and 4 from ξ."
+        ],
+        "answer": "{1,3,5}",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "short_answer",
+        "question": "A = {1,3} and B = {2,4}. What is A ∩ B? Explain.",
+        "solution_steps": [
+          "There are no shared elements."
+        ],
+        "answer": "∅",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "set_operations",
+        "question": "ξ = {1,2,3,4,5,6,7,8}, A = {2,4,6,8}, B = {2,3,5,7}. Find A ∩ B and (A ∩ B)'.",
+        "solution_steps": [
+          "The only shared element is 2.",
+          "Remove 2 from ξ to find the complement."
+        ],
+        "answer": "A ∩ B = {2}; (A ∩ B)' = {1,3,4,5,6,7,8}",
+        "marks": 3
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "set_operations",
+        "question": "ξ = {1,2,3,4,5,6,7,8,9}, A = {1,2,3,4}, B = {3,4,5,6}. Find A ∪ B and (A ∪ B)'.",
+        "solution_steps": [
+          "Combine the lists without repeating 3 and 4.",
+          "The elements outside the union are 7, 8 and 9."
+        ],
+        "answer": "A ∪ B = {1,2,3,4,5,6}; (A ∪ B)' = {7,8,9}",
+        "marks": 3
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "combined_operations",
+        "question": "ξ = {1,2,3,4,5,6,7,8}, A = {1,2,3,4}, B = {3,4,5}. Find A ∩ B' and (A ∩ B')'.",
+        "solution_steps": [
+          "B' = {1,2,6,7,8}.",
+          "A ∩ B' = {1,2}.",
+          "Its complement is {3,4,5,6,7,8}."
+        ],
+        "answer": "A ∩ B' = {1,2}; (A ∩ B')' = {3,4,5,6,7,8}",
+        "marks": 4
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "word_problem",
+        "question": "Of 40 students, 24 join the art club, 19 join the music club and 8 join both. How many join at least one club? How many join neither?",
+        "solution_steps": [
+          "At least one = 24 + 19 - 8 = 35.",
+          "Neither = 40 - 35 = 5."
+        ],
+        "answer": "35 join at least one; 5 join neither.",
+        "marks": 4
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "reverse_counting",
+        "question": "A survey of 50 students finds that 12 like neither of two activities, and 9 like both. If 27 like activity A, how many like B? Find the number who like B only and draw a labelled Venn diagram.",
+        "solution_steps": [
+          "At least one = 50 - 12 = 38.",
+          "38 = 27 + n(B) - 9, so n(B) = 20.",
+          "A only = 27 - 9 = 18. B only = 20 - 9 = 11.",
+          "Label the regions A only 18, both 9, B only 11, neither 12. Check: 18 + 9 + 11 + 12 = 50."
+        ],
+        "answer": "n(B) = 20; B only = 11. Regions: 18, 9, 11, 12.",
+        "marks": 6
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "combined_application",
+        "question": "In a group of 60 people, 34 belong to A, 29 belong to B and 12 belong to both. Find n((A ∪ B)') and n((A ∩ B)'). Explain which region A ∩ B' represents and find its size.",
+        "solution_steps": [
+          "The union has 34 + 29 - 12 = 51 people, so neither has 60 - 51 = 9.",
+          "The complement of the intersection has 60 - 12 = 48 people.",
+          "A ∩ B' means in A and outside B. Its size is 34 - 12 = 22.",
+          "Check the four regions: A only 22, both 12, B only 17, neither 9. They total 60."
+        ],
+        "answer": "n((A ∪ B)') = 9; n((A ∩ B)') = 48; n(A ∩ B') = 22.",
+        "marks": 6
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 4 (KSSM), English",
+      "url": "https://online.fliphtml5.com/jdfer/ixrm/#p=1",
+      "used_for": "User-supplied textbook reference."
+    },
+    {
+      "type": "publisher textbook",
+      "title": "Sasbadi Mathematics Form 4",
+      "url": "https://sasbadisb.com/download/mathematics-form-4-textbook.pdf",
+      "used_for": "Chapter reference."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 4 and 5",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-4-and-5_Versi-English.pdf",
+      "used_for": "Form 4 learning standards 4.1.1–4.3.3."
+    }
+  ],
+  "copyright_note": "The explanations, examples and practice questions are original learning materials informed by the textbook and syllabus."
+}

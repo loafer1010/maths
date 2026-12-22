@@ -1,0 +1,354 @@
+{
+  "form": 4,
+  "subject": "Mathematics",
+  "chapter": 5,
+  "title": "Network in Graph Theory",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Graphs and Networks",
+      "Vertices, Edges and Degrees",
+      "Directed and Undirected Graphs",
+      "Weighted and Unweighted Graphs",
+      "Subgraphs and Trees",
+      "Representing Networks and Solving Optimal Cost Problems"
+    ],
+    "learning_standards": [
+      {
+        "code": "5.1.1",
+        "description": "Recognise and explain a network as a graph."
+      },
+      {
+        "code": "5.1.2",
+        "description": "Compare directed and undirected graphs, and weighted and unweighted graphs."
+      },
+      {
+        "code": "5.1.3",
+        "description": "Identify and draw subgraphs and trees."
+      },
+      {
+        "code": "5.1.4",
+        "description": "Represent information in the form of networks."
+      },
+      {
+        "code": "5.1.5",
+        "description": "Solve problems involving networks."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "A graph uses points and lines to show connections. A network is a graph with at least two connected vertices. For example, towns can be vertices and roads can be edges. Use a network to compare routes and find the lowest cost for a stated goal.",
+    "terms": [
+      {
+        "term": "Vertex",
+        "meaning": "A point in a graph, such as a town."
+      },
+      {
+        "term": "Edge",
+        "meaning": "A connection between vertices, such as a road."
+      },
+      {
+        "term": "Degree",
+        "meaning": "In an undirected graph, the number of edge ends at a vertex. A loop contributes 2."
+      },
+      {
+        "term": "Loop",
+        "meaning": "An edge that starts and ends at the same vertex."
+      },
+      {
+        "term": "Multiple edges",
+        "meaning": "Two or more edges joining the same pair of vertices."
+      },
+      {
+        "term": "Simple graph",
+        "meaning": "An undirected graph with no loops or multiple edges."
+      },
+      {
+        "term": "Weight",
+        "meaning": "A number on an edge, such as distance, time or cost."
+      },
+      {
+        "term": "Subgraph",
+        "meaning": "A graph made using some or all vertices and edges of another graph."
+      },
+      {
+        "term": "Tree",
+        "meaning": "A connected undirected graph with no cycles."
+      },
+      {
+        "term": "Cycle",
+        "meaning": "A closed route that returns to its starting vertex without repeating other vertices or edges."
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Read a graph",
+        "explanation": "Name each point with a letter. An edge AB joins A and B. A graph can contain an isolated vertex with degree 0. A network has at least one edge joining a pair of vertices. An undirected edge can be travelled in either direction if it represents a two-way connection.",
+        "examples": [
+          {
+            "question": "A graph has vertices A, B, C, D and edges AB, AC, BC. Find each degree.",
+            "working": [
+              "A touches AB and AC, so degree A = 2.",
+              "B and C each touch two edges, so their degrees are 2.",
+              "D touches no edge, so degree D = 0."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Count degrees",
+        "rule": "For an undirected graph, the sum of all vertex degrees is 2 × the number of edges.",
+        "explanation": "Count the edge ends at each vertex. An ordinary edge contributes 1 at each end. A loop contributes 2 at its vertex. Each of several parallel edges is counted separately. A simple graph has no loops or multiple edges.",
+        "examples": [
+          {
+            "question": "A has a loop and one edge AB. Find the degrees of A and B.",
+            "working": [
+              "The loop contributes 2 at A. Edge AB contributes 1 at A and 1 at B.",
+              "Degree A = 3 and degree B = 1. The total is 4 = 2 × 2 edges."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Compare types of graphs",
+        "explanation": "An undirected edge has no arrow. A directed edge has an arrow showing the allowed direction. A weighted graph gives edges values such as kilometres or minutes. An unweighted graph shows connections without numerical weights. Direction and weight describe different features, so a graph can be both directed and weighted.",
+        "examples": [
+          {
+            "question": "A bus route has arrows A → B and B → C, labelled 4 min and 6 min. Describe the graph.",
+            "working": [
+              "The arrows make it directed.",
+              "The times make it weighted.",
+              "The route from A through B to C takes 4 + 6 = 10 min."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Identify subgraphs and trees",
+        "explanation": "A subgraph uses only vertices and edges from the original graph. If you keep an edge, keep both its endpoints. A tree is connected and has no cycles. A tree with n vertices has n − 1 edges. A spanning tree includes every vertex of the original connected graph.",
+        "examples": [
+          {
+            "question": "The graph has edges AB, BC, CA and CD. Is the subgraph with AB, BC, CD a tree on A, B, C, D?",
+            "working": [
+              "All four vertices are connected through A–B–C–D.",
+              "There is no cycle, and there are 3 = 4 − 1 edges.",
+              "It is a spanning tree of this graph."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Turn information into a network",
+        "explanation": "Choose what the vertices and edges represent. Use arrows for one-way links and write units beside edge weights. A network makes connections and costs easy to compare. A map can also show location, shape and scale that a simplified network may omit.",
+        "examples": [
+          {
+            "question": "A hall connects to a library and a canteen. The walks take 3 and 5 minutes. The library connects to the canteen in 4 minutes. Describe a weighted network.",
+            "working": [
+              "Use vertices H, L and C.",
+              "Draw undirected edges HL = 3 min, HC = 5 min and LC = 4 min, assuming all paths work both ways."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. Compare routes and costs",
+        "explanation": "For a route, add the weights of the edges used. Check that each edge exists and that any arrows point the right way. Compare totals using the requested measure. The shortest distance may differ from the fastest time or cheapest fare.",
+        "examples": [
+          {
+            "question": "Undirected roads have AB = 4 km, AC = 2 km and CB = 3 km. Which route from A to B is shorter?",
+            "working": [
+              "Direct A–B is 4 km.",
+              "A–C–B is 2 + 3 = 5 km.",
+              "A–B is shorter by 1 km."
+            ]
+          },
+          {
+            "question": "A connected network needs every site linked at minimum total edge cost. What kind of structure can be used?",
+            "working": [
+              "A spanning tree connects all sites without a cycle.",
+              "Compare the costs of possible spanning trees. With non-negative costs, a minimum-cost spanning tree gives the least total cost."
+            ]
+          }
+        ]
+      }
+    ],
+    "quick_summary": [
+      "Vertices are points and edges are connections.",
+      "For an undirected graph, all degrees add to twice the number of edges.",
+      "Arrows show direction and weights show a measure such as time or cost.",
+      "A tree is connected and has no cycles; it has n − 1 edges for n vertices.",
+      "Add route weights and compare totals in the same units."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Counting a loop only once in the degree.",
+        "fix": "A loop has two ends at the same vertex, so count it twice."
+      },
+      {
+        "mistake": "Assuming a directed edge can always be used in reverse.",
+        "fix": "Follow the arrow unless a reverse edge is also shown."
+      },
+      {
+        "mistake": "Calling any graph with n − 1 edges a tree.",
+        "fix": "Check that it is connected and has no cycles."
+      },
+      {
+        "mistake": "Choosing the route with the fewest edges for every problem.",
+        "fix": "Add the weights for the measure the question asks about."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show your working. Draw labelled graphs when requested. Unless an arrow is shown, each edge can be used in either direction.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "A graph has vertices A, B, C and edges AB, BC. Fill in the degree of B = □.",
+        "solution_steps": [
+          "B touches AB and BC.",
+          "Degree B = 2."
+        ],
+        "answer": "2",
+        "marks": 1
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "A tree has 6 vertices. Fill in the number of edges: □.",
+        "solution_steps": [
+          "A tree has one fewer edge than vertices.",
+          "6 − 1 = 5."
+        ],
+        "answer": "5",
+        "marks": 1
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "short_answer",
+        "question": "A graph has arrows A → B and B → C. Is it directed or undirected? Explain.",
+        "solution_steps": [
+          "The edges have arrows showing allowed directions.",
+          "It is directed."
+        ],
+        "answer": "Directed",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "short_answer",
+        "question": "An undirected graph has edges AB and BC. Is AC an edge? Explain.",
+        "solution_steps": [
+          "Only AB and BC are listed.",
+          "AC is not a direct edge, although A can reach C through B."
+        ],
+        "answer": "No",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "degree_calculation",
+        "question": "An undirected graph has edges AB, AC, BC, CD. Find the degree of each vertex and check the degree sum.",
+        "solution_steps": [
+          "A touches AB and AC: 2. B touches AB and BC: 2.",
+          "C touches AC, BC and CD: 3. D touches CD: 1.",
+          "2 + 2 + 3 + 1 = 8 = 2 × 4 edges."
+        ],
+        "answer": "A = 2, B = 2, C = 3, D = 1",
+        "marks": 4
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "graph_drawing",
+        "question": "Draw the undirected graph with vertices P, Q, R, S and edges PQ, QR, RP, RS. Give one subgraph that is a tree containing all four vertices.",
+        "solution_steps": [
+          "Draw a triangle P–Q–R–P and attach S to R.",
+          "Remove RP. The remaining edges PQ, QR, RS connect all four vertices without a cycle."
+        ],
+        "answer": "One spanning tree: PQ, QR, RS",
+        "marks": 4
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "route_calculation",
+        "question": "A weighted undirected graph has AB = 5 km, AC = 3 km, CB = 4 km, BD = 2 km, CD = 8 km. Find the lengths of A–B–D and A–C–B–D. Which is shorter?",
+        "solution_steps": [
+          "A–B–D = 5 + 2 = 7 km.",
+          "A–C–B–D = 3 + 4 + 2 = 9 km.",
+          "The first route is shorter by 2 km."
+        ],
+        "answer": "7 km and 9 km; A–B–D is shorter",
+        "marks": 4
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "graph_analysis",
+        "question": "A graph has two separate edges joining X and Y and a loop at Y. Find the degrees of X and Y. Is the graph simple?",
+        "solution_steps": [
+          "The two X–Y edges contribute 2 to each vertex.",
+          "The loop adds 2 to Y.",
+          "Degree X = 2 and degree Y = 4. The graph has multiple edges and a loop."
+        ],
+        "answer": "X = 2, Y = 4; not simple",
+        "marks": 4
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "optimal_route",
+        "question": "An undirected road network has distances AB = 4, AC = 2, BC = 1, BD = 5, CD = 8, DE = 2, BE = 9, CE = 10, all in km. Find the shortest route from A to E. Show how you know no shorter route exists.",
+        "solution_steps": [
+          "The shortest distances from A to C and B are 2 and 3 km respectively, using A–C–B for B.",
+          "To reach D, compare through B (3 + 5 = 8) and C (2 + 8 = 10). The best is 8 km.",
+          "To reach E, compare through D (8 + 2 = 10), B (3 + 9 = 12) and C (2 + 10 = 12).",
+          "A–C–B–D–E has length 2 + 1 + 5 + 2 = 10 km. The shortest distances to the possible predecessors give no smaller total."
+        ],
+        "answer": "A–C–B–D–E, 10 km",
+        "marks": 6
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "minimum_cost_tree",
+        "question": "Five sites A, B, C, D, E must be connected. Possible undirected links have costs AB = 4, AC = 2, BC = 1, BD = 5, CD = 8, DE = 2, BE = 9, CE = 10. Find a spanning tree with the lowest total cost. Explain your choice.",
+        "solution_steps": [
+          "Consider links from lowest to highest cost. Take BC = 1, AC = 2 and DE = 2.",
+          "Skip AB = 4 because it would make a cycle A–C–B–A.",
+          "Take BD = 5 to join the two connected groups {A,B,C} and {D,E}. All five sites are now connected with 4 edges.",
+          "Total = 1 + 2 + 2 + 5 = 10. Each chosen link is a cheapest way to connect separate groups at that step. Replacing BD with another link between the groups costs at least 8."
+        ],
+        "answer": "BC, AC, DE, BD; minimum total cost 10",
+        "marks": 6
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 4 (KSSM), English",
+      "url": "https://online.fliphtml5.com/jdfer/ixrm/#p=1",
+      "used_for": "User-supplied textbook reference."
+    },
+    {
+      "type": "publisher textbook",
+      "title": "Sasbadi Mathematics Form 4",
+      "url": "https://sasbadisb.com/download/mathematics-form-4-textbook.pdf",
+      "used_for": "Chapter reference."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 4 and 5",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-4-and-5_Versi-English.pdf",
+      "used_for": "Form 4 learning standards 5.1.1–5.1.5."
+    }
+  ],
+  "copyright_note": "The explanations, examples and practice questions are original learning materials informed by the textbook and syllabus."
+}

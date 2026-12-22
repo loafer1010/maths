@@ -1,0 +1,406 @@
+{
+  "form": 4,
+  "subject": "Mathematics",
+  "chapter": 8,
+  "title": "Measures of Dispersion for Ungrouped Data",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Dispersion",
+      "Dot Plots and Stem-and-Leaf Plots",
+      "Range and Interquartile Range",
+      "Variance and Standard Deviation",
+      "Box Plots",
+      "Effects of Data Changes"
+    ],
+    "learning_standards": [
+      {
+        "code": "8.1.1",
+        "description": "Explain the meaning of dispersion."
+      },
+      {
+        "code": "8.1.2",
+        "description": "Compare and interpret dispersion using stem-and-leaf plots and dot plots."
+      },
+      {
+        "code": "8.2.1",
+        "description": "Determine range, interquartile range, variance and standard deviation of ungrouped data."
+      },
+      {
+        "code": "8.2.2",
+        "description": "Explain advantages and disadvantages of measures of dispersion."
+      },
+      {
+        "code": "8.2.3",
+        "description": "Construct and interpret box plots."
+      },
+      {
+        "code": "8.2.4",
+        "description": "Determine effects of data changes on dispersion."
+      },
+      {
+        "code": "8.2.5",
+        "description": "Compare and interpret data sets using appropriate measures of dispersion."
+      },
+      {
+        "code": "8.2.6",
+        "description": "Solve problems involving measures of dispersion."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "Dispersion tells us how spread out values are. Two groups can have the same mean and very different spreads. Compare the centre and spread together.",
+    "terms": [
+      {
+        "term": "Ungrouped data",
+        "meaning": "Individual values listed separately."
+      },
+      {
+        "term": "Dispersion",
+        "meaning": "The spread of the values."
+      },
+      {
+        "term": "Mean",
+        "meaning": "Sum divided by the number of values."
+      },
+      {
+        "term": "Median",
+        "meaning": "The middle value after sorting, or the average of the two middle values."
+      },
+      {
+        "term": "Quartiles",
+        "meaning": "Q1 and Q3 are the medians of the lower and upper halves."
+      },
+      {
+        "term": "Outlier",
+        "meaning": "A value unusually far from the other values."
+      },
+      {
+        "term": "Variance",
+        "meaning": "The mean of squared distances from the mean."
+      },
+      {
+        "term": "Standard deviation",
+        "meaning": "The square root of variance, in the same units as the data."
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Understand spread",
+        "explanation": "Small spread means values are close together. Large spread means they are farther apart. Compare the centre as well as the spread.",
+        "examples": [
+          {
+            "question": "Compare A = {4,5,6} and B = {2,5,8}.",
+            "working": [
+              "Both means are 5.",
+              "A has range 2 and B has range 6. B is more spread out."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Read dot plots and stem-and-leaf plots",
+        "explanation": "Each dot represents one value. In a stem-and-leaf plot the stem contains the leading digits and the leaf the last digit. Read the key and compare plots using the same scale.",
+        "examples": [
+          {
+            "question": "A stem-and-leaf plot has 1 | 2 4 4 and 2 | 0 3. The key is 1 | 2 = 12. List the values.",
+            "working": [
+              "The values are 12, 14, 14, 20 and 23.",
+              "Range = 23 − 12 = 11."
+            ]
+          },
+          {
+            "question": "A dot plot has 1 dot at 2, 3 dots at 3 and 2 dots at 4. How many values are there?",
+            "working": [
+              "Count the dots: 1 + 3 + 2 = 6."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Find the range",
+        "rule": "Range = maximum − minimum",
+        "explanation": "Subtract the smallest value from the largest. Range is quick to find but very sensitive to extreme values.",
+        "examples": [
+          {
+            "question": "Find the range of 3, 5, 7, 8, 12.",
+            "working": [
+              "Maximum = 12 and minimum = 3.",
+              "Range = 12 − 3 = 9."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Find quartiles and interquartile range",
+        "rule": "IQR = Q3 − Q1",
+        "explanation": "Sort the data and find the median Q2. Split into lower and upper halves. If there is one middle value, leave it out of both halves. Q1 is the median of the lower half and Q3 the median of the upper half. IQR describes the middle half and is less affected by extremes.",
+        "examples": [
+          {
+            "question": "Find Q1, Q2, Q3 and IQR for 2, 4, 6, 8, 10, 12, 14, 16.",
+            "working": [
+              "Q2 = (8 + 10) ÷ 2 = 9.",
+              "Lower half: 2, 4, 6, 8. Q1 = (4 + 6) ÷ 2 = 5.",
+              "Upper half: 10, 12, 14, 16. Q3 = (12 + 14) ÷ 2 = 13.",
+              "IQR = 13 − 5 = 8."
+            ]
+          },
+          {
+            "question": "Find the quartiles of 1, 3, 5, 7, 9, 11, 13.",
+            "working": [
+              "Q2 = 7. Leave it out of both halves.",
+              "Q1 = 3 and Q3 = 11, so IQR = 8."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Calculate variance and standard deviation",
+        "rule": "Mean = Σx / N; variance σ² = Σ(x − mean)^2 / N = Σx² / N − mean²; standard deviation σ = √(σ²)",
+        "explanation": "N is the number of values. Find the mean, square each difference from it, add the squares and divide by N. Take the square root for standard deviation. This chapter uses population variance with N.",
+        "examples": [
+          {
+            "question": "Find the variance and standard deviation of 2, 4, 6, 8.",
+            "working": [
+              "Mean = 20 ÷ 4 = 5.",
+              "Squared differences are 9, 1, 1 and 9.",
+              "Variance = 20 ÷ 4 = 5.",
+              "Standard deviation = √5 ≈ 2.24."
+            ]
+          },
+          {
+            "question": "Check the variance using the shortcut formula.",
+            "working": [
+              "Σx² = 4 + 16 + 36 + 64 = 120.",
+              "σ² = 120 ÷ 4 − 5² = 5."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. Draw and read a box plot",
+        "explanation": "Find the five-number summary: minimum, Q1, median, Q3 and maximum. Draw a box from Q1 to Q3, a line at the median and whiskers to the minimum and maximum. This is the min-to-max box plot used here. The box length shows IQR.",
+        "examples": [
+          {
+            "question": "Describe a box plot for 2, 4, 6, 8, 10, 12, 14, 16.",
+            "working": [
+              "The five-number summary is 2, 5, 9, 13, 16.",
+              "Draw a box from 5 to 13 and a median line at 9.",
+              "Extend whiskers from 5 to 2 and from 13 to 16."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "7. Understand changes to data",
+        "explanation": "Adding or subtracting the same number from every value shifts the graph without changing range, IQR, variance or standard deviation. Multiplying all values by k scales range, IQR and standard deviation by |k| and variance by k². Division by nonzero k reverses these factors. Adding or removing individual values can change spread in different ways.",
+        "examples": [
+          {
+            "question": "A data set has range 4, IQR 2 and standard deviation 1.5. Multiply every value by 3, then add 5.",
+            "working": [
+              "Adding 5 leaves spread unchanged.",
+              "Range = 12, IQR = 6 and standard deviation = 4.5.",
+              "Variance is multiplied by 9."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "8. Choose a measure and compare",
+        "explanation": "Range uses only the extremes. IQR focuses on the middle half and is useful with outliers. Standard deviation uses every value and can be affected by outliers. Variance has squared units; standard deviation has the original units.",
+        "examples": [
+          {
+            "question": "Two classes have mean scores of 70 and standard deviations of 3 and 8. Which is more consistent?",
+            "working": [
+              "The class with standard deviation 3 has less spread around the mean."
+            ]
+          }
+        ]
+      }
+    ],
+    "quick_summary": [
+      "Range = maximum − minimum.",
+      "IQR = Q3 − Q1.",
+      "Population variance divides the sum of squared deviations by N.",
+      "Standard deviation is the square root of variance.",
+      "A box plot displays the five-number summary.",
+      "Adding a constant leaves spread unchanged."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Finding quartiles before sorting.",
+        "fix": "Sort first, then find the medians of both halves."
+      },
+      {
+        "mistake": "Dividing by N − 1 in this chapter's variance formula.",
+        "fix": "Use N for population variance."
+      },
+      {
+        "mistake": "Forgetting the square root for standard deviation.",
+        "fix": "Take the square root of variance."
+      },
+      {
+        "mistake": "Assuming the same mean means the same spread.",
+        "fix": "Compare IQR or standard deviation."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show your working. Sort data before finding quartiles. Use the median-of-halves method in the notes. Round standard deviations to two decimal places when needed.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "Fill in the range of 3, 5, 8, 10: □.",
+        "solution_steps": [
+          "Range = 10 − 3 = 7."
+        ],
+        "answer": "7",
+        "marks": 1
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "If Q1 = 12 and Q3 = 19, fill in the IQR: □.",
+        "solution_steps": [
+          "IQR = 19 − 12 = 7."
+        ],
+        "answer": "7",
+        "marks": 1
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "short_answer",
+        "question": "A dot plot has 1 dot at 2, 3 dots at 3 and 2 dots at 4. How many values are there? Find the range.",
+        "solution_steps": [
+          "Count = 1 + 3 + 2 = 6.",
+          "Range = 4 − 2 = 2."
+        ],
+        "answer": "6 values; range 2",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "fill_in_explain",
+        "question": "All four values are 6. What is the standard deviation? Explain.",
+        "solution_steps": [
+          "The mean is 6.",
+          "Every difference from the mean is zero, so variance and standard deviation are zero."
+        ],
+        "answer": "0",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "calculation_show_work",
+        "question": "For 2, 4, 6, 8, find the mean, population variance and standard deviation.",
+        "solution_steps": [
+          "Mean = 20 ÷ 4 = 5.",
+          "Squared differences = 9, 1, 1, 9.",
+          "Variance = 20 ÷ 4 = 5.",
+          "Standard deviation = √5 ≈ 2.24."
+        ],
+        "answer": "Mean 5; variance 5; standard deviation ≈ 2.24",
+        "marks": 4
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "quartiles_show_work",
+        "question": "A stem-and-leaf plot has 1 | 2 4 4 8 and 2 | 0 3 5 9, with key 1 | 2 = 12. Find the range and IQR.",
+        "solution_steps": [
+          "Data: 12, 14, 14, 18, 20, 23, 25, 29.",
+          "Range = 29 − 12 = 17.",
+          "Q1 = 14; Q3 = (23 + 25) ÷ 2 = 24.",
+          "IQR = 24 − 14 = 10."
+        ],
+        "answer": "Range 17; IQR 10",
+        "marks": 5
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "compare_data",
+        "question": "A = 4, 5, 6, 7, 8 and B = 2, 4, 6, 8, 10. Find the mean and population variance of each. Which is more consistent?",
+        "solution_steps": [
+          "Both means are 30 ÷ 5 = 6.",
+          "A: squared differences sum to 4 + 1 + 0 + 1 + 4 = 10. Variance = 2.",
+          "B: squared differences sum to 16 + 4 + 0 + 4 + 16 = 40. Variance = 8.",
+          "A has smaller variance."
+        ],
+        "answer": "Both means 6; variances 2 and 8; A is more consistent",
+        "marks": 5
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "data_transformation",
+        "question": "For 1, 2, 3, 4, 5, every value is changed to 3x − 2. Find the new mean, range, variance and standard deviation.",
+        "solution_steps": [
+          "Original mean = 3, range = 4 and variance = 2.",
+          "New mean = 3(3) − 2 = 7.",
+          "Range = 3 × 4 = 12.",
+          "Variance = 9 × 2 = 18; standard deviation = 3√2 ≈ 4.24."
+        ],
+        "answer": "Mean 7; range 12; variance 18; standard deviation ≈ 4.24",
+        "marks": 5
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "missing_value_box_plot",
+        "question": "The sorted data are 2, 4, x, 8, 11. The mean is 6. Find x, population variance and IQR. Give the five-number summary for a box plot.",
+        "solution_steps": [
+          "Total = 5 × 6 = 30. Known values total 25, so x = 5.",
+          "Squared differences from 6 are 16, 4, 1, 4, 25, totalling 50.",
+          "Variance = 50 ÷ 5 = 10.",
+          "Median = 5, Q1 = (2 + 4) ÷ 2 = 3 and Q3 = (8 + 11) ÷ 2 = 9.5.",
+          "IQR = 9.5 − 3 = 6.5."
+        ],
+        "answer": "x = 5; variance 10; IQR 6.5; five-number summary 2, 3, 5, 9.5, 11",
+        "marks": 7
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "outlier_analysis",
+        "question": "Data A are 2, 4, 4, 6, 8, 10, 10, 12. In B, replace 12 with 28. Compare the mean, median, range, IQR and population standard deviation. Explain the changes.",
+        "solution_steps": [
+          "A: sum = 56, mean = 7, median = 7. Range = 10. Q1 = 4, Q3 = 10, IQR = 6.",
+          "A: Σx² = 480, so variance = 480 ÷ 8 − 7² = 11. Standard deviation = √11 ≈ 3.32.",
+          "B: sum = 72, mean = 9, median = 7. Range = 26. Q1 = 4 and Q3 = 10, so IQR = 6.",
+          "B: Σx² = 480 − 12² + 28² = 1120. Variance = 1120 ÷ 8 − 9² = 59. Standard deviation = √59 ≈ 7.68.",
+          "The extreme value increases the mean, range and standard deviation. The middle values stay the same, so median and IQR are unchanged."
+        ],
+        "answer": "A: mean 7, median 7, range 10, IQR 6, SD √11. B: mean 9, median 7, range 26, IQR 6, SD √59.",
+        "marks": 8
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 4 (KSSM), English",
+      "url": "https://online.fliphtml5.com/jdfer/ixrm/#p=1",
+      "used_for": "User-supplied textbook reference."
+    },
+    {
+      "type": "publisher textbook",
+      "title": "Sasbadi Mathematics Form 4",
+      "url": "https://sasbadisb.com/download/mathematics-form-4-textbook.pdf",
+      "used_for": "Chapter reference."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 4 and 5",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-4-and-5_Versi-English.pdf",
+      "used_for": "Form 4 learning standards 8.1.1–8.2.6."
+    }
+  ],
+  "copyright_note": "The explanations, examples and practice questions are original learning materials informed by the textbook and syllabus."
+}

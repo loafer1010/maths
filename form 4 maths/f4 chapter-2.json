@@ -1,0 +1,364 @@
+{
+  "form": 4,
+  "subject": "Mathematics",
+  "chapter": 2,
+  "title": "Number Bases",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Number Bases and Place Value",
+      "Conversion between Bases",
+      "Addition and Subtraction in Different Bases",
+      "Problems Involving Number Bases"
+    ],
+    "learning_standards": [
+      {
+        "code": "2.1.1",
+        "description": "Represent and explain numbers in various bases using numerals, place values, digit values and the collection process."
+      },
+      {
+        "code": "2.1.2",
+        "description": "Convert numbers from one base to another using various methods."
+      },
+      {
+        "code": "2.1.3",
+        "description": "Perform addition and subtraction of numbers in various bases."
+      },
+      {
+        "code": "2.1.4",
+        "description": "Solve problems involving number bases."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "A base tells us how many units make one unit in the next place. Base 10 is the system we normally use. In base 5, for example, five ones make one five. This chapter focuses on bases 2 to 9. Practise conversions and calculations by hand, then check your answers.",
+    "terms": [
+      {
+        "term": "Base",
+        "meaning": "The number of different digits used, including 0. Base 4 uses 0, 1, 2 and 3."
+      },
+      {
+        "term": "Digit",
+        "meaning": "A single symbol in a number."
+      },
+      {
+        "term": "Place value",
+        "meaning": "The value of a position, such as 5^2 = 25 in base 5."
+      },
+      {
+        "term": "Digit value",
+        "meaning": "The digit multiplied by the place value."
+      },
+      {
+        "term": "Collection process",
+        "meaning": "Combining enough units to make one unit in the next place."
+      },
+      {
+        "term": "Subscript",
+        "meaning": "The small base label. For example, (132)_4 means 132 in base 4."
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Read a number in a base",
+        "rule": "In base b, place values from right to left are b^0, b^1, b^2, b^3, ...",
+        "explanation": "Each digit must be smaller than the base. Multiply each digit by its place value, then add the results to find the base-10 value. A zero holds a place even though its digit value is zero.",
+        "examples": [
+          {
+            "question": "Find the base-10 value of (243)_5.",
+            "working": [
+              "The place values are 25, 5 and 1.",
+              "(243)_5 = 2 × 25 + 4 × 5 + 3 × 1.",
+              "The value is 73 in base 10."
+            ]
+          },
+          {
+            "question": "Is (128)_8 a valid base-8 numeral?",
+            "working": [
+              "Base 8 uses digits 0 to 7.",
+              "The digit 8 is not allowed, so it is invalid."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Convert from another base to base 10",
+        "explanation": "Write each place value as a power of the given base. Multiply and add. Start at the right with b^0 = 1.",
+        "examples": [
+          {
+            "question": "Convert (10110)_2 to base 10.",
+            "working": [
+              "The place values are 16, 8, 4, 2 and 1.",
+              "1 × 16 + 0 × 8 + 1 × 4 + 1 × 2 + 0 × 1 = 22.",
+              "Therefore (10110)_2 = (22)_10."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Convert from base 10 to another base",
+        "rule": "Divide by the new base repeatedly. Read the remainders from bottom to top.",
+        "explanation": "Divide the number by the target base and record the remainder. Divide the quotient again until it is zero. The first remainder is the rightmost digit. You can also build the number using place values.",
+        "examples": [
+          {
+            "question": "Convert (27)_10 to base 5.",
+            "working": [
+              "27 ÷ 5 = 5 remainder 2.",
+              "5 ÷ 5 = 1 remainder 0.",
+              "1 ÷ 5 = 0 remainder 1.",
+              "Read upwards: (102)_5. Check: 25 + 0 + 2 = 27."
+            ]
+          },
+          {
+            "question": "Write 13 in base 2 using place values.",
+            "working": [
+              "The powers of 2 up to 13 are 8, 4, 2 and 1.",
+              "13 = 1 × 8 + 1 × 4 + 0 × 2 + 1 × 1.",
+              "So 13 = (1101)_2."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Convert between two non-decimal bases",
+        "explanation": "A reliable method is to convert to base 10 first, then convert that value to the target base.",
+        "examples": [
+          {
+            "question": "Convert (132)_4 to base 5.",
+            "working": [
+              "First, (132)_4 = 1 × 16 + 3 × 4 + 2 = 30 in base 10.",
+              "30 ÷ 5 = 6 remainder 0.",
+              "6 ÷ 5 = 1 remainder 1; 1 ÷ 5 = 0 remainder 1.",
+              "Read upwards: (110)_5. Check: 25 + 5 = 30."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Add numbers in the same base",
+        "explanation": "Line up the digits by place. When a column total reaches the base, carry one to the next column and keep the remainder in the current column. In base 5, a total of 7 means 1 group of 5 and 2 ones.",
+        "examples": [
+          {
+            "question": "Add (243)_5 and (134)_5.",
+            "working": [
+              "Ones: 3 + 4 = 7 = 1 × 5 + 2. Write 2, carry 1.",
+              "Fives: 4 + 3 + 1 = 8 = 1 × 5 + 3. Write 3, carry 1.",
+              "Twenty-fives: 2 + 1 + 1 = 4. The answer is (432)_5."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. Subtract numbers in the same base",
+        "explanation": "If the top digit is too small, borrow one from the next place. One borrowed unit becomes b units in the current place. Borrow through a zero if necessary.",
+        "examples": [
+          {
+            "question": "Subtract (124)_5 from (403)_5.",
+            "working": [
+              "Borrow through the zero in the fives place. The 4 in the twenty-fives place becomes 3, and the fives place becomes 5.",
+              "Borrow one five for the ones. The fives place becomes 4 and the ones place becomes 8.",
+              "Ones: 8 - 4 = 4. Fives: 4 - 2 = 2. Twenty-fives: 3 - 1 = 2.",
+              "The answer is (224)_5. Check in base 10: 103 - 39 = 64."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "7. Solve problems involving bases",
+        "explanation": "Identify the base of each number. Convert to base 10 when helpful, solve the problem, and write the final answer in the requested base. For an unknown base, expand using place values and check that every digit is valid.",
+        "examples": [
+          {
+            "question": "Find b if (23)_b = (17)_10.",
+            "working": [
+              "Expand: 2b + 3 = 17.",
+              "2b = 14, so b = 7.",
+              "Check: 2 × 7 + 3 = 17 and digits 2 and 3 are both less than 7."
+            ]
+          }
+        ]
+      }
+    ],
+    "quick_summary": [
+      "Digits must be smaller than the base.",
+      "Place values increase by a factor of the base from right to left.",
+      "To reach base 10, multiply digits by place values and add.",
+      "To leave base 10, divide repeatedly and read remainders upwards.",
+      "Carry and borrow using the base of the numbers.",
+      "Check by converting your answer to base 10."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Reading division remainders from top to bottom.",
+        "fix": "Read from the last remainder to the first."
+      },
+      {
+        "mistake": "Using the digit 5 in a base-5 number.",
+        "fix": "Base 5 permits only 0, 1, 2, 3 and 4."
+      },
+      {
+        "mistake": "Carrying at 10 when adding in base 6.",
+        "fix": "Carry when the column total reaches 6."
+      },
+      {
+        "mistake": "Subtracting numbers in different bases without converting.",
+        "fix": "Convert both numbers to a common base before calculating."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show your working. For fill-in questions, write the missing value and explain briefly. Use the base subscript in your answers when requested. Work by hand and use conversion to check.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "In (324)_5, fill in the place value of the digit 3: 5^□ = □. Find its digit value.",
+        "solution_steps": [
+          "The digit 3 is in the third place from the right.",
+          "5^2 = 25, so the digit value is 3 × 25 = 75."
+        ],
+        "answer": "2; 25; digit value 75",
+        "marks": 2
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "fill_in_explain",
+        "question": "Fill in the missing digit: (101)_2 = (□)_10.",
+        "solution_steps": [
+          "Expand: 1 × 4 + 0 × 2 + 1 × 1 = 5."
+        ],
+        "answer": "(5)_10",
+        "marks": 1
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "short_answer",
+        "question": "Is (256)_6 a valid base-6 numeral? Explain.",
+        "solution_steps": [
+          "Base 6 uses digits 0 to 5.",
+          "The digit 6 is not allowed."
+        ],
+        "answer": "No; digit 6 is invalid in base 6.",
+        "marks": 2
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "conversion_show_work",
+        "question": "Convert (12)_4 to base 10.",
+        "solution_steps": [
+          "1 × 4 + 2 × 1 = 6."
+        ],
+        "answer": "(6)_10",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "conversion_show_work",
+        "question": "Convert (46)_10 to base 3 using repeated division.",
+        "solution_steps": [
+          "46 ÷ 3 = 15 remainder 1.",
+          "15 ÷ 3 = 5 remainder 0.",
+          "5 ÷ 3 = 1 remainder 2.",
+          "1 ÷ 3 = 0 remainder 1.",
+          "Read upwards: (1201)_3. Check: 27 + 18 + 0 + 1 = 46."
+        ],
+        "answer": "(1201)_3",
+        "marks": 4
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "conversion_show_work",
+        "question": "Convert (132)_4 to base 5. Show the base-10 value first.",
+        "solution_steps": [
+          "(132)_4 = 16 + 12 + 2 = 30 in base 10.",
+          "30 ÷ 5 = 6 remainder 0; 6 ÷ 5 = 1 remainder 1; 1 ÷ 5 = 0 remainder 1.",
+          "Read upwards to get (110)_5."
+        ],
+        "answer": "(110)_5",
+        "marks": 4
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "addition_show_work",
+        "question": "Calculate (243)_5 + (134)_5. Show each carry.",
+        "solution_steps": [
+          "Ones: 3 + 4 = 7. Write 2, carry 1.",
+          "Fives: 4 + 3 + 1 = 8. Write 3, carry 1.",
+          "Twenty-fives: 2 + 1 + 1 = 4."
+        ],
+        "answer": "(432)_5",
+        "marks": 3
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "subtraction_show_work",
+        "question": "Calculate (403)_5 - (124)_5. Show how you borrow through the zero.",
+        "solution_steps": [
+          "Borrow from the 4: it becomes 3 and the fives place becomes 5.",
+          "Borrow one five for the ones: the fives place becomes 4 and the ones become 8.",
+          "Subtract by column: 8 - 4 = 4, 4 - 2 = 2, 3 - 1 = 2."
+        ],
+        "answer": "(224)_5",
+        "marks": 4
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "unknown_base",
+        "question": "Find the base b if (132)_b = (42)_10. Show your equation and check that the base is valid.",
+        "solution_steps": [
+          "Expand: b^2 + 3b + 2 = 42.",
+          "Rearrange: b^2 + 3b - 40 = 0.",
+          "Factorise: (b + 8)(b - 5) = 0, so b = -8 or 5.",
+          "A base here must be a positive integer greater than every digit, so b = 5.",
+          "Check: 1 × 25 + 3 × 5 + 2 = 42."
+        ],
+        "answer": "b = 5",
+        "marks": 5
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "missing_digits_reasoning",
+        "question": "The boxes represent two different digits in base 5. Complete (2□3)_5 + (1◇4)_5 = (422)_5, given that ◇ is 2 greater than □. Show your reasoning.",
+        "solution_steps": [
+          "Ones: 3 + 4 = 7, so write 2 and carry 1.",
+          "Let □ = x and ◇ = x + 2. The hundreds digit 4 means the fives column must carry 1, since 2 + 1 + 1 = 4.",
+          "The fives column must total 7: x + (x + 2) + 1 = 7.",
+          "2x + 3 = 7, so x = 2 and x + 2 = 4. Both are valid base-5 digits.",
+          "Check: (223)_5 + (144)_5 = (422)_5."
+        ],
+        "answer": "□ = 2, ◇ = 4",
+        "marks": 6
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 4 (KSSM), English",
+      "url": "https://online.fliphtml5.com/jdfer/ixrm/#p=1",
+      "used_for": "User-supplied textbook reference."
+    },
+    {
+      "type": "publisher textbook",
+      "title": "Sasbadi Mathematics Form 4",
+      "url": "https://sasbadisb.com/download/mathematics-form-4-textbook.pdf",
+      "used_for": "Chapter sequence and topic reference."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 4 and 5",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-4-and-5_Versi-English.pdf",
+      "used_for": "Form 4 learning standards 2.1.1–2.1.4."
+    }
+  ],
+  "copyright_note": "The explanations, examples and practice questions are original learning materials informed by the textbook and syllabus."
+}

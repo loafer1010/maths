@@ -1,0 +1,338 @@
+{
+  "form": 4,
+  "subject": "Mathematics",
+  "chapter": 10,
+  "title": "Consumer Mathematics: Financial Management",
+  "language": "en",
+  "curriculum": {
+    "syllabus_topics": [
+      "Financial Planning and Management",
+      "SMART Financial Goals",
+      "Personal Financial Plans",
+      "Evaluating Feasibility"
+    ],
+    "learning_standards": [
+      {
+        "code": "10.1.1",
+        "description": "Describe the effective financial management process."
+      },
+      {
+        "code": "10.1.2",
+        "description": "Construct and present personal financial plans for short-term and long-term goals, and evaluate their feasibility."
+      }
+    ]
+  },
+  "learning_notes": {
+    "overview": "Financial management means planning how to use money to meet needs and work towards goals. Start with income and expenses, plan a realistic saving amount, and review the plan as circumstances change.",
+    "terms": [
+      {
+        "term": "Income",
+        "meaning": "Money received, such as an allowance or wages."
+      },
+      {
+        "term": "Expense",
+        "meaning": "Money spent on goods or services."
+      },
+      {
+        "term": "Savings",
+        "meaning": "Money set aside for future use."
+      },
+      {
+        "term": "Cash inflow",
+        "meaning": "Money coming in during a period."
+      },
+      {
+        "term": "Cash outflow",
+        "meaning": "Money going out during a period."
+      },
+      {
+        "term": "Surplus",
+        "meaning": "The amount left when inflows exceed outflows."
+      },
+      {
+        "term": "Deficit",
+        "meaning": "The amount by which outflows exceed inflows."
+      },
+      {
+        "term": "Need",
+        "meaning": "An essential item or service, such as basic food."
+      },
+      {
+        "term": "Want",
+        "meaning": "Something desirable that is not essential."
+      },
+      {
+        "term": "Financial goal",
+        "meaning": "A target that can be reached by managing money."
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Understand the financial management process",
+        "explanation": "Use five steps. Set a goal, evaluate your current financial status, create a plan, carry it out, and review and revise it. Include income, necessary expenses and existing commitments when evaluating the plan.",
+        "examples": [
+          {
+            "question": "A student wants to save RM120 for school supplies. How can the five steps be used?",
+            "working": [
+              "Set the RM120 goal and a deadline.",
+              "Check income and expenses to see what can be saved.",
+              "Plan a weekly amount and set it aside as planned.",
+              "Review progress each week and adjust if expenses change."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Set a SMART goal",
+        "explanation": "SMART means Specific, Measurable, Attainable, Realistic and Time-bound. A useful goal says what you want, how much it costs and when you want to reach it. Check that the amount and time fit your budget.",
+        "examples": [
+          {
+            "question": "Improve the goal 'I want to save more'.",
+            "working": [
+              "For example: Save RM240 for a calculator in 4 months.",
+              "This requires RM240 ÷ 4 = RM60 per month.",
+              "It is attainable and realistic only if the budget can provide RM60 each month."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Separate needs and wants",
+        "explanation": "Needs are essential in the situation, such as basic meals or transport to school. Wants are optional extras, such as a new game. Prioritise needs and consider whether some wants can be reduced to support a goal.",
+        "examples": [
+          {
+            "question": "A student has RM50 for the week and needs RM30 for transport. How much remains for other needs, wants or saving?",
+            "working": [
+              "RM50 − RM30 = RM20.",
+              "Check any other essential expenses before deciding how much can be saved."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Calculate cash flow",
+        "rule": "Net cash flow = total cash inflow − total cash outflow",
+        "explanation": "A positive result is a surplus. A negative result is a deficit. Zero means the flows balance. Make clear whether savings transfers are included in outflow. Do not count the same amount twice.",
+        "examples": [
+          {
+            "question": "Monthly income is RM1,500. Living expenses are RM900, transport RM250 and other expenses RM150. Find the surplus before saving.",
+            "working": [
+              "Expenses = 900 + 250 + 150 = RM1,300.",
+              "Surplus = 1,500 − 1,300 = RM200.",
+              "The RM200 can be allocated between saving and other planned uses."
+            ]
+          },
+          {
+            "question": "Income is RM950 and expenses are RM1,020. Find the net cash flow.",
+            "working": [
+              "950 − 1,020 = −RM70.",
+              "The deficit is RM70. Review expenses or other available income."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Build a personal financial plan",
+        "rule": "Required saving per period = (target − amount already saved) ÷ number of periods",
+        "explanation": "List the goal, deadline, income, expenses and planned savings. Check that savings fit the available surplus. Short-term goals usually have a nearer deadline than long-term goals. The exact time depends on the goal and situation.",
+        "examples": [
+          {
+            "question": "A student needs RM540 in 6 months and already has RM180. How much must be saved monthly?",
+            "working": [
+              "Amount still needed = 540 − 180 = RM360.",
+              "Monthly saving = 360 ÷ 6 = RM60.",
+              "Check that at least RM60 is available each month."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. Evaluate and revise a plan",
+        "explanation": "Compare the planned saving with the amount available after essential expenses. If the plan has a shortfall, review optional spending, the deadline or the target. Recalculate after a change and check progress regularly.",
+        "examples": [
+          {
+            "question": "A goal needs RM150 per month. Income is RM500, essential expenses RM310 and wants RM100. Is the plan feasible?",
+            "working": [
+              "Available = 500 − 310 − 100 = RM90.",
+              "The shortfall is 150 − 90 = RM60.",
+              "If wants can be reduced to RM40, available money becomes RM150. Check that this reduction is realistic."
+            ]
+          }
+        ]
+      }
+    ],
+    "quick_summary": [
+      "Set goals, evaluate, plan, act, then review.",
+      "SMART goals are specific, measurable, attainable, realistic and time-bound.",
+      "Subtract expenses from income to find the surplus or deficit.",
+      "Divide the remaining target by the number of periods to find required savings.",
+      "Check the plan against needs and available money."
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Counting savings twice in the budget.",
+        "fix": "State whether the savings transfer is already included in outflows."
+      },
+      {
+        "mistake": "Choosing a deadline without checking the monthly amount.",
+        "fix": "Calculate the required saving and compare it with the available surplus."
+      },
+      {
+        "mistake": "Treating every want as an essential expense.",
+        "fix": "Consider which spending can be adjusted while meeting needs."
+      }
+    ]
+  },
+  "practice": {
+    "instructions": "Show calculations in RM. Explain whether each plan is feasible and state any assumptions about changes to expenses.",
+    "questions": [
+      {
+        "id": 1,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "Income is RM120 and expenses are RM85. Fill in the surplus: RM□.",
+        "solution_steps": [
+          "120 − 85 = RM35."
+        ],
+        "answer": "RM35",
+        "marks": 1
+      },
+      {
+        "id": 2,
+        "difficulty": "easy",
+        "type": "short_answer",
+        "question": "Classify basic school transport and a new game as a need or a want in this example. Explain.",
+        "solution_steps": [
+          "Transport is needed to attend school.",
+          "The new game is an optional want."
+        ],
+        "answer": "Transport: need; game: want.",
+        "marks": 2
+      },
+      {
+        "id": 3,
+        "difficulty": "easy",
+        "type": "fill_in",
+        "question": "In SMART, T stands for □.",
+        "solution_steps": [
+          "T means Time-bound, so the goal has a deadline."
+        ],
+        "answer": "Time-bound",
+        "marks": 1
+      },
+      {
+        "id": 4,
+        "difficulty": "easy",
+        "type": "calculation_show_work",
+        "question": "A student saves RM60 each month. How many months are needed to save RM240, starting from zero?",
+        "solution_steps": [
+          "240 ÷ 60 = 4 months."
+        ],
+        "answer": "4 months",
+        "marks": 2
+      },
+      {
+        "id": 5,
+        "difficulty": "medium",
+        "type": "budget_calculation",
+        "question": "Monthly income is RM1,500. Expenses are RM900, RM250 and RM150. Find the total expenses and surplus before savings.",
+        "solution_steps": [
+          "Total expenses = 900 + 250 + 150 = RM1,300.",
+          "Surplus = 1,500 − 1,300 = RM200."
+        ],
+        "answer": "Expenses RM1,300; surplus RM200",
+        "marks": 4
+      },
+      {
+        "id": 6,
+        "difficulty": "medium",
+        "type": "saving_goal",
+        "question": "A student wants RM540 in 6 months and already has RM180. Find the monthly saving needed.",
+        "solution_steps": [
+          "Remaining target = 540 − 180 = RM360.",
+          "360 ÷ 6 = RM60 per month."
+        ],
+        "answer": "RM60 per month",
+        "marks": 3
+      },
+      {
+        "id": 7,
+        "difficulty": "medium",
+        "type": "revise_budget",
+        "question": "Income is RM950 and expenses are RM1,020. Find the deficit. Suggest two expense cuts that together remove it, assuming the cuts are possible.",
+        "solution_steps": [
+          "Net cash flow = 950 − 1,020 = −RM70.",
+          "For example, reduce optional expenses by RM40 and RM30.",
+          "New expenses = 1,020 − 70 = RM950, so the budget balances."
+        ],
+        "answer": "Deficit RM70; example cuts RM40 and RM30",
+        "marks": 4
+      },
+      {
+        "id": 8,
+        "difficulty": "medium",
+        "type": "evaluate_plan",
+        "question": "A student wants RM1,200 in 8 months. Income is RM500 per month, needs cost RM310 and wants cost RM100. Starting from zero, is the goal feasible? Suggest a change.",
+        "solution_steps": [
+          "Required saving = 1,200 ÷ 8 = RM150 per month.",
+          "Available = 500 − 310 − 100 = RM90, a shortfall of RM60.",
+          "Reducing wants from RM100 to RM40 would leave RM150, if practical."
+        ],
+        "answer": "Not feasible as written; reduce wants by RM60 per month if possible.",
+        "marks": 5
+      },
+      {
+        "id": 9,
+        "difficulty": "hard",
+        "type": "multi_goal_plan",
+        "question": "A person has RM800 monthly income, RM520 of needs and RM120 of wants. Starting from zero, they want RM360 in 3 months and RM1,200 in 12 months. Can both goals be met by saving equal monthly amounts towards each goal from month 1? Show a revised plan if wants can be reduced.",
+        "solution_steps": [
+          "Available each month = 800 − 520 − 120 = RM160.",
+          "Short goal needs 360 ÷ 3 = RM120 monthly. Long goal needs 1,200 ÷ 12 = RM100 monthly.",
+          "The first 3 months need RM220 monthly, a RM60 shortfall.",
+          "Reduce wants to RM60 per month if feasible. Available becomes 800 − 520 − 60 = RM220.",
+          "Save RM120 for the short goal and RM100 for the long goal in months 1–3. Save RM100 for the long goal in months 4–12.",
+          "Totals: short goal RM360 and long goal 12 × 100 = RM1,200."
+        ],
+        "answer": "Original plan cannot cover both equal monthly amounts. Cut wants by RM60 monthly in the first 3 months and follow the saving schedule.",
+        "marks": 7
+      },
+      {
+        "id": 10,
+        "difficulty": "hard",
+        "type": "review_financial_plan",
+        "question": "A six-month plan targets RM1,500. Monthly income is RM1,100, needs RM650 and wants RM200. In month 3 an extra essential cost of RM180 occurs. In month 4 income falls by RM120. Find the total shortfall if nothing else changes. If wants can be reduced by RM50 each month, make a revised saving schedule and check the target.",
+        "solution_steps": [
+          "Normal monthly surplus = 1,100 − 650 − 200 = RM250. Six months would give RM1,500.",
+          "The extra cost and lower income reduce total savings by 180 + 120 = RM300. Without changes, savings total RM1,200.",
+          "Reducing wants by RM50 each month adds 6 × 50 = RM300.",
+          "Revised savings by month: RM300, RM300, RM120, RM180, RM300, RM300.",
+          "Total = 300 + 300 + 120 + 180 + 300 + 300 = RM1,500. The plan works if the cuts are feasible."
+        ],
+        "answer": "Shortfall RM300. Revised monthly savings RM300, RM300, RM120, RM180, RM300, RM300; total RM1,500.",
+        "marks": 8
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "user-provided textbook",
+      "title": "Mathematics Form 4 (KSSM), English",
+      "url": "https://online.fliphtml5.com/jdfer/ixrm/#p=1",
+      "used_for": "User-supplied textbook reference."
+    },
+    {
+      "type": "publisher textbook",
+      "title": "Sasbadi Mathematics Form 4",
+      "url": "https://sasbadisb.com/download/mathematics-form-4-textbook.pdf",
+      "used_for": "Chapter reference."
+    },
+    {
+      "type": "user-provided syllabus",
+      "title": "DSKP KSSM Mathematics Form 4 and 5",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-Mathematics-Form-4-and-5_Versi-English.pdf",
+      "used_for": "Form 4 learning standards 10.1.1–10.1.2."
+    }
+  ],
+  "copyright_note": "The explanations, examples and practice questions are original learning materials informed by the textbook and syllabus."
+}
