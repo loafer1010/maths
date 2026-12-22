@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0",
+  "contentPackageId": "stpm-954-sem1-topic1-crash-course",
+  "subject": {
+    "name": "STPM Mathematics (T)",
+    "syllabusCode": "954",
+    "semester": 1,
+    "theme": "Algebra and Geometry"
+  },
+  "status": "Draft",
+  "review": {
+    "requiresSubjectReviewer": true,
+    "reviewer": null,
+    "reviewedAt": null,
+    "approvalNote": "Teaching explanations and practice items are draft study material. Check syllabus alignment and mathematical accuracy before publishing."
+  },
+  "source": {
+    "type": "Official syllabus mapping",
+    "title": "Mathematics 954 Syllabus and Specimen Papers",
+    "publisher": "Majlis Peperiksaan Malaysia",
+    "url": "https://www.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=5a6beb191a8ed395169a9aa0123c8ee8&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=303&method=download&task=callelement",
+    "syllabusPages": "4-5",
+    "checkedAgainstWorkbook": "STPM_Mathematics_954_Development_Handover.xlsx"
+  },
+  "topic": {
+    "id": "stpm954-s1-topic1",
+    "code": "1",
+    "title": "Functions and Equations",
+    "teachingPeriods": 30,
+    "subtopics": [
+      {
+        "id": "stpm954-s1-topic1-1",
+        "code": "1.1",
+        "title": "Functions and graphs",
+        "teachingPeriods": 16,
+        "learningOutcomes": [
+          "Define a function and state its domain and range.",
+          "Identify polynomial and rational functions and sketch their graphs.",
+          "Identify exponential and logarithmic functions and sketch their graphs.",
+          "Relate graphs of y=f(x)+c, y=f(x+c), y=cf(x), y=f(cx), y=-f(x), and y=f(-x) to y=f(x).",
+          "Use the condition for the existence of an inverse function.",
+          "Find the inverse of a one-to-one function and relate the graphs of a function and its inverse."
+        ],
+        "syllabusNotes": [
+          "Rational expressions more complicated than (ax+b)/(cx+d) are excluded.",
+          "Properties of e^x and ln(x) are included."
+        ]
+      },
+      {
+        "id": "stpm954-s1-topic1-2",
+        "code": "1.2",
+        "title": "Equations and inequalities",
+        "teachingPeriods": 14,
+        "learningOutcomes": [
+          "Use the remainder theorem and factor theorem.",
+          "Solve polynomial and rational inequalities.",
+          "Use logarithms to solve exponential equations.",
+          "Use absolute value properties to solve a linear or quadratic inequality with one modulus.",
+          "Sketch y=|f(x)| and y=f(|x|) for linear and quadratic functions.",
+          "Solve a linear or quadratic modulus inequality with two moduli."
+        ],
+        "syllabusNotes": [
+          "Use the examples and boundaries in the official syllabus notes when preparing examination practice."
+        ]
+      }
+    ]
+  },
+  "studyPlan": [
+    {"day": 1, "focus": ["Function notation", "Domain and range", "Basic graph shapes"]},
+    {"day": 2, "focus": ["Polynomial graphs", "Simple rational graphs", "Exponential and logarithmic graphs"]},
+    {"day": 3, "focus": ["Graph transformations", "One-to-one functions", "Inverse functions and inverse graphs"]},
+    {"day": 4, "focus": ["Remainder theorem", "Factor theorem", "Polynomial factorisation practice"]},
+    {"day": 5, "focus": ["Polynomial inequalities", "Rational inequalities", "Sign charts"]},
+    {"day": 6, "focus": ["Exponential equations using logarithms", "One-modulus inequalities"]},
+    {"day": 7, "focus": ["Modulus graph transformations", "Two-modulus inequalities", "Mixed timed practice and corrections"]}
+  ],
+  "lessons": [
+    {
+      "id": "stpm954-s1-topic1-1-lesson1",
+      "subtopicId": "stpm954-s1-topic1-1",
+      "title": "Functions, domain, range, and first graph shapes",
+      "status": "Draft",
+      "estimatedMinutes": 45,
+      "prerequisites": ["Substitution into algebraic expressions", "Real number arithmetic", "Coordinate axes"],
+      "learningObjectives": [
+        "Explain what makes a relation a function.",
+        "Evaluate a function at a given input.",
+        "Find domains using basic polynomial, denominator, and logarithm restrictions.",
+        "Find the range of simple quadratic and transformed rational functions."
+      ],
+      "sections": [
+        {
+          "id": "concept",
+          "type": "explanation",
+          "heading": "What is a function?",
+          "body": "A function is a rule that gives exactly one output for every allowed input. Different inputs may have the same output, but one input cannot have two different outputs. In notation, f(x) names the output produced by input x. A vertical line crossing a graph more than once shows that the graph is not y as a function of x."
+        },
+        {
+          "id": "domain-range",
+          "type": "explanation",
+          "heading": "Domain and range",
+          "body": "The domain is the set of allowed input x-values. The range is the set of output y-values the function actually produces.",
+          "rules": [
+            "A polynomial such as x^2-3x+1 is defined for every real x.",
+            "A fraction is undefined wherever its denominator is zero.",
+            "For ln(g(x)), the logarithm argument must satisfy g(x)>0.",
+            "For an exponential such as 2^x, every real x is allowed and the output is positive."
+          ]
+        },
+        {
+          "id": "graph-families",
+          "type": "explanation",
+          "heading": "First graph shapes",
+          "body": "A quadratic polynomial such as y=x^2 is a smooth U-shaped curve. A simple rational function may have asymptotes where its denominator is zero. An exponential such as y=2^x is positive; a logarithm such as y=log_2(x) is its inverse. For y=|f(x)|, portions of y=f(x) below the x-axis are reflected upward."
+        }
+      ],
+      "workedExamples": [
+        {
+          "id": "ex-evaluate-function",
+          "heading": "Evaluate a function",
+          "prompt": "Let f(x)=2x^2-3x+1. Find f(-2).",
+          "steps": [
+            "Substitute -2 everywhere x appears: f(-2)=2(-2)^2-3(-2)+1.",
+            "Evaluate powers and products: 2(4)+6+1.",
+            "Add: f(-2)=15."
+          ],
+          "answer": "15",
+          "commonMistake": "Treating (-2)^2 as -4. The square of a negative number in parentheses is positive."
+        },
+        {
+          "id": "ex-domain-rational",
+          "heading": "Find a rational function domain",
+          "prompt": "Let g(x)=(x+4)/(x-3). State the domain.",
+          "steps": [
+            "The denominator must not be zero.",
+            "Solve x-3=0 to find the forbidden value x=3.",
+            "The domain is all real numbers except 3."
+          ],
+          "answer": "x is any real number except x=3"
+        },
+        {
+          "id": "ex-range-quadratic",
+          "heading": "Find a quadratic range",
+          "prompt": "Let h(x)=(x-2)^2+1. State the range.",
+          "steps": [
+            "A square is never negative, so (x-2)^2>=0.",
+            "Therefore h(x)=(x-2)^2+1>=1.",
+            "The minimum value 1 occurs at x=2."
+          ],
+          "answer": "y>=1"
+        },
+        {
+          "id": "ex-domain-log",
+          "heading": "Find a logarithm domain",
+          "prompt": "Let q(x)=ln(x-1). State the domain.",
+          "steps": [
+            "A natural logarithm requires its argument to be strictly positive.",
+            "Solve x-1>0.",
+            "The domain is x>1."
+          ],
+          "answer": "x>1"
+        }
+      ],
+      "practiceQuestions": [
+        {"id": "p1", "prompt": "If f(x)=x^2+2x, find f(3).", "answer": "15", "answerType": "text"},
+        {"id": "p2", "prompt": "State the domain of p(x)=2/(x+5).", "answer": "All real x except x=-5", "answerType": "text"},
+        {"id": "p3", "prompt": "State the domain of q(x)=ln(x-1).", "answer": "x>1", "answerType": "text"},
+        {"id": "p4", "prompt": "Find the range of r(x)=(x+1)^2-4.", "answer": "y>=-4", "answerType": "text"},
+        {"id": "p5", "prompt": "Can one allowed input have two different outputs in a function?", "answer": "No", "answerType": "text"}
+      ],
+      "media": [
+        {
+          "id": "img-chapter1-graphs",
+          "type": "image",
+          "title": "Chapter 1 function graph guide",
+          "url": "./chapter1-function-graphs.svg",
+          "altText": "Four sketches: a polynomial parabola, a rational hyperbola with asymptotes, exponential and logarithmic inverse graphs reflected in y=x, and a quadratic modulus graph.",
+          "rights": "Original diagram created for this learning package"
+        }
+      ],
+      "resources": [
+        {"id": "yt-functions-overview", "type": "video", "title": "Functions overview: domain, range, transformations, and inverses", "url": "https://www.youtube.com/watch?v=TTfAaYvx8fY", "language": "English", "syllabusMapping": "1.1", "rights": "Third-party YouTube link; retain creator attribution"},
+        {"id": "yt-exp-log-graphs", "type": "video", "title": "Graphing exponential and logarithmic functions", "url": "https://www.youtube.com/watch?v=Et_Uh4yZOx4", "language": "English", "syllabusMapping": "1.1", "rights": "Third-party YouTube link; retain creator attribution"},
+        {"id": "yt-remainder-factor", "type": "video", "title": "A Level algebra: remainder and factor theorem", "url": "https://www.youtube.com/watch?v=VJUxYkg3kss", "language": "English", "syllabusMapping": "1.2", "rights": "Third-party YouTube link; retain creator attribution"},
+        {"id": "yt-rational-inequalities", "type": "video", "title": "Rational inequalities using a sign chart", "url": "https://www.youtube.com/watch?v=gfnVHwhEe6U", "language": "English", "syllabusMapping": "1.2", "rights": "Third-party YouTube link; retain creator attribution"},
+        {"id": "yt-logs-exp-equations", "type": "video", "title": "Logarithms and exponential equations", "url": "https://www.youtube.com/watch?v=BFF0Ge4ZaaI", "language": "English", "syllabusMapping": "1.2", "rights": "Third-party YouTube link; retain creator attribution"},
+        {"id": "yt-modulus-inequalities", "type": "video", "title": "Modulus inequalities", "url": "https://www.youtube.com/watch?v=H16cJuRsACA", "language": "English", "syllabusMapping": "1.2", "rights": "Third-party YouTube link; retain creator attribution"}
+      ]
+    }
+  ],
+  "questionTypeGuide": [
+    {"id": "qt-function-domain-range", "subtopicCode": "1.1", "type": "Function, domain, and range", "skills": ["Check one output per input", "Evaluate f(a)", "Exclude denominator zeros", "Require positive logarithm arguments", "Use graph or completing-square form to find range"]},
+    {"id": "qt-polynomial-graphs", "subtopicCode": "1.1", "type": "Polynomial graph sketch", "skills": ["Find intercepts", "Identify turning point where appropriate", "Show end behaviour", "Mark key coordinates"]},
+    {"id": "qt-rational-graphs", "subtopicCode": "1.1", "type": "Simple rational graph sketch", "skills": ["Find excluded input values", "Find intercepts", "Identify vertical and horizontal asymptotes", "Sketch branches with correct behaviour"]},
+    {"id": "qt-exp-log-graphs", "subtopicCode": "1.1", "type": "Exponential and logarithmic graphs", "skills": ["State domain and range", "Mark intercepts and asymptotes", "Recognise e^x and ln(x)"]},
+    {"id": "qt-transformations", "subtopicCode": "1.1", "type": "Graph transformations", "skills": ["Identify vertical and horizontal translations", "Apply vertical and horizontal scaling", "Reflect across coordinate axes"]},
+    {"id": "qt-inverse", "subtopicCode": "1.1", "type": "Inverse function", "skills": ["Test one-to-one behaviour", "Swap x and y and solve", "Swap domain and range", "Reflect graph in y=x"]},
+    {"id": "qt-remainder-factor", "subtopicCode": "1.2", "type": "Remainder and factor theorems", "skills": ["Remainder on division by x-a is P(a)", "x-a is a factor exactly when P(a)=0"]},
+    {"id": "qt-inequalities", "subtopicCode": "1.2", "type": "Polynomial and rational inequalities", "skills": ["Find critical values", "Make an ordered sign chart", "Include zeros for non-strict inequalities", "Exclude denominator zeros"]},
+    {"id": "qt-exponential-equations", "subtopicCode": "1.2", "type": "Exponential equations", "skills": ["Use equal bases when possible", "Otherwise apply logarithms to both sides"]},
+    {"id": "qt-one-modulus", "subtopicCode": "1.2", "type": "One-modulus inequalities", "skills": ["Convert |u|<a to -a<u<a", "Convert |u|>a to u<-a or u>a", "For quadratic u, solve the resulting compound inequality"]},
+    {"id": "qt-modulus-graphs", "subtopicCode": "1.2", "type": "Modulus graph sketches", "skills": ["For y=|f(x)|, reflect negative y-values upward", "For y=f(|x|), keep the right half and mirror it across the y-axis"]},
+    {"id": "qt-two-moduli", "subtopicCode": "1.2", "type": "Two-modulus inequalities", "skills": ["Recognise absolute values as distances", "Use critical points or compare squares when both sides are non-negative", "Check endpoints and equality cases"]}
+  ],
+  "importNotes": {
+    "recommendedPostgresStorage": "Store this complete package in a JSONB content column and keep packageId, syllabusCode, topicCode, status, reviewerId, and timestamps in relational columns for indexing and workflow. Split arrays into child tables if the application needs independent editing or joins.",
+    "encoding": "UTF-8",
+    "learnerVisibility": "Publish only after subject review; keep status Draft until approved."
+  }
+}
